@@ -1,0 +1,6 @@
+{
+  "name": "DESPATXEM | Despatxos Duaners i Logística Internacional",
+  "description": "Plataforma corporativa i d'e-commerce per a la gestió de despatxos de duanes, seguiment d'enviaments en temps real i cotitzador d'aranzels i tarifes de comerç exterior.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --color-navy-dark: #0A192F;
+    --color-navy: #0F233F;
+    --color-navy-surface: #152E52;
+    --color-gold: #C5A059;
+    --color-gold-bright: #D4AF37;
+    --color-gold-muted: #8F743B;
+    --color-gray-dark: #181A20;
+    --color-gray-surface: #222630;
+    --color-gray-border: #333844;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+  
+  .font-mono,
+  .tabular-nums {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom domain-specific utility tokens */
+.bg-navy-dark {
+  background-color: #0A192F;
+}
+.bg-navy-primary {
+  background-color: #0F233F;
+}
+.bg-navy-surface {
+  background-color: #152E52;
+}
+
+.text-navy-primary {
+  color: #0A192F;
+}
+.border-navy-dark {
+  border-color: #0A192F;
+}
+
+.bg-gold-primary {
+  background-color: #C5A059;
+}
+.bg-gold-bright {
+  background-color: #D4AF37;
+}
+.text-gold-primary {
+  color: #C5A059;
+}
+.text-gold-bright {
+  color: #D4AF37;
+}
+.border-gold-primary {
+  border-color: #C5A059;
+}
+.border-gold-bright {
+  border-color: #D4AF37;
+}
+
+.bg-charcoal-dark {
+  background-color: #181A20;
+}
+.bg-charcoal-surface {
+  background-color: #222630;
+}
+.text-charcoal-dark {
+  color: #181A20;
+}
+.border-charcoal-dark {
+  border-color: #333844;
+}
+
+/* High-contrast, legible text selection across light and dark surfaces */
+::selection {
+  background-color: #0A192F;
+  color: #FFFFFF;
+}
+
+[class~="bg-white"]::selection,
+[class~="bg-white"] *::selection,
+[class~="bg-slate-50"]::selection,
+[class~="bg-slate-50"] *::selection,
+[class~="bg-slate-100"]::selection,
+[class~="bg-slate-100"] *::selection,
+[class~="bg-[#E8F3FC]"]::selection,
+[class~="bg-[#E8F3FC]"] *::selection,
+[class~="bg-[#DFEEFB]"]::selection,
+[class~="bg-[#DFEEFB]"] *::selection,
+[class~="bg-[#FAF9F6]"]::selection,
+[class~="bg-[#FAF9F6]"] *::selection {
+  background-color: #0A192F;
+  color: #FFFFFF;
+}
+
+footer::selection,
+footer *::selection,
+.bg-navy-dark::selection,
+.bg-navy-dark *::selection,
+.bg-navy-primary::selection,
+.bg-navy-primary *::selection,
+.bg-navy-surface::selection,
+.bg-navy-surface *::selection,
+.bg-charcoal-dark::selection,
+.bg-charcoal-dark *::selection,
+.bg-charcoal-surface::selection,
+.bg-charcoal-surface *::selection,
+[class~="bg-[#0A192F]"]::selection,
+[class~="bg-[#0A192F]"] *::selection,
+[class*="bg-[#0A192F]/8"]::selection,
+[class*="bg-[#0A192F]/8"] *::selection,
+[class*="bg-[#0A192F]/9"]::selection,
+[class*="bg-[#0A192F]/9"] *::selection,
+[class~="bg-[#0F233F]"]::selection,
+[class~="bg-[#0F233F]"] *::selection,
+[class*="bg-[#0F233F]/"]::selection,
+[class*="bg-[#0F233F]/"] *::selection,
+[class~="bg-[#152E52]"]::selection,
+[class~="bg-[#152E52]"] *::selection,
+[class*="bg-[#152E52]/"]::selection,
+[class*="bg-[#152E52]/"] *::selection,
+[class~="bg-[#181A20]"]::selection,
+[class~="bg-[#181A20]"] *::selection,
+[class*="bg-[#181A20]/"]::selection,
+[class*="bg-[#181A20]/"] *::selection,
+[class~="bg-[#222630]"]::selection,
+[class~="bg-[#222630]"] *::selection,
+[class*="bg-slate-9"]::selection,
+[class*="bg-slate-9"] *::selection {
+  background-color: #FDE68A;
+  color: #0A192F;
+}
+
+footer [class~="bg-white"]::selection,
+footer [class~="bg-white"] *::selection,
+footer [class~="bg-[#FAF9F6]"]::selection,
+footer [class~="bg-[#FAF9F6]"] *::selection,
+[class~="bg-[#0A192F]"] [class~="bg-white"]::selection,
+[class~="bg-[#0A192F]"] [class~="bg-white"] *::selection,
+[class~="bg-[#0A192F]"] [class~="bg-slate-50"]::selection,
+[class~="bg-[#0A192F]"] [class~="bg-slate-50"] *::selection,
+[class~="bg-[#0A192F]"] [class~="bg-[#E8F3FC]"]::selection,
+[class~="bg-[#0A192F]"] [class~="bg-[#E8F3FC]"] *::selection,
+[class~="bg-[#C5A059]"]::selection,
+[class~="bg-[#C5A059]"] *::selection,
+[class~="bg-[#D4AF37]"]::selection,
+[class~="bg-[#D4AF37]"] *::selection {
+  background-color: #0A192F;
+  color: #FFFFFF;
+}
+
