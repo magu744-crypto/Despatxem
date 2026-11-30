@@ -31,10 +31,10 @@ export const OfficialDuaModal: React.FC<OfficialDuaModalProps> = ({
       >
         
         {/* Top Control Bar */}
-        <div className="p-4 bg-[#0A192F] text-white flex items-center justify-between border-b border-[#C5A059]/30">
+        <div className="p-4 bg-[#2E4D51] text-white flex items-center justify-between border-b border-[#C8AB83]/30">
           <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-[#D4AF37]"></span>
-            <span className="text-xs font-mono font-bold tracking-wider uppercase text-[#D4AF37]">
+            <span className="w-2.5 h-2.5 rounded-full bg-[#EEC584]"></span>
+            <span className="text-xs font-mono font-bold tracking-wider uppercase text-[#EEC584]">
               {tx(
                 'DUA TELEMÀTIC OFICIAL · AGÈNCIA TRIBUTÀRIA (AEAT)',
                 'DUA TELEMÁTICO OFICIAL · AGENCIA TRIBUTARIA (AEAT)',
@@ -46,14 +46,14 @@ export const OfficialDuaModal: React.FC<OfficialDuaModalProps> = ({
           <div className="flex items-center gap-3">
             <button
               onClick={handlePrint}
-              className="px-3 py-1.5 bg-[#152E52] hover:bg-[#1f3d6b] text-[#D4AF37] text-xs font-semibold rounded-md transition-colors flex items-center gap-1.5 cursor-pointer border border-[#C5A059]/40"
+              className="px-3 py-1.5 bg-[#3B6267] hover:bg-[#477379] text-[#EEC584] text-xs font-semibold rounded-md transition-colors flex items-center gap-1.5 cursor-pointer border border-[#C8AB83]/40"
             >
               <Printer className="w-3.5 h-3.5" />
               {tx('Imprimir Exemplar DUA', 'Imprimir Ejemplar DUA', 'Print SAD Copy')}
             </button>
             <button
               onClick={onClose}
-              className="p-1.5 hover:bg-[#152E52] rounded-md text-slate-400 hover:text-white transition-colors cursor-pointer"
+              className="p-1.5 hover:bg-[#55868C] rounded-md text-slate-400 hover:text-white transition-colors cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
@@ -293,14 +293,14 @@ export const OfficialDuaModal: React.FC<OfficialDuaModalProps> = ({
 
           <div className="p-3 bg-slate-100 rounded border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[10px] text-slate-600">
             <span className="flex items-center gap-1.5">
-              <ShieldCheck className="w-4 h-4 text-[#C5A059] shrink-0" />
+              <ShieldCheck className="w-4 h-4 text-[#C8AB83] shrink-0" />
               {tx(
                 'Document electrònic transmès via servei web EDI SOAP amb el servidor central de l\'Agència Tributària.',
                 'Documento electrónico transmitido vía servicio web EDI SOAP con el servidor central de la Agencia Tributaria.',
                 'Electronic document transmitted via SOAP EDI web service to Spanish Tax Agency central servers.'
               )}
             </span>
-            <span className="font-bold text-[#0A192F]">
+            <span className="font-bold text-[#2E4D51]">
               {tx(
                 'Validesa Jurídica segons Codi Duaner de la Unió (CAU)',
                 'Validez Jurídica según Código Aduanero de la Unión (CAU)',
@@ -314,7 +314,7 @@ export const OfficialDuaModal: React.FC<OfficialDuaModalProps> = ({
         <div className="p-4 bg-slate-100 border-t border-slate-200 flex justify-end gap-3">
           <button
             onClick={onClose}
-            className="px-4 py-2 bg-[#0A192F] hover:bg-[#152E52] text-white text-xs font-semibold rounded-lg transition-colors cursor-pointer border border-[#C5A059]/40 hover:border-[#C5A059]"
+            className="px-4 py-2 bg-[#2E4D51] hover:bg-[#55868C] text-white text-xs font-semibold rounded-lg transition-colors cursor-pointer border border-[#C8AB83]/40 hover:border-[#C8AB83]"
           >
             {tx('Tancar Visualitzador', 'Cerrar Visor', 'Close Viewer')}
           </button>

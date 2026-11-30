@@ -113,9 +113,9 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
       >
         
         {/* Modal Header */}
-        <div className="p-5 sm:p-6 bg-[#0A192F] text-white flex items-start justify-between gap-4 border-b border-[#C5A059]/30">
+        <div className="p-5 sm:p-6 bg-[#2E4D51] text-white flex items-start justify-between gap-4 border-b border-[#C8AB83]/30">
           <div>
-            <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-[#D4AF37] mb-1">
+            <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-[#EEC584] mb-1">
               <span>{tx('EXPEDIENT DUANER:', 'EXPEDIENTE ADUANERO:', 'CUSTOMS DOSSIER:')} {localized.trackingNumber}</span>
               <span>·</span>
               <span>{tx('DUA AEAT:', 'DUA AEAT:', 'AEAT SAD:')} {localized.duaNumber}</span>
@@ -130,7 +130,7 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
 
           <button
             onClick={onClose}
-            className="p-1.5 rounded-lg bg-[#152E52] hover:bg-[#1f3d6b] text-slate-300 hover:text-white transition-colors cursor-pointer"
+            className="p-1.5 rounded-lg bg-[#55868C] hover:bg-[#477379] text-slate-300 hover:text-white transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
@@ -164,9 +164,9 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
 
           <button
             onClick={() => onViewOfficialDua(localized)}
-            className="px-3 py-1 bg-white hover:bg-slate-50 border border-slate-300 hover:border-[#C5A059] text-[#0A192F] font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer shadow-2xs flex items-center gap-1.5"
+            className="px-3 py-1 bg-white hover:bg-slate-50 border border-slate-300 hover:border-[#C8AB83] text-[#2E4D51] font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer shadow-2xs flex items-center gap-1.5"
           >
-            <FileText className="w-3.5 h-3.5 text-[#C5A059]" />
+            <FileText className="w-3.5 h-3.5 text-[#C8AB83]" />
             {tx('Veure DUA Oficial', 'Ver DUA Oficial', 'View Official SAD')}
           </button>
         </div>
@@ -176,7 +176,7 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
           <button
             onClick={() => setActiveTab('timeline')}
             className={`py-3 border-b-2 transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
-              activeTab === 'timeline' ? 'border-[#0A192F] text-[#0A192F]' : 'border-transparent hover:text-[#0A192F]'
+              activeTab === 'timeline' ? 'border-[#2E4D51] text-[#2E4D51]' : 'border-transparent hover:text-[#2E4D51]'
             }`}
           >
             {tx('Traçabilitat i Fites Duaneres', 'Trazabilidad e Hitos Aduaneros', 'Tracking & Customs Milestones')}
@@ -184,7 +184,7 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
           <button
             onClick={() => setActiveTab('duties')}
             className={`py-3 border-b-2 transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
-              activeTab === 'duties' ? 'border-[#0A192F] text-[#0A192F]' : 'border-transparent hover:text-[#0A192F]'
+              activeTab === 'duties' ? 'border-[#2E4D51] text-[#2E4D51]' : 'border-transparent hover:text-[#2E4D51]'
             }`}
           >
             {tx('Liquidació Tributària (Model 031)', 'Liquidación Tributaria (Modelo 031)', 'Tax Assessment (Form 031)')}
@@ -192,7 +192,7 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
           <button
             onClick={() => setActiveTab('documents')}
             className={`py-3 border-b-2 transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
-              activeTab === 'documents' ? 'border-[#0A192F] text-[#0A192F]' : 'border-transparent hover:text-[#0A192F]'
+              activeTab === 'documents' ? 'border-[#2E4D51] text-[#2E4D51]' : 'border-transparent hover:text-[#2E4D51]'
             }`}
           >
             {tx('Documents Oficials', 'Documentos Oficiales', 'Official Documents')} ({localized.documents.length})
@@ -200,19 +200,19 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
           <button
             onClick={() => setActiveTab('predictive')}
             className={`py-3 border-b-2 transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap shrink-0 ${
-              activeTab === 'predictive' ? 'border-[#0A192F] text-[#0A192F]' : 'border-transparent hover:text-[#0A192F]'
+              activeTab === 'predictive' ? 'border-[#2E4D51] text-[#2E4D51]' : 'border-transparent hover:text-[#2E4D51]'
             }`}
           >
-            <ShieldCheck className="w-3.5 h-3.5 text-[#C5A059]" />
+            <ShieldCheck className="w-3.5 h-3.5 text-[#C8AB83]" />
             {tx('Anàlisi Predictiva', 'Análisis Predictivo', 'Predictive Audit')} ({localized.predictiveAnalysis.complianceScore}%)
           </button>
           <button
             onClick={() => setActiveTab('chat')}
             className={`py-3 border-b-2 transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap shrink-0 ${
-              activeTab === 'chat' ? 'border-[#0A192F] text-[#0A192F]' : 'border-transparent hover:text-[#0A192F]'
+              activeTab === 'chat' ? 'border-[#2E4D51] text-[#2E4D51]' : 'border-transparent hover:text-[#2E4D51]'
             }`}
           >
-            <UserCheck className="w-3.5 h-3.5 text-[#C5A059]" />
+            <UserCheck className="w-3.5 h-3.5 text-[#C8AB83]" />
             {tx('Agent Assignat', 'Agente Asignado', 'Assigned Broker')} ({localized.assignedAgent.name.split(' ')[0]})
           </button>
         </div>
@@ -269,17 +269,17 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
             <div className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 
-                <div className="bg-[#0A192F] text-white rounded-xl p-5 space-y-4 border border-[#C5A059]/30">
-                  <div className="flex justify-between items-start border-b border-[#152E52] pb-3">
+                <div className="bg-[#2E4D51] text-white rounded-xl p-5 space-y-4 border border-[#C8AB83]/30">
+                  <div className="flex justify-between items-start border-b border-[#55868C] pb-3">
                     <div>
-                      <span className="text-[11px] uppercase tracking-wider text-[#D4AF37] font-mono block">
+                      <span className="text-[11px] uppercase tracking-wider text-[#EEC584] font-mono block">
                         {tx('Agència Tributària · Duanes', 'Agencia Tributaria · Aduanas', 'Spanish Tax Agency · Customs')}
                       </span>
                       <h4 className="font-bold text-sm text-white">
                         {tx('Liquidació d\'Importació Model 031', 'Liquidación de Importación Modelo 031', 'Import Duty Assessment Form 031')}
                       </h4>
                     </div>
-                    <span className="text-xs px-2 py-0.5 rounded bg-[#152E52] font-mono text-slate-300">
+                    <span className="text-xs px-2 py-0.5 rounded bg-[#55868C] font-mono text-slate-300">
                       {localized.duties.model031Reference}
                     </span>
                   </div>
@@ -293,7 +293,7 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
                     </div>
                     <div className="flex justify-between text-slate-300">
                       <span>{tx('Codi TARIC:', 'Código TARIC:', 'TARIC Code:')}</span>
-                      <span className="font-mono text-[#D4AF37]">
+                      <span className="font-mono text-[#EEC584]">
                         {localized.taricCode}
                       </span>
                     </div>
@@ -309,9 +309,9 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
                         {localized.duties.vatAmount.toLocaleString(localeCode, { minimumFractionDigits: 2 })} €
                       </span>
                     </div>
-                    <div className="pt-2 border-t border-[#152E52] flex justify-between font-bold text-sm text-white">
+                    <div className="pt-2 border-t border-[#55868C] flex justify-between font-bold text-sm text-white">
                       <span>{tx('Total Tributs AEAT:', 'Total Tributos AEAT:', 'Total AEAT Taxes:')}</span>
-                      <span className="font-mono tabular-nums text-[#D4AF37]">
+                      <span className="font-mono tabular-nums text-[#EEC584]">
                         {(localized.duties.dutyAmount + localized.duties.vatAmount).toLocaleString(localeCode, { minimumFractionDigits: 2 })} €
                       </span>
                     </div>
@@ -326,7 +326,7 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
                 </div>
 
                 <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 space-y-4">
-                  <h4 className="font-bold text-sm text-[#0A192F] border-b border-slate-200 pb-3">
+                  <h4 className="font-bold text-sm text-[#2E4D51] border-b border-slate-200 pb-3">
                     {tx('Despeses de Despatx i Terminal Portuària', 'Gastos de Despacho y Terminal Portuaria', 'Clearance & Port Terminal Fees')}
                   </h4>
 
@@ -334,28 +334,28 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
                     <div className="flex justify-between">
                       <span>
                         {tx('Honoraris Agent ', 'Honorarios Agente ', 'Brokerage Fee ')}
-                        <strong className="font-bold text-[#0A192F]">DESPATX</strong><strong className="font-bold text-[#C5A059]">EM</strong> (DUA):
+                        <strong className="font-bold text-[#2E4D51]">DESPATX</strong><strong className="font-bold text-[#C8AB83]">EM</strong> (DUA):
                       </span>
-                      <span className="font-mono font-medium text-[#0A192F]">
+                      <span className="font-mono font-medium text-[#2E4D51]">
                         {localized.duties.customsFee.toFixed(2)} €
                       </span>
                     </div>
                     <div className="flex justify-between">
                       <span>{tx('Manipulació Terminal (THC Port):', 'Manipulación Terminal (THC Puerto):', 'Terminal Handling (Port THC):')}</span>
-                      <span className="font-mono font-medium text-[#0A192F]">
+                      <span className="font-mono font-medium text-[#2E4D51]">
                         {localized.duties.thcTerminalFee.toFixed(2)} €
                       </span>
                     </div>
-                    <div className="pt-3 border-t border-slate-200 flex justify-between font-bold text-sm text-[#0A192F]">
+                    <div className="pt-3 border-t border-slate-200 flex justify-between font-bold text-sm text-[#2E4D51]">
                       <span>{tx('Total Previsió Operativa:', 'Total Previsión Operativa:', 'Total Operational Disbursement:')}</span>
-                      <span className="font-mono tabular-nums text-[#C5A059]">
+                      <span className="font-mono tabular-nums text-[#C8AB83]">
                         {localized.duties.totalPayable.toLocaleString(localeCode, { minimumFractionDigits: 2 })} €
                       </span>
                     </div>
                   </div>
 
                   <div className="p-3 rounded-lg bg-white border border-slate-200 text-xs text-slate-600">
-                    <p className="font-semibold text-[#0A192F] mb-1">
+                    <p className="font-semibold text-[#2E4D51] mb-1">
                       {tx('Diferiment d\'IVA a la Importació', 'Diferimiento de IVA a la Importación', 'Import VAT Deferral')}
                     </p>
                     {tx(
@@ -373,7 +373,7 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
           {activeTab === 'documents' && (
             <div className="space-y-3">
               {downloadedNotice && (
-                <div className="p-3 rounded-xl bg-[#0A192F] text-[#D4AF37] border border-[#C5A059]/40 text-xs font-semibold flex items-center gap-2">
+                <div className="p-3 rounded-xl bg-[#2E4D51] text-[#EEC584] border border-[#C8AB83]/40 text-xs font-semibold flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 shrink-0" />
                   <span>{downloadedNotice}</span>
                 </div>
@@ -383,17 +383,17 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
                 <div key={doc.id} className="p-4 bg-slate-50 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div className="flex items-center gap-3">
                     <div className="w-9 h-9 rounded bg-white border border-slate-200 flex items-center justify-center text-slate-700 shrink-0">
-                      <FileText className="w-5 h-5 text-[#C5A059]" />
+                      <FileText className="w-5 h-5 text-[#C8AB83]" />
                     </div>
                     <div>
-                      <h5 className="font-bold text-xs sm:text-sm text-[#0A192F]">
+                      <h5 className="font-bold text-xs sm:text-sm text-[#2E4D51]">
                         {doc.name}
                       </h5>
                       <div className="text-[11px] text-slate-500 font-mono mt-0.5">
                         {doc.filename} · {doc.size} · {tx('Carregat:', 'Cargado:', 'Uploaded:')} {doc.uploadedAt}
                       </div>
                       {doc.referenceCode && (
-                        <div className="text-[10px] text-[#C5A059] font-mono mt-0.5">
+                        <div className="text-[10px] text-[#C8AB83] font-mono mt-0.5">
                           {doc.referenceCode}
                         </div>
                       )}
@@ -404,15 +404,15 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
                     {doc.type === 'DUA' ? (
                       <button
                         onClick={() => onViewOfficialDua(localized)}
-                        className="px-3 py-1.5 bg-[#0A192F] hover:bg-[#152E52] text-white text-xs font-semibold rounded-lg transition-colors cursor-pointer flex items-center gap-1.5 border border-[#C5A059]/40 hover:border-[#C5A059]"
+                        className="px-3 py-1.5 bg-[#2E4D51] hover:bg-[#55868C] text-white text-xs font-semibold rounded-lg transition-colors cursor-pointer flex items-center gap-1.5 border border-[#C8AB83]/40 hover:border-[#C8AB83]"
                       >
-                        <Eye className="w-3.5 h-3.5 text-[#D4AF37]" />
+                        <Eye className="w-3.5 h-3.5 text-[#EEC584]" />
                         {tx('Obrir DUA', 'Abrir DUA', 'Open SAD')}
                       </button>
                     ) : (
                       <button
                         onClick={() => handleDownloadFile(doc.filename)}
-                        className="px-3 py-1.5 bg-white hover:bg-slate-100 border border-slate-300 hover:border-[#C5A059] text-slate-800 text-xs font-semibold rounded-lg transition-colors cursor-pointer flex items-center gap-1.5"
+                        className="px-3 py-1.5 bg-white hover:bg-slate-100 border border-slate-300 hover:border-[#C8AB83] text-slate-800 text-xs font-semibold rounded-lg transition-colors cursor-pointer flex items-center gap-1.5"
                       >
                         <Download className="w-3.5 h-3.5" />
                         {tx('Descarregar', 'Descargar', 'Download')}
@@ -426,9 +426,9 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
 
           {activeTab === 'predictive' && (
             <div className="space-y-5 text-xs">
-              <div className="p-4 bg-[#0A192F] text-white rounded-xl flex items-center justify-between border border-[#C5A059]/30">
+              <div className="p-4 bg-[#2E4D51] text-white rounded-xl flex items-center justify-between border border-[#C8AB83]/30">
                 <div>
-                  <span className="text-xs text-[#D4AF37] font-mono block">
+                  <span className="text-xs text-[#EEC584] font-mono block">
                     {tx('DIAGNÒSTIC PREVENTIU OEA-F', 'DIAGNÓSTICO PREVENTIVO OEA-F', 'PREVENTIVE AEO-F DIAGNOSTICS')}
                   </span>
                   <h4 className="text-sm font-bold text-white mt-0.5">
@@ -439,7 +439,7 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
                   </p>
                 </div>
                 <div className="text-right">
-                  <span className="text-3xl font-extrabold font-mono text-[#D4AF37]">
+                  <span className="text-3xl font-extrabold font-mono text-[#EEC584]">
                     {localized.predictiveAnalysis.complianceScore}%
                   </span>
                   <span className="text-[10px] text-slate-400 block font-mono">
@@ -449,7 +449,7 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
               </div>
 
               <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 space-y-3">
-                <h5 className="font-bold text-[#0A192F] text-xs uppercase tracking-wider">
+                <h5 className="font-bold text-[#2E4D51] text-xs uppercase tracking-wider">
                   {tx('Regles de Validació Duanera Automàtica (AEAT / VUA)', 'Reglas de Validación Aduanera Automática (AEAT / VUA)', 'Automated Customs Compliance Checks (AEAT / VUA)')}
                 </h5>
 
@@ -462,7 +462,7 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
                         <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
                       )}
                       <div>
-                        <div className="font-bold text-[#0A192F]">
+                        <div className="font-bold text-[#2E4D51]">
                           {rule.rule}
                         </div>
                         <div className="text-[11px] text-slate-600 mt-0.5">
@@ -477,7 +477,7 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
               <div className="p-4 bg-white border border-slate-200 rounded-xl text-slate-600 leading-relaxed text-[11px]">
                 <strong className="block mb-1">
                   {tx('Garantia de Transparència ', 'Garantía de Transparencia ', 'Transparency Guarantee ')}
-                  <span className="text-[#0A192F]">DESPATX</span><span className="text-[#C5A059]">EM</span>:
+                  <span className="text-[#2E4D51]">DESPATX</span><span className="text-[#C8AB83]">EM</span>:
                 </strong>
                 {tx(
                   'Tots els documents i missatges EDI intercanviats amb l\'Agència Tributària estan signats electrònicament amb certificat de representació directa homologat. En cas de circuit amb revisió documental o física, l\'agent col·legiat assignat actua immediatament per evitar qualsevol paralització de la mercaderia.',
@@ -493,11 +493,11 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
               
               <div className="p-3 bg-white border-b border-slate-200 flex items-center justify-between text-xs">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-7 h-7 rounded-full bg-[#0A192F] text-[#D4AF37] font-bold flex items-center justify-center text-xs border border-[#C5A059]/40">
+                  <div className="w-7 h-7 rounded-full bg-[#2E4D51] text-[#EEC584] font-bold flex items-center justify-center text-xs border border-[#C8AB83]/40">
                     {localized.assignedAgent.name.slice(0, 2).toUpperCase()}
                   </div>
                   <div>
-                    <span className="font-bold text-[#0A192F] block">{localized.assignedAgent.name}</span>
+                    <span className="font-bold text-[#2E4D51] block">{localized.assignedAgent.name}</span>
                     <span className="text-[10px] text-slate-500">{localized.assignedAgent.license}</span>
                   </div>
                 </div>
@@ -517,7 +517,7 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
                     <div
                       className={`px-3.5 py-2.5 rounded-xl text-xs leading-relaxed ${
                         msg.sender === 'user'
-                          ? 'bg-[#0A192F] text-white rounded-br-xs border border-[#C5A059]/30'
+                          ? 'bg-[#2E4D51] text-white rounded-br-xs border border-[#C8AB83]/30'
                           : 'bg-white border border-slate-200 text-slate-800 shadow-2xs rounded-bl-xs'
                       }`}
                     >
@@ -536,11 +536,11 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
                   value={inputMessage}
                   onChange={(e) => setInputMessage(e.target.value)}
                   placeholder={tx('Escriu a l\'agent de duanes col·legiat...', 'Escribe al agente de aduanas colegiado...', 'Write to your assigned customs broker...')}
-                  className="flex-1 px-3 py-1.5 text-xs bg-slate-100 rounded-lg border border-slate-200 text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#0A192F]"
+                  className="flex-1 px-3 py-1.5 text-xs bg-slate-100 rounded-lg border border-slate-200 text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#2E4D51]"
                 />
                 <button
                   type="submit"
-                  className="px-3 py-1.5 bg-[#C5A059] hover:bg-[#B38F46] text-[#0A192F] text-xs font-bold rounded-lg transition-colors cursor-pointer flex items-center gap-1 shadow-xs"
+                  className="px-3 py-1.5 bg-[#C8AB83] hover:bg-[#8A6C44] text-[#2E4D51] text-xs font-bold rounded-lg transition-colors cursor-pointer flex items-center gap-1 shadow-xs"
                 >
                   <Send className="w-3.5 h-3.5" />
                   {tx('Enviar', 'Enviar', 'Send')}
@@ -563,7 +563,7 @@ export const ShipmentDetailModal: React.FC<ShipmentDetailModalProps> = ({
           </span>
           <button
             onClick={onClose}
-            className="px-4 py-2 bg-[#0A192F] hover:bg-[#152E52] text-white font-semibold rounded-lg transition-colors cursor-pointer border border-[#C5A059]/40 hover:border-[#C5A059]"
+            className="px-4 py-2 bg-[#2E4D51] hover:bg-[#55868C] text-white font-semibold rounded-lg transition-colors cursor-pointer border border-[#C8AB83]/40 hover:border-[#C8AB83]"
           >
             {tx('Tancar', 'Cerrar', 'Close')}
           </button>

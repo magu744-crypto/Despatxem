@@ -36,19 +36,19 @@ export const ServiceCatalog: React.FC<ServiceCatalogProps> = ({
   };
 
   return (
-    <section id="serveis" className="py-16 sm:py-20 bg-[#E8F3FC] border-b border-[#0A192F]/10">
+    <section id="serveis" className="py-16 sm:py-20 bg-[#EFF4F4] border-b border-[#2E4D51]/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
-            <div className="text-xs font-bold uppercase tracking-wider text-[#B38F46] mb-2 flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-[#C5A059]"></span>
+            <div className="text-xs font-bold uppercase tracking-wider text-[#8A6C44] mb-2 flex items-center gap-1.5">
+              <span className="w-2 h-2 rounded-full bg-[#C8AB83]"></span>
               <span>
                 {tx('Contractació Directa de Serveis Duaners', 'Contratación Directa de Servicios Aduaneros', 'Direct Customs Brokerage Booking')}
               </span>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0A192F] text-balance">
+            <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#2E4D51] text-balance">
               {tx(
                 'Tarifes transparents per a la teva operativa de comerç exterior',
                 'Tarifas transparentes para tu operativa de comercio exterior',
@@ -56,7 +56,7 @@ export const ServiceCatalog: React.FC<ServiceCatalogProps> = ({
               )}
             </h2>
           </div>
-          <p className="text-sm text-[#333844] max-w-md">
+          <p className="text-sm text-[#354C4F] max-w-md">
             {tx(
               'Sense despeses ocultes ni sorpreses en la liquidació tributària. Facturació directa amb assignació d\'agent de duanes col·legiat.',
               'Sin gastos ocultos ni sorpresas en la liquidación tributaria. Facturación directa con asignación de agente de aduanas colegiado.',
@@ -66,15 +66,15 @@ export const ServiceCatalog: React.FC<ServiceCatalogProps> = ({
         </div>
 
         {/* Interactive Category Segmented Tabs */}
-        <div className="flex items-center gap-1.5 p-1 bg-white border border-[#0A192F]/15 rounded-xl max-w-full sm:max-w-fit mb-10 overflow-x-auto">
+        <div className="flex items-center gap-1.5 p-1 bg-white border border-[#2E4D51]/15 rounded-xl max-w-full sm:max-w-fit mb-10 overflow-x-auto">
           {categories.map((cat) => (
             <button
               key={cat.id}
               onClick={() => setActiveCategory(cat.id)}
               className={`px-3.5 py-1.5 text-xs font-bold rounded-lg transition-all whitespace-nowrap shrink-0 cursor-pointer ${
                 activeCategory === cat.id
-                  ? 'bg-[#0A192F] text-[#D4AF37] shadow-xs border border-[#C5A059]'
-                  : 'text-[#5A6372] hover:text-[#0A192F]'
+                  ? 'bg-[#2E4D51] text-[#EEC584] shadow-xs border border-[#C8AB83]'
+                  : 'text-[#526A6D] hover:text-[#2E4D51]'
               }`}
             >
               {cat.label}
@@ -88,44 +88,44 @@ export const ServiceCatalog: React.FC<ServiceCatalogProps> = ({
             <div
               key={service.id}
               className={`bg-white rounded-xl border p-6 flex flex-col justify-between transition-shadow hover:shadow-md ${
-                service.popular ? 'border-[#C5A059] shadow-sm relative ring-1 ring-[#C5A059]' : 'border-[#222630]/15'
+                service.popular ? 'border-[#C8AB83] shadow-sm relative ring-1 ring-[#C8AB83]' : 'border-[#36575C]/15'
               }`}
             >
               <div>
-                <div className="flex items-center justify-between text-xs text-[#5A6372] mb-3">
-                  <span className="font-bold text-[#0A192F]">
+                <div className="flex items-center justify-between text-xs text-[#526A6D] mb-3">
+                  <span className="font-bold text-[#2E4D51]">
                     {getCategoryBadgeLabel(service.category)}
                   </span>
-                  <span className="flex items-center gap-1 font-mono text-[#B38F46] font-semibold">
-                    <Clock className="w-3.5 h-3.5 text-[#C5A059]" />
+                  <span className="flex items-center gap-1 font-mono text-[#8A6C44] font-semibold">
+                    <Clock className="w-3.5 h-3.5 text-[#C8AB83]" />
                     {service.turnaroundTime}
                   </span>
                 </div>
 
-                <h3 className="text-lg font-bold text-[#0A192F] mb-1.5">
+                <h3 className="text-lg font-bold text-[#2E4D51] mb-1.5">
                   {service.title}
                 </h3>
-                <p className="text-xs text-[#5A6372] mb-4 leading-relaxed">
+                <p className="text-xs text-[#526A6D] mb-4 leading-relaxed">
                   {service.subtitle}
                 </p>
 
-                <div className="py-3 my-3 border-y border-[#222630]/10 flex items-baseline gap-2">
-                  <span className="text-3xl font-extrabold text-[#0A192F] font-mono tabular-nums">
+                <div className="py-3 my-3 border-y border-[#36575C]/10 flex items-baseline gap-2">
+                  <span className="text-3xl font-extrabold text-[#2E4D51] font-mono tabular-nums">
                     {service.price} €
                   </span>
-                  <span className="text-xs text-[#5A6372]">
+                  <span className="text-xs text-[#526A6D]">
                     {service.unit}
                   </span>
                 </div>
 
-                <p className="text-xs text-[#333844] mb-5 leading-relaxed">
+                <p className="text-xs text-[#354C4F] mb-5 leading-relaxed">
                   {service.description}
                 </p>
 
                 <ul className="space-y-2 mb-6">
                   {service.features.map((feature, idx) => (
-                    <li key={idx} className="flex items-start gap-2 text-xs text-[#333844]">
-                      <Check className="w-3.5 h-3.5 text-[#C5A059] shrink-0 mt-0.5" />
+                    <li key={idx} className="flex items-start gap-2 text-xs text-[#354C4F]">
+                      <Check className="w-3.5 h-3.5 text-[#C8AB83] shrink-0 mt-0.5" />
                       <span>{feature}</span>
                     </li>
                   ))}
@@ -136,8 +136,8 @@ export const ServiceCatalog: React.FC<ServiceCatalogProps> = ({
                 onClick={() => onSelectServiceToBook(service)}
                 className={`w-full py-2.5 px-4 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-2 cursor-pointer ${
                   service.popular
-                    ? 'bg-[#0A192F] text-[#D4AF37] hover:bg-[#152E52] border border-[#C5A059] shadow-xs'
-                    : 'bg-[#F4F5F7] text-[#0A192F] hover:bg-[#EAECEF] border border-[#222630]/15'
+                    ? 'bg-[#2E4D51] text-[#EEC584] hover:bg-[#55868C] hover:text-white border border-[#C8AB83] shadow-xs'
+                    : 'bg-[#F4F5F7] text-[#2E4D51] hover:bg-[#EAECEF] border border-[#36575C]/15'
                 }`}
               >
                 {tx('Contractar Servei', 'Contratar Servicio', 'Book Service')}
@@ -148,10 +148,10 @@ export const ServiceCatalog: React.FC<ServiceCatalogProps> = ({
         </div>
 
         {/* Highlight Feature Banner */}
-        <div className="mt-14 rounded-2xl border border-[#222630]/20 bg-[#0A192F] text-white overflow-hidden shadow-lg grid grid-cols-1 lg:grid-cols-12 items-stretch">
+        <div className="mt-14 rounded-2xl border border-[#36575C]/20 bg-[#2E4D51] text-white overflow-hidden shadow-lg grid grid-cols-1 lg:grid-cols-12 items-stretch">
           <div className="lg:col-span-6 p-8 lg:p-10 flex flex-col justify-center">
-            <div className="text-xs font-bold uppercase tracking-wider text-[#D4AF37] mb-2 flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-[#D4AF37]"></span>
+            <div className="text-xs font-bold uppercase tracking-wider text-[#EEC584] mb-2 flex items-center gap-1.5">
+              <span className="w-2 h-2 rounded-full bg-[#EEC584]"></span>
               <span>{tx('Terminal de Despatx Digitalitzada', 'Terminal de Despacho Digitalizada', 'Digitized Customs Clearance Hub')}</span>
             </div>
             <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
@@ -168,9 +168,9 @@ export const ServiceCatalog: React.FC<ServiceCatalogProps> = ({
                 'Our on-site dockside team handles Red Channel physical exams and Orange Channel documentary checks across Barcelona, Valencia, and Algeciras, cutting terminal hold times by over 70%.'
               )}
             </p>
-            <div className="grid grid-cols-2 gap-4 border-t border-[#C5A059]/20 pt-5 text-xs text-slate-300">
+            <div className="grid grid-cols-2 gap-4 border-t border-[#C8AB83]/20 pt-5 text-xs text-slate-300">
               <div>
-                <span className="font-bold text-[#D4AF37] block mb-0.5">
+                <span className="font-bold text-[#EEC584] block mb-0.5">
                   {tx('Representació Presencial', 'Representación Presencial', 'On-Site Representation')}
                 </span>
                 {tx(
@@ -180,7 +180,7 @@ export const ServiceCatalog: React.FC<ServiceCatalogProps> = ({
                 )}
               </div>
               <div>
-                <span className="font-bold text-[#D4AF37] block mb-0.5">
+                <span className="font-bold text-[#EEC584] block mb-0.5">
                   {tx('Garantia Global OEA', 'Garantía Global OEA', 'AEO Global Guarantee')}
                 </span>
                 {tx(

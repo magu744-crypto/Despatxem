@@ -66,7 +66,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
   const totalDutiesLiquidation = shipments.reduce((sum, s) => sum + s.duties.totalPayable, 0);
 
   return (
-    <div className="py-8 bg-[#E8F3FC] min-h-[calc(100vh-4.5rem)]">
+    <div className="py-8 bg-[#EFF4F4] min-h-[calc(100vh-4.5rem)]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         
         {/* Top Bar */}
@@ -74,16 +74,16 @@ export const Dashboard: React.FC<DashboardProps> = ({
           <div>
             <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-slate-500 mb-1">
               <span>
-                <span className="text-[#0A192F] font-black">DESPATX</span>
-                <span className="text-[#C5A059] font-black">EM</span>
-                <span className="text-[#0A192F] font-bold"> {tx('PORTAL B2B', 'PORTAL B2B', 'B2B PORTAL')}</span>
+                <span className="text-[#2E4D51] font-black">DESPATX</span>
+                <span className="text-[#C8AB83] font-black">EM</span>
+                <span className="text-[#2E4D51] font-bold"> {tx('PORTAL B2B', 'PORTAL B2B', 'B2B PORTAL')}</span>
               </span>
               <span>/</span>
               <span>{tx('EMPRESA: BIO-TECH CATALUNYA S.L.', 'EMPRESA: BIO-TECH CATALUNYA S.L.', 'COMPANY: BIO-TECH CATALUNYA S.L.')}</span>
               <span>/</span>
-              <span className="text-[#C5A059] font-bold">EORI: ESB64910291</span>
+              <span className="text-[#C8AB83] font-bold">EORI: ESB64910291</span>
             </div>
-            <h1 className="text-2xl sm:text-3xl font-extrabold text-[#0A192F] tracking-tight">
+            <h1 className="text-2xl sm:text-3xl font-extrabold text-[#2E4D51] tracking-tight">
               {tx(
                 'Panell de Control Duaner i Seguiment',
                 'Panel de Control Aduanero y Seguimiento',
@@ -95,9 +95,9 @@ export const Dashboard: React.FC<DashboardProps> = ({
           <div className="flex items-center gap-3">
             <button
               onClick={onOpenNewShipment}
-              className="px-4 py-2.5 bg-[#0A192F] hover:bg-[#152E52] text-white rounded-lg text-xs font-semibold flex items-center gap-2 transition-colors cursor-pointer shadow-xs border border-[#C5A059]/40 hover:border-[#C5A059]"
+              className="px-4 py-2.5 bg-[#2E4D51] hover:bg-[#55868C] text-white rounded-lg text-xs font-semibold flex items-center gap-2 transition-colors cursor-pointer shadow-xs border border-[#C8AB83]/40 hover:border-[#C8AB83]"
             >
-              <Plus className="w-4 h-4 text-[#D4AF37]" />
+              <Plus className="w-4 h-4 text-[#EEC584]" />
               {tx('Sol·licitar Nou Despatx DUA', 'Solicitar Nuevo Despacho DUA', 'Request New SAD Clearance')}
             </button>
           </div>
@@ -105,11 +105,11 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
         {/* Top 4 KPI Metrics */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-          <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs hover:border-[#C5A059]/40 transition-colors">
+          <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs hover:border-[#C8AB83]/40 transition-colors">
             <div className="text-xs font-medium text-slate-500 mb-1">
               {tx('Expedients Actius', 'Expedientes Activos', 'Active Dossiers')}
             </div>
-            <div className="text-2xl sm:text-3xl font-extrabold text-[#0A192F] font-mono tabular-nums">
+            <div className="text-2xl sm:text-3xl font-extrabold text-[#2E4D51] font-mono tabular-nums">
               {totalActive}
             </div>
             <div className="text-xs text-slate-500 mt-1">
@@ -117,7 +117,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
             </div>
           </div>
 
-          <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs hover:border-[#C5A059]/40 transition-colors">
+          <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs hover:border-[#C8AB83]/40 transition-colors">
             <div className="text-xs font-medium text-slate-500 mb-1">
               {tx('Llevants Concedits (Canal Verd)', 'Levantes Concedidos (Canal Verde)', 'Customs Released (Green Channel)')}
             </div>
@@ -129,7 +129,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
             </div>
           </div>
 
-          <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs hover:border-[#C5A059]/40 transition-colors">
+          <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs hover:border-[#C8AB83]/40 transition-colors">
             <div className="text-xs font-medium text-slate-500 mb-1">
               {tx('En Revisió Duanera (Taronja/Vermell)', 'En Revisión Aduanera (Naranja/Rojo)', 'Under Inspection (Orange/Red)')}
             </div>
@@ -141,11 +141,11 @@ export const Dashboard: React.FC<DashboardProps> = ({
             </div>
           </div>
 
-          <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs hover:border-[#C5A059]/40 transition-colors">
+          <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs hover:border-[#C8AB83]/40 transition-colors">
             <div className="text-xs font-medium text-slate-500 mb-1">
               {tx('Liquidació Tributs (Model 031)', 'Liquidación Tributos (Modelo 031)', 'Tax Assessments (Form 031)')}
             </div>
-            <div className="text-2xl sm:text-3xl font-extrabold text-[#C5A059] font-mono tabular-nums">
+            <div className="text-2xl sm:text-3xl font-extrabold text-[#C8AB83] font-mono tabular-nums">
               {totalDutiesLiquidation.toLocaleString(localeCode, { maximumFractionDigits: 0 })} €
             </div>
             <div className="text-xs text-slate-500 mt-1">
@@ -163,8 +163,8 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 onClick={() => setActiveTab('shipments')}
                 className={`px-3.5 py-1.5 text-xs rounded-lg transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
                   activeTab === 'shipments'
-                    ? 'bg-[#0A192F] text-[#D4AF37] font-semibold shadow-xs'
-                    : 'text-slate-600 hover:text-[#0A192F]'
+                    ? 'bg-[#2E4D51] text-[#EEC584] font-semibold shadow-xs'
+                    : 'text-slate-600 hover:text-[#2E4D51]'
                 }`}
               >
                 {tx('Seguiment d\'Enviaments', 'Seguimiento de Envíos', 'Shipment Tracking')} ({filteredShipments.length})
@@ -173,8 +173,8 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 onClick={() => setActiveTab('documents')}
                 className={`px-3.5 py-1.5 text-xs rounded-lg transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
                   activeTab === 'documents'
-                    ? 'bg-[#0A192F] text-[#D4AF37] font-semibold shadow-xs'
-                    : 'text-slate-600 hover:text-[#0A192F]'
+                    ? 'bg-[#2E4D51] text-[#EEC584] font-semibold shadow-xs'
+                    : 'text-slate-600 hover:text-[#2E4D51]'
                 }`}
               >
                 {tx('Gestor Documental DUA i AEAT', 'Gestor Documental DUA y AEAT', 'SAD & AEAT Document Vault')}
@@ -183,8 +183,8 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 onClick={() => setActiveTab('duty_ledger')}
                 className={`px-3.5 py-1.5 text-xs rounded-lg transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
                   activeTab === 'duty_ledger'
-                    ? 'bg-[#0A192F] text-[#D4AF37] font-semibold shadow-xs'
-                    : 'text-slate-600 hover:text-[#0A192F]'
+                    ? 'bg-[#2E4D51] text-[#EEC584] font-semibold shadow-xs'
+                    : 'text-slate-600 hover:text-[#2E4D51]'
                 }`}
               >
                 {tx('Model 031 i Aranzels', 'Modelo 031 y Aranceles', 'Form 031 & Duty Ledger')}
@@ -193,11 +193,11 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 onClick={() => setActiveTab('predictive_audit')}
                 className={`px-3.5 py-1.5 text-xs rounded-lg transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap shrink-0 ${
                   activeTab === 'predictive_audit'
-                    ? 'bg-[#0A192F] text-[#D4AF37] font-semibold shadow-xs'
-                    : 'text-slate-600 hover:text-[#0A192F]'
+                    ? 'bg-[#2E4D51] text-[#EEC584] font-semibold shadow-xs'
+                    : 'text-slate-600 hover:text-[#2E4D51]'
                 }`}
               >
-                <ShieldCheck className="w-3.5 h-3.5 text-[#C5A059]" />
+                <ShieldCheck className="w-3.5 h-3.5 text-[#C8AB83]" />
                 {tx('Pre-auditoria Predictiva', 'Pre-auditoría Predictiva', 'Predictive Pre-Audit')}
               </button>
             </div>
@@ -209,7 +209,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder={tx('Cercar DUA, referència, TARIC...', 'Buscar DUA, referencia, TARIC...', 'Search SAD, reference, TARIC...')}
-                className="w-full pl-9 pr-3 py-1.5 text-xs bg-white border border-slate-200 rounded-lg text-[#0A192F] placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#0A192F] focus:border-[#C5A059]"
+                className="w-full pl-9 pr-3 py-1.5 text-xs bg-white border border-slate-200 rounded-lg text-[#2E4D51] placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#2E4D51] focus:border-[#C8AB83]"
               />
             </div>
 
@@ -222,7 +222,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 onClick={() => setStatusFilter('all')}
                 className={`px-2.5 py-1 rounded-md transition-colors cursor-pointer whitespace-nowrap ${
                   statusFilter === 'all'
-                    ? 'bg-[#0A192F] text-[#D4AF37] font-semibold border border-[#C5A059]/40'
+                    ? 'bg-[#2E4D51] text-[#EEC584] font-semibold border border-[#C8AB83]/40'
                     : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-100'
                 }`}
               >
@@ -232,7 +232,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 onClick={() => setStatusFilter('transit')}
                 className={`px-2.5 py-1 rounded-md transition-colors cursor-pointer whitespace-nowrap ${
                   statusFilter === 'transit'
-                    ? 'bg-[#0A192F] text-[#D4AF37] font-semibold border border-[#C5A059]/40'
+                    ? 'bg-[#2E4D51] text-[#EEC584] font-semibold border border-[#C8AB83]/40'
                     : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-100'
                 }`}
               >
@@ -242,7 +242,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 onClick={() => setStatusFilter('customs')}
                 className={`px-2.5 py-1 rounded-md transition-colors cursor-pointer whitespace-nowrap ${
                   statusFilter === 'customs'
-                    ? 'bg-[#0A192F] text-[#D4AF37] font-semibold border border-[#C5A059]/40'
+                    ? 'bg-[#2E4D51] text-[#EEC584] font-semibold border border-[#C8AB83]/40'
                     : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-100'
                 }`}
               >
@@ -252,7 +252,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 onClick={() => setStatusFilter('cleared')}
                 className={`px-2.5 py-1 rounded-md transition-colors cursor-pointer whitespace-nowrap ${
                   statusFilter === 'cleared'
-                    ? 'bg-[#0A192F] text-[#D4AF37] font-semibold border border-[#C5A059]/40'
+                    ? 'bg-[#2E4D51] text-[#EEC584] font-semibold border border-[#C8AB83]/40'
                     : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-100'
                 }`}
               >
@@ -268,15 +268,15 @@ export const Dashboard: React.FC<DashboardProps> = ({
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse text-xs">
                 <thead>
-                  <tr className="bg-[#0A192F] border-b border-[#0A192F] text-slate-200 font-semibold">
-                    <th className="py-3 px-4 text-[#D4AF37]">{tx('Ref. i Núm. DUA', 'Ref. y Núm. DUA', 'Ref. & SAD No.')}</th>
-                    <th className="py-3 px-4 text-[#D4AF37]">{tx('Tipus i Transport', 'Tipo y Transporte', 'Type & Mode')}</th>
-                    <th className="py-3 px-4 text-[#D4AF37]">{tx('Ruta (Origen → Destí)', 'Ruta (Origen → Destino)', 'Route (Origin → Dest.)')}</th>
-                    <th className="py-3 px-4 text-[#D4AF37]">{tx('Codi TARIC i Mercaderia', 'Código TARIC y Mercancía', 'TARIC Code & Cargo')}</th>
-                    <th className="py-3 px-4 text-[#D4AF37]">{tx('Canal / Circuit AEAT', 'Canal / Circuito AEAT', 'AEAT Channel')}</th>
-                    <th className="py-3 px-4 text-[#D4AF37]">{tx('Agent Assignat', 'Agente Asignado', 'Assigned Broker')}</th>
-                    <th className="py-3 px-4 text-[#D4AF37] text-right">{tx('Tributs 031', 'Tributos 031', 'Taxes 031')}</th>
-                    <th className="py-3 px-4 text-[#D4AF37] text-center">{tx('Accions', 'Acciones', 'Actions')}</th>
+                  <tr className="bg-[#2E4D51] border-b border-[#2E4D51] text-slate-200 font-semibold">
+                    <th className="py-3 px-4 text-[#EEC584]">{tx('Ref. i Núm. DUA', 'Ref. y Núm. DUA', 'Ref. & SAD No.')}</th>
+                    <th className="py-3 px-4 text-[#EEC584]">{tx('Tipus i Transport', 'Tipo y Transporte', 'Type & Mode')}</th>
+                    <th className="py-3 px-4 text-[#EEC584]">{tx('Ruta (Origen → Destí)', 'Ruta (Origen → Destino)', 'Route (Origin → Dest.)')}</th>
+                    <th className="py-3 px-4 text-[#EEC584]">{tx('Codi TARIC i Mercaderia', 'Código TARIC y Mercancía', 'TARIC Code & Cargo')}</th>
+                    <th className="py-3 px-4 text-[#EEC584]">{tx('Canal / Circuit AEAT', 'Canal / Circuito AEAT', 'AEAT Channel')}</th>
+                    <th className="py-3 px-4 text-[#EEC584]">{tx('Agent Assignat', 'Agente Asignado', 'Assigned Broker')}</th>
+                    <th className="py-3 px-4 text-[#EEC584] text-right">{tx('Tributs 031', 'Tributos 031', 'Taxes 031')}</th>
+                    <th className="py-3 px-4 text-[#EEC584] text-center">{tx('Accions', 'Acciones', 'Actions')}</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100">
@@ -287,7 +287,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                       onClick={() => onSelectShipment(shp)}
                     >
                       <td className="py-3.5 px-4">
-                        <div className="font-bold text-[#0A192F] font-mono text-xs">
+                        <div className="font-bold text-[#2E4D51] font-mono text-xs">
                           {shp.trackingNumber}
                         </div>
                         <div className="text-[11px] text-slate-500 font-mono mt-0.5">
@@ -303,15 +303,15 @@ export const Dashboard: React.FC<DashboardProps> = ({
                           {localizeOperationType(shp.operationType, lang)} · {shp.incoterm}
                         </div>
                         <div className="flex items-center gap-1 text-[11px] text-slate-500 mt-0.5">
-                          {shp.mode === 'maritime' && <Ship className="w-3.5 h-3.5 text-[#C5A059]" />}
-                          {shp.mode === 'air' && <Plane className="w-3.5 h-3.5 text-[#D4AF37]" />}
+                          {shp.mode === 'maritime' && <Ship className="w-3.5 h-3.5 text-[#C8AB83]" />}
+                          {shp.mode === 'air' && <Plane className="w-3.5 h-3.5 text-[#EEC584]" />}
                           {shp.mode === 'road' && <Truck className="w-3.5 h-3.5 text-slate-700" />}
                           <span>{shp.vesselOrFlight.split('/')[0]}</span>
                         </div>
                       </td>
 
                       <td className="py-3.5 px-4">
-                        <div className="font-medium text-[#0A192F]">
+                        <div className="font-medium text-[#2E4D51]">
                           {shp.origin.city} ({shp.origin.code})
                         </div>
                         <div className="text-[11px] text-slate-500 flex items-center gap-1 mt-0.5">
@@ -323,7 +323,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                       </td>
 
                       <td className="py-3.5 px-4 max-w-xs">
-                        <div className="font-mono text-xs text-[#0A192F] font-semibold">
+                        <div className="font-mono text-xs text-[#2E4D51] font-semibold">
                           {shp.taricCode}
                         </div>
                         <div className="text-[11px] text-slate-500 truncate" title={shp.taricDescription}>
@@ -371,7 +371,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                       </td>
 
                       <td className="py-3.5 px-4">
-                        <div className="font-medium text-[#0A192F]">
+                        <div className="font-medium text-[#2E4D51]">
                           {shp.assignedAgent.name}
                         </div>
                         <div className="text-[11px] text-slate-500 font-mono">
@@ -380,10 +380,10 @@ export const Dashboard: React.FC<DashboardProps> = ({
                       </td>
 
                       <td className="py-3.5 px-4 text-right">
-                        <div className="font-mono font-semibold text-[#0A192F] tabular-nums">
+                        <div className="font-mono font-semibold text-[#2E4D51] tabular-nums">
                           {shp.duties.totalPayable.toLocaleString(localeCode, { minimumFractionDigits: 2, maximumFractionDigits: 2 })} €
                         </div>
-                        <div className={`text-[10px] font-medium ${shp.duties.paid ? 'text-emerald-700' : 'text-[#C5A059]'}`}>
+                        <div className={`text-[10px] font-medium ${shp.duties.paid ? 'text-emerald-700' : 'text-[#C8AB83]'}`}>
                           {shp.duties.paid
                             ? tx('Model 031 Liquidat', 'Modelo 031 Liquidado', 'Form 031 Settled')
                             : tx('Pendent de Pagament', 'Pendiente de Pago', 'Payment Pending')}
@@ -395,16 +395,16 @@ export const Dashboard: React.FC<DashboardProps> = ({
                           <button
                             onClick={() => onViewOfficialDua(shp)}
                             title={tx('Veure DUA oficial de l\'AEAT', 'Ver DUA oficial de la AEAT', 'View Official AEAT SAD')}
-                            className="p-1.5 hover:bg-slate-100 rounded text-slate-700 hover:text-[#0A192F] transition-colors cursor-pointer"
+                            className="p-1.5 hover:bg-slate-100 rounded text-slate-700 hover:text-[#2E4D51] transition-colors cursor-pointer"
                           >
-                            <FileText className="w-4 h-4 text-[#C5A059]" />
+                            <FileText className="w-4 h-4 text-[#C8AB83]" />
                           </button>
                           <button
                             onClick={() => onSelectShipment(shp)}
                             title={tx('Fitxa d\'expedient i traçabilitat', 'Ficha de expediente y trazabilidad', 'Dossier & tracking timeline')}
-                            className="p-1.5 hover:bg-slate-100 rounded text-slate-700 hover:text-[#0A192F] transition-colors cursor-pointer"
+                            className="p-1.5 hover:bg-slate-100 rounded text-slate-700 hover:text-[#2E4D51] transition-colors cursor-pointer"
                           >
-                            <ChevronRight className="w-4 h-4 text-[#0A192F]" />
+                            <ChevronRight className="w-4 h-4 text-[#2E4D51]" />
                           </button>
                         </div>
                       </td>
@@ -457,10 +457,10 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 <div key={doc.id} className="p-3.5 hover:bg-slate-50 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs">
                   <div className="flex items-center gap-3">
                     <div className="w-8 h-8 rounded bg-slate-100 flex items-center justify-center text-slate-700 shrink-0">
-                      <FileText className="w-4 h-4 text-[#C5A059]" />
+                      <FileText className="w-4 h-4 text-[#C8AB83]" />
                     </div>
                     <div>
-                      <div className="font-semibold text-[#0A192F]">
+                      <div className="font-semibold text-[#2E4D51]">
                         {doc.name}
                       </div>
                       <div className="text-[11px] text-slate-500 font-mono">
@@ -484,7 +484,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                         const relatedShipment = localizedShipments.find(s => s.trackingNumber === doc.shipmentNumber);
                         if (relatedShipment) onViewOfficialDua(relatedShipment);
                       }}
-                      className="px-2.5 py-1 text-xs font-semibold text-[#0A192F] bg-slate-100 hover:bg-[#0A192F] hover:text-[#D4AF37] border border-transparent hover:border-[#C5A059]/40 rounded transition-colors flex items-center gap-1 cursor-pointer"
+                      className="px-2.5 py-1 text-xs font-semibold text-[#2E4D51] bg-slate-100 hover:bg-[#2E4D51] hover:text-[#EEC584] border border-transparent hover:border-[#C8AB83]/40 rounded transition-colors flex items-center gap-1 cursor-pointer"
                     >
                       <Eye className="w-3.5 h-3.5" />
                       {tx('Visualitzar', 'Visualizar', 'Preview')}
@@ -501,7 +501,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
           <div className="bg-white rounded-xl border border-slate-200 shadow-xs p-6 space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <h3 className="text-base font-bold text-[#0A192F]">
+                <h3 className="text-base font-bold text-[#2E4D51]">
                   {tx('Llibre Registre de Liquidacions Duaneres (Model 031 AEAT)', 'Libro Registro de Liquidaciones Aduaneras (Modelo 031 AEAT)', 'Customs Duty & Tax Assessment Ledger (AEAT Form 031)')}
                 </h3>
                 <p className="text-xs text-slate-500 mt-0.5">
@@ -512,29 +512,29 @@ export const Dashboard: React.FC<DashboardProps> = ({
                   )}
                 </p>
               </div>
-              <div className="text-xs font-mono text-[#0A192F] font-bold bg-slate-100 border border-[#C5A059]/30 px-3 py-1.5 rounded-lg">
+              <div className="text-xs font-mono text-[#2E4D51] font-bold bg-slate-100 border border-[#C8AB83]/30 px-3 py-1.5 rounded-lg">
                 {tx('Total Acumulat:', 'Total Acumulado:', 'Cumulative Total:')}{' '}
-                <span className="text-[#C5A059]">{totalDutiesLiquidation.toLocaleString(localeCode, { minimumFractionDigits: 2 })} €</span>
+                <span className="text-[#C8AB83]">{totalDutiesLiquidation.toLocaleString(localeCode, { minimumFractionDigits: 2 })} €</span>
               </div>
             </div>
 
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse text-xs">
                 <thead>
-                  <tr className="bg-[#0A192F] border-b border-[#0A192F] text-slate-200 font-semibold">
-                    <th className="py-2.5 px-3 text-[#D4AF37]">{tx('Núm. Referència 031', 'Núm. Referencia 031', 'Form 031 Ref.')}</th>
-                    <th className="py-2.5 px-3 text-[#D4AF37]">{tx('Enviament', 'Envío', 'Shipment')}</th>
-                    <th className="py-2.5 px-3 text-right text-[#D4AF37]">{tx('Valor CIF (€)', 'Valor CIF (€)', 'CIF Value (€)')}</th>
-                    <th className="py-2.5 px-3 text-right text-[#D4AF37]">{tx('Aranzel Liquidat', 'Arancel Liquidado', 'Duty Assessed')}</th>
-                    <th className="py-2.5 px-3 text-right text-[#D4AF37]">{tx('IVA Importació', 'IVA Importación', 'Import VAT')}</th>
-                    <th className="py-2.5 px-3 text-right text-[#D4AF37]">{tx('Total Tributari', 'Total Tributario', 'Total Tax')}</th>
-                    <th className="py-2.5 px-3 text-center text-[#D4AF37]">{tx('Estat Pagament', 'Estado Pago', 'Payment Status')}</th>
+                  <tr className="bg-[#2E4D51] border-b border-[#2E4D51] text-slate-200 font-semibold">
+                    <th className="py-2.5 px-3 text-[#EEC584]">{tx('Núm. Referència 031', 'Núm. Referencia 031', 'Form 031 Ref.')}</th>
+                    <th className="py-2.5 px-3 text-[#EEC584]">{tx('Enviament', 'Envío', 'Shipment')}</th>
+                    <th className="py-2.5 px-3 text-right text-[#EEC584]">{tx('Valor CIF (€)', 'Valor CIF (€)', 'CIF Value (€)')}</th>
+                    <th className="py-2.5 px-3 text-right text-[#EEC584]">{tx('Aranzel Liquidat', 'Arancel Liquidado', 'Duty Assessed')}</th>
+                    <th className="py-2.5 px-3 text-right text-[#EEC584]">{tx('IVA Importació', 'IVA Importación', 'Import VAT')}</th>
+                    <th className="py-2.5 px-3 text-right text-[#EEC584]">{tx('Total Tributari', 'Total Tributario', 'Total Tax')}</th>
+                    <th className="py-2.5 px-3 text-center text-[#EEC584]">{tx('Estat Pagament', 'Estado Pago', 'Payment Status')}</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100 font-mono">
                   {localizedShipments.map((shp) => (
                     <tr key={shp.id} className="hover:bg-slate-50/70">
-                      <td className="py-3 px-3 font-semibold text-[#0A192F]">
+                      <td className="py-3 px-3 font-semibold text-[#2E4D51]">
                         {shp.duties.model031Reference}
                       </td>
                       <td className="py-3 px-3 text-slate-700">
@@ -549,12 +549,12 @@ export const Dashboard: React.FC<DashboardProps> = ({
                       <td className="py-3 px-3 text-right tabular-nums text-slate-800">
                         {shp.duties.vatAmount.toLocaleString(localeCode, { minimumFractionDigits: 2 })} € ({shp.duties.vatRatePercent}%)
                       </td>
-                      <td className="py-3 px-3 text-right tabular-nums font-bold text-[#0A192F]">
+                      <td className="py-3 px-3 text-right tabular-nums font-bold text-[#2E4D51]">
                         {shp.duties.totalPayable.toLocaleString(localeCode, { minimumFractionDigits: 2 })} €
                       </td>
                       <td className="py-3 px-3 text-center">
                         <span className={`text-[11px] font-sans font-semibold ${
-                          shp.duties.paid ? 'text-emerald-700' : 'text-[#C5A059]'
+                          shp.duties.paid ? 'text-emerald-700' : 'text-[#C8AB83]'
                         }`}>
                           {shp.duties.paid
                             ? tx('Pagat / Domiciliat', 'Pagado / Domiciliado', 'Paid / Direct Debit')
@@ -574,11 +574,11 @@ export const Dashboard: React.FC<DashboardProps> = ({
           <div className="bg-white rounded-xl border border-slate-200 shadow-xs p-6 space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
               <div>
-                <div className="flex items-center gap-2 text-xs font-semibold text-[#C5A059] uppercase tracking-wider mb-1">
-                  <ShieldCheck className="w-4 h-4 text-[#C5A059]" />
+                <div className="flex items-center gap-2 text-xs font-semibold text-[#C8AB83] uppercase tracking-wider mb-1">
+                  <ShieldCheck className="w-4 h-4 text-[#C8AB83]" />
                   {tx('Auditoria Predictiva OEA en Temps Real', 'Auditoría Predictiva OEA en Tiempo Real', 'Real-Time AEO Predictive Audit')}
                 </div>
-                <h3 className="text-lg font-bold text-[#0A192F]">
+                <h3 className="text-lg font-bold text-[#2E4D51]">
                   {tx('Pre-inspecció Algorítmica i Desactivació de Riscos Duaners', 'Pre-inspección Algorítmica y Desactivación de Riesgos Aduaneros', 'Algorithmic Pre-Inspection & Customs Risk Mitigation')}
                 </h3>
                 <p className="text-xs text-slate-500 mt-1">
@@ -602,11 +602,11 @@ export const Dashboard: React.FC<DashboardProps> = ({
               {localizedShipments.map((shp) => (
                 <div 
                   key={shp.id}
-                  className="p-5 rounded-xl border border-slate-200 hover:border-[#C5A059]/50 transition-colors bg-slate-50/50 flex flex-col md:flex-row md:items-start justify-between gap-6"
+                  className="p-5 rounded-xl border border-slate-200 hover:border-[#C8AB83]/50 transition-colors bg-slate-50/50 flex flex-col md:flex-row md:items-start justify-between gap-6"
                 >
                   <div className="space-y-3 flex-1">
                     <div className="flex flex-wrap items-center gap-3">
-                      <span className="font-bold text-[#0A192F] text-sm font-mono">
+                      <span className="font-bold text-[#2E4D51] text-sm font-mono">
                         {shp.trackingNumber}
                       </span>
                       <span className="text-xs text-slate-500 font-mono">
@@ -639,7 +639,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                       <span className="text-xs text-slate-500 font-mono block">
                         {tx('Conformitat Predictiva', 'Conformidad Predictiva', 'Predictive Compliance')}
                       </span>
-                      <span className="text-2xl font-extrabold font-mono text-[#0A192F]">
+                      <span className="text-2xl font-extrabold font-mono text-[#2E4D51]">
                         {shp.predictiveAnalysis.complianceScore}%
                       </span>
                       <div className="text-[11px] text-slate-600 mt-0.5">
@@ -655,10 +655,10 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
                     <button
                       onClick={() => onSelectShipment(shp)}
-                      className="px-3 py-1.5 bg-[#0A192F] hover:bg-[#152E52] text-white rounded-lg text-xs font-semibold transition-colors cursor-pointer flex items-center gap-1.5 border border-[#C5A059]/40 hover:border-[#C5A059]"
+                      className="px-3 py-1.5 bg-[#2E4D51] hover:bg-[#55868C] text-white rounded-lg text-xs font-semibold transition-colors cursor-pointer flex items-center gap-1.5 border border-[#C8AB83]/40 hover:border-[#C8AB83]"
                     >
                       {tx('Examinar Expedient', 'Examinar Expediente', 'Inspect Dossier')}
-                      <ChevronRight className="w-3.5 h-3.5 text-[#D4AF37]" />
+                      <ChevronRight className="w-3.5 h-3.5 text-[#EEC584]" />
                     </button>
                   </div>
 

@@ -76,12 +76,12 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
   return (
     <div className="bg-slate-50">
       {/* Corporate Hero Banner */}
-      <section className="bg-[#0A192F] text-white py-14 sm:py-20 border-b border-[#C5A059]/30">
+      <section className="bg-[#2E4D51] text-white py-14 sm:py-20 border-b border-[#C8AB83]/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-7 space-y-4">
-              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#D4AF37]">
-                <Landmark className="w-4 h-4 text-[#D4AF37]" />
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#EEC584]">
+                <Landmark className="w-4 h-4 text-[#EEC584]" />
                 <span>{tx('Qui Som · Empresa Col·legiada des de 1998', 'Quiénes Somos · Empresa Colegiada desde 1998', 'About Us · Chartered Firm Since 1998')}</span>
               </div>
               <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white text-balance leading-tight">
@@ -93,7 +93,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               </h1>
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
                 {tx('A ', 'En ', 'At ')}
-                <strong className="text-white">DESPATX</strong><strong className="text-[#D4AF37]">EM</strong>
+                <strong className="text-white">DESPATX</strong><strong className="text-[#EEC584]">EM</strong>
                 {tx(
                   ' combinem més de dues dècades de rigor jurídic portuari amb un motor digital predictiu. El nostre propòsit és eliminar l\'opacitat dels tràmits internacionals i donar a les empreses control absolut sobre la seva cadena de subministrament.',
                   ' combinamos más de dos décadas de rigor jurídico portuario con un motor digital predictivo. Nuestro propósito es eliminar la opacidad de los trámites internacionales y dar a las empresas control absoluto sobre su cadena de suministro.',
@@ -102,7 +102,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               </p>
             </div>
             <div className="lg:col-span-5">
-              <div className="rounded-2xl overflow-hidden border border-[#C5A059]/40 shadow-lg bg-[#152E52]">
+              <div className="rounded-2xl overflow-hidden border border-[#C8AB83]/40 shadow-lg bg-[#55868C]">
                 <img
                   src="https://images.unsplash.com/photo-1758518728154-d10275e0515e?auto=format&fit=crop&w=1400&q=85"
                   alt={tx(
@@ -119,8 +119,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
 
           {/* 4 Corporate Pillars */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-12">
-            <div className="p-5 rounded-xl bg-[#152E52]/60 border border-[#C5A059]/25">
-              <Scale className="w-5 h-5 text-[#D4AF37] mb-3" />
+            <div className="p-5 rounded-xl bg-[#55868C]/60 border border-[#C8AB83]/25">
+              <Scale className="w-5 h-5 text-[#EEC584] mb-3" />
               <div className="font-bold text-sm text-white mb-1">{tx('Seguretat Jurídica', 'Seguridad Jurídica', 'Legal Certainty')}</div>
               <p className="text-xs text-slate-300 leading-relaxed">
                 {tx(
@@ -130,8 +130,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 )}
               </p>
             </div>
-            <div className="p-5 rounded-xl bg-[#152E52]/60 border border-[#C5A059]/25">
-              <Cpu className="w-5 h-5 text-[#D4AF37] mb-3" />
+            <div className="p-5 rounded-xl bg-[#55868C]/60 border border-[#C8AB83]/25">
+              <Cpu className="w-5 h-5 text-[#EEC584] mb-3" />
               <div className="font-bold text-sm text-white mb-1">{tx('Pre-auditoria Digital', 'Pre-auditoría Digital', 'Digital Pre-Audit')}</div>
               <p className="text-xs text-slate-300 leading-relaxed">
                 {tx(
@@ -141,8 +141,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 )}
               </p>
             </div>
-            <div className="p-5 rounded-xl bg-[#152E52]/60 border border-[#C5A059]/25">
-              <Anchor className="w-5 h-5 text-[#D4AF37] mb-3" />
+            <div className="p-5 rounded-xl bg-[#55868C]/60 border border-[#C8AB83]/25">
+              <Anchor className="w-5 h-5 text-[#EEC584] mb-3" />
               <div className="font-bold text-sm text-white mb-1">{tx('Presència a Moll', 'Presencia en Muelle', 'Quayside Presence')}</div>
               <p className="text-xs text-slate-300 leading-relaxed">
                 {tx(
@@ -152,8 +152,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 )}
               </p>
             </div>
-            <div className="p-5 rounded-xl bg-[#152E52]/60 border border-[#C5A059]/25">
-              <Globe2 className="w-5 h-5 text-[#D4AF37] mb-3" />
+            <div className="p-5 rounded-xl bg-[#55868C]/60 border border-[#C8AB83]/25">
+              <Globe2 className="w-5 h-5 text-[#EEC584] mb-3" />
               <div className="font-bold text-sm text-white mb-1">{tx('Transparència Total', 'Transparencia Total', 'Full Transparency')}</div>
               <p className="text-xs text-slate-300 leading-relaxed">
                 {tx(
@@ -168,19 +168,19 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
       </section>
 
       {/* Team Section */}
-      <section className="py-16 bg-[#E8F3FC] border-b border-[#0A192F]/10">
+      <section className="py-16 bg-[#EFF4F4] border-b border-[#2E4D51]/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
             <div>
-              <div className="text-xs font-bold uppercase tracking-wider text-[#B38F46] mb-2 flex items-center gap-1.5">
-                <Users className="w-4 h-4 text-[#C5A059]" />
+              <div className="text-xs font-bold uppercase tracking-wider text-[#8A6C44] mb-2 flex items-center gap-1.5">
+                <Users className="w-4 h-4 text-[#C8AB83]" />
                 <span>{tx('Equip Directiu i Agents Col·legiats', 'Equipo Directivo y Agentes Colegiados', 'Leadership & Licensed Customs Brokers')}</span>
               </div>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0A192F] tracking-tight">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2E4D51] tracking-tight">
                 {tx('Especialistes amb llicència oficial al teu servei', 'Especialistas con licencia oficial a tu servicio', 'Chartered trade specialists at your service')}
               </h2>
             </div>
-            <p className="text-xs sm:text-sm text-[#5A6372] max-w-md">
+            <p className="text-xs sm:text-sm text-[#526A6D] max-w-md">
               {tx(
                 'Cada expedient té assignat un agent titular identificat per garantir resposta immediata davant qualsevol requeriment de l\'AEAT.',
                 'Cada expediente tiene asignado un agente titular identificado para garantizar respuesta inmediata ante cualquier requerimiento de la AEAT.',
@@ -193,30 +193,30 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             {teamMembers.map((member, idx) => (
               <div
                 key={idx}
-                className="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#C5A059]/60 transition-colors flex flex-col justify-between"
+                className="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#C8AB83]/60 transition-colors flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between gap-3 mb-4">
-                    <div className="w-12 h-12 rounded-xl bg-[#0A192F] text-[#D4AF37] font-extrabold text-base flex items-center justify-center border border-[#C5A059]/40">
+                    <div className="w-12 h-12 rounded-xl bg-[#2E4D51] text-[#EEC584] font-extrabold text-base flex items-center justify-center border border-[#C8AB83]/40">
                       {member.name.split(' ').slice(0, 2).map(n => n[0]).join('')}
                     </div>
-                    <span className="text-[11px] font-mono font-semibold text-[#B38F46]">
+                    <span className="text-[11px] font-mono font-semibold text-[#8A6C44]">
                       {member.experience}
                     </span>
                   </div>
-                  <h3 className="text-lg font-bold text-[#0A192F]">
+                  <h3 className="text-lg font-bold text-[#2E4D51]">
                     {member.name}
                   </h3>
-                  <div className="text-xs font-semibold text-[#C5A059] mt-0.5 mb-2">
+                  <div className="text-xs font-semibold text-[#C8AB83] mt-0.5 mb-2">
                     {member.role}
                   </div>
-                  <p className="text-xs text-[#333844] leading-relaxed mb-4">
+                  <p className="text-xs text-[#354C4F] leading-relaxed mb-4">
                     {member.specialty}
                   </p>
                 </div>
 
                 <div className="pt-3 border-t border-slate-200 text-[11px] font-mono text-slate-500 flex items-center gap-1.5">
-                  <Award className="w-3.5 h-3.5 text-[#C5A059] shrink-0" />
+                  <Award className="w-3.5 h-3.5 text-[#C8AB83] shrink-0" />
                   <span>{member.license}</span>
                 </div>
               </div>
@@ -228,7 +228,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
       <CertificationsAndTrust />
 
       {/* Bottom CTA */}
-      <section className="py-14 bg-[#0A192F] text-white">
+      <section className="py-14 bg-[#2E4D51] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <h3 className="text-2xl font-bold text-white">
@@ -248,7 +248,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 onNavigate('contact');
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="px-5 py-3 bg-[#C5A059] hover:bg-[#D4AF37] text-[#0A192F] rounded-lg text-xs font-bold transition-colors flex items-center gap-2 cursor-pointer"
+              className="px-5 py-3 bg-[#C8AB83] hover:bg-[#EEC584] text-[#2E4D51] rounded-lg text-xs font-bold transition-colors flex items-center gap-2 cursor-pointer"
             >
               {tx('Contactar amb un Agent', 'Contactar con un Agente', 'Speak with a Broker')}
               <ArrowRight className="w-4 h-4" />
@@ -258,7 +258,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 onNavigate('services');
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="px-5 py-3 bg-[#152E52] hover:bg-[#1e3d6b] text-white border border-[#C5A059]/40 rounded-lg text-xs font-semibold transition-colors cursor-pointer"
+              className="px-5 py-3 bg-[#55868C] hover:bg-[#477379] text-white border border-[#C8AB83]/40 rounded-lg text-xs font-semibold transition-colors cursor-pointer"
             >
               {tx('Veure Catàleg de Serveis', 'Ver Catálogo de Servicios', 'Browse Service Catalog')}
             </button>

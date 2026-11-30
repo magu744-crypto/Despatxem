@@ -111,12 +111,12 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#E8F3FC] text-slate-900">
+    <div className="min-h-screen flex flex-col bg-[#EFF4F4] text-slate-900">
       
       {/* Toast feedback banner */}
       {toastNotification && (
-        <div className="fixed top-20 right-4 z-50 bg-[#0A192F] text-white px-4 py-3 rounded-xl shadow-xl border border-[#C5A059]/40 flex items-center gap-3 text-xs animate-in slide-in-from-top-2 duration-200 max-w-[calc(100vw-2rem)]">
-          <CheckCircle2 className="w-4 h-4 text-[#D4AF37] shrink-0" />
+        <div className="fixed top-20 right-4 z-50 bg-[#2E4D51] text-white px-4 py-3 rounded-xl shadow-xl border border-[#C8AB83]/40 flex items-center gap-3 text-xs animate-in slide-in-from-top-2 duration-200 max-w-[calc(100vw-2rem)]">
+          <CheckCircle2 className="w-4 h-4 text-[#EEC584] shrink-0" />
           <span>{toastNotification}</span>
         </div>
       )}
@@ -168,10 +168,10 @@ export default function App() {
             <CertificationsAndTrust showFictitiousNotice />
 
             {/* Direct Dashboard Callout Section */}
-            <section className="py-16 bg-[#0A192F] text-white border-t border-[#C5A059]/20">
+            <section className="py-16 bg-[#2E4D51] text-white border-t border-[#C8AB83]/20">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-8">
                 <div>
-                  <span className="text-xs font-mono text-[#D4AF37] uppercase tracking-wider block mb-2 font-semibold">
+                  <span className="text-xs font-mono text-[#EEC584] uppercase tracking-wider block mb-2 font-semibold">
                     {tx('Espai per a Empreses Importadores i Exportadores', 'Espacio para Empresas Importadoras y Exportadoras', 'Portal for Importers & Exporters')}
                   </span>
                   <h3 className="text-2xl sm:text-3xl font-bold text-white text-balance">
@@ -189,10 +189,10 @@ export default function App() {
                 <div className="flex items-center gap-4 shrink-0">
                   <button
                     onClick={() => navigateTo('dashboard')}
-                    className="px-6 py-3 bg-[#C5A059] hover:bg-[#B38F46] text-[#0A192F] rounded-lg text-xs sm:text-sm font-bold transition-colors flex items-center gap-2 cursor-pointer shadow-xs"
+                    className="px-6 py-3 bg-[#C8AB83] hover:bg-[#8A6C44] text-[#2E4D51] rounded-lg text-xs sm:text-sm font-bold transition-colors flex items-center gap-2 cursor-pointer shadow-xs"
                   >
                     {tx('Entrar al Panell B2B', 'Entrar al Panel B2B', 'Open B2B Dashboard')}
-                    <ArrowRight className="w-4 h-4 text-[#0A192F]" />
+                    <ArrowRight className="w-4 h-4 text-[#2E4D51]" />
                   </button>
                 </div>
               </div>
@@ -202,11 +202,11 @@ export default function App() {
 
         {currentView === 'services' && (
           <div>
-            <section className="bg-[#0A192F] text-white py-12 sm:py-16 border-b border-[#C5A059]/30">
+            <section className="bg-[#2E4D51] text-white py-12 sm:py-16 border-b border-[#C8AB83]/30">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="max-w-3xl space-y-3">
-                  <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#D4AF37]">
-                    <PackageCheck className="w-4 h-4 text-[#D4AF37]" />
+                  <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#EEC584]">
+                    <PackageCheck className="w-4 h-4 text-[#EEC584]" />
                     <span>{tx('Catàleg Integral de Comerç Exterior', 'Catálogo Integral de Comercio Exterior', 'Complete Foreign Trade Catalog')}</span>
                   </div>
                   <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">

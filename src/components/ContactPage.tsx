@@ -34,7 +34,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
         'Terminales BEST, APM, Zona Franca (ADT) y Aeropuerto BCN',
         'BEST, APM Terminals, Free Trade Zone (ADT) & BCN Airport'
       ),
-      icon: <Anchor className="w-4 h-4 text-[#D4AF37]" />,
+      icon: <Anchor className="w-4 h-4 text-[#EEC584]" />,
     },
     {
       city: tx('València · Delegació Portuària', 'Valencia · Delegación Portuaria', 'Valencia · Port Branch'),
@@ -50,7 +50,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
         'CSP Iberian Terminal, controles fitosanitarios y agroalimentarios',
         'CSP Iberian Terminal, phytosanitary & agri-food inspections'
       ),
-      icon: <Building2 className="w-4 h-4 text-[#D4AF37]" />,
+      icon: <Building2 className="w-4 h-4 text-[#EEC584]" />,
     },
     {
       city: tx('Aeroport BCN El Prat · Càrrega Aèria', 'Aeropuerto BCN El Prat · Carga Aérea', 'BCN El Prat Airport · Air Cargo'),
@@ -66,7 +66,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
         'Mercancía urgente, farmacéutica AEMPS y recambios industriales AOG',
         'Priority cargo, AEMPS pharma cold-chain & AOG industrial spares'
       ),
-      icon: <Plane className="w-4 h-4 text-[#D4AF37]" />,
+      icon: <Plane className="w-4 h-4 text-[#EEC584]" />,
     },
   ];
 
@@ -96,13 +96,13 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
   };
 
   return (
-    <div className="bg-[#E8F3FC]">
+    <div className="bg-[#EFF4F4]">
       {/* Header Banner */}
-      <section className="bg-[#0A192F] text-white py-12 sm:py-16 border-b border-[#C5A059]/30">
+      <section className="bg-[#2E4D51] text-white py-12 sm:py-16 border-b border-[#C8AB83]/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#D4AF37]">
-              <Phone className="w-4 h-4 text-[#D4AF37]" />
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#EEC584]">
+              <Phone className="w-4 h-4 text-[#EEC584]" />
               <span>{tx('Atenció Directa amb Agents Col·legiats', 'Atención Directa con Agentes Colegiados', 'Direct Support from Licensed Brokers')}</span>
             </div>
             <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
@@ -122,19 +122,19 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
       {/* Educational / Fictitious Project Notice */}
       <section className="pt-8 sm:pt-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white border-2 border-[#C5A059] rounded-xl p-4 sm:p-5 flex items-start gap-3.5 shadow-2xs">
-            <div className="w-9 h-9 rounded-lg bg-[#0A192F] text-[#D4AF37] flex items-center justify-center shrink-0 mt-0.5">
+          <div className="bg-white border-2 border-[#C8AB83] rounded-xl p-4 sm:p-5 flex items-start gap-3.5 shadow-2xs">
+            <div className="w-9 h-9 rounded-lg bg-[#2E4D51] text-[#EEC584] flex items-center justify-center shrink-0 mt-0.5">
               <GraduationCap className="w-5 h-5" />
             </div>
             <div className="space-y-1 text-xs sm:text-sm">
-              <h2 className="font-extrabold text-[#0A192F] uppercase tracking-wide text-xs">
+              <h2 className="font-extrabold text-[#2E4D51] uppercase tracking-wide text-xs">
                 {tx(
                   'Avís: Web Fictícia amb Finalitat Educativa',
                   'Aviso: Web Ficticia con Finalidad Educativa',
                   'Notice: Fictitious Website for Educational Purposes'
                 )}
               </h2>
-              <p className="text-[#333844] leading-relaxed">
+              <p className="text-[#354C4F] leading-relaxed">
                 {tx(
                   'Aquesta plataforma web (DESPATXEM) és un projecte completament fictici i creat amb finalitat exclusivament educativa. Totes les adreces, telèfons, correus electrònics, delegacions, tarifes i dades duaneres mostrades són simulades; l\'enviament del formulari genera únicament una confirmació local de demostració sense validesa comercial ni tràmit oficial davant l\'AEAT.',
                   'Esta plataforma web (DESPATXEM) es un proyecto completamente ficticio y creado con finalidad exclusivamente educativa. Todas las direcciones, teléfonos, correos electrónicos, delegaciones, tarifas y datos aduaneros mostrados son simulados; el envío del formulario genera únicamente una confirmación local de demostración sin validez comercial ni trámite oficial ante la AEAT.',
@@ -152,10 +152,10 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
           
           {/* Left: Contact Form */}
           <div className="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-xs p-6 sm:p-8">
-            <h2 className="text-xl font-bold text-[#0A192F] mb-1">
+            <h2 className="text-xl font-bold text-[#2E4D51] mb-1">
               {tx('Sol·licitud de Consulta o Pressupost Tancat', 'Solicitud de Consulta o Presupuesto Cerrado', 'Advisory Inquiry or Fixed Quote Request')}
             </h2>
-            <p className="text-xs text-[#5A6372] mb-6">
+            <p className="text-xs text-[#526A6D] mb-6">
               {tx(
                 'Compromís de resposta tècnica per part d\'un agent col·legiat en menys de 120 minuts laborables.',
                 'Compromiso de respuesta técnica por parte de un agente colegiado en menos de 120 minutos laborables.',
@@ -164,8 +164,8 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
             </p>
 
             {submittedTicket ? (
-              <div className="p-6 rounded-xl bg-[#0A192F] text-white border border-[#C5A059]/40 space-y-4">
-                <div className="flex items-center gap-2.5 text-[#D4AF37] font-bold text-base">
+              <div className="p-6 rounded-xl bg-[#2E4D51] text-white border border-[#C8AB83]/40 space-y-4">
+                <div className="flex items-center gap-2.5 text-[#EEC584] font-bold text-base">
                   <CheckCircle2 className="w-5 h-5" />
                   <span>{tx('Sol·licitud enviada correctament', 'Solicitud enviada correctamente', 'Request submitted successfully')}</span>
                 </div>
@@ -173,7 +173,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
                   {tx('Hem registrat la consulta per a ', 'Hemos registrado la consulta para ', 'We have logged the inquiry for ')}
                   <strong className="text-white">{companyName}</strong>
                   {tx(' amb el codi de seguiment ', ' con el código de seguimiento ', ' under tracking ID ')}
-                  <strong className="font-mono text-[#D4AF37]">{submittedTicket}</strong>.{' '}
+                  <strong className="font-mono text-[#EEC584]">{submittedTicket}</strong>.{' '}
                   {tx('Hem enviat còpia de confirmació a ', 'Hemos enviado copia de confirmación a ', 'A confirmation copy was simulated for ')}
                   <strong className="text-white">{email}</strong>.
                 </p>
@@ -183,7 +183,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
                     setSubmittedTicket(null);
                     setMessage('');
                   }}
-                  className="px-4 py-2 bg-[#C5A059] hover:bg-[#D4AF37] text-[#0A192F] rounded-lg text-xs font-bold transition-colors cursor-pointer"
+                  className="px-4 py-2 bg-[#C8AB83] hover:bg-[#EEC584] text-[#2E4D51] rounded-lg text-xs font-bold transition-colors cursor-pointer"
                 >
                   {tx('Enviar una altra consulta', 'Enviar otra consulta', 'Submit another inquiry')}
                 </button>
@@ -192,7 +192,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
               <form onSubmit={handleSubmit} className="space-y-4 text-xs">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block font-bold text-[#0A192F] mb-1.5">
+                    <label className="block font-bold text-[#2E4D51] mb-1.5">
                       {tx('Empresa / Raó Social *', 'Empresa / Razón Social *', 'Company / Legal Name *')}
                     </label>
                     <input
@@ -201,11 +201,11 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
                       value={companyName}
                       onChange={(e) => setCompanyName(e.target.value)}
                       placeholder={tx('Ex: Bio-Tech Catalunya S.L.', 'Ej: Bio-Tech Catalunya S.L.', 'e.g. Mediterranean Tech S.L.')}
-                      className="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-[#0A192F] focus:outline-none focus:ring-2 focus:ring-[#0A192F] focus:border-[#C5A059]"
+                      className="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-[#2E4D51] focus:outline-none focus:ring-2 focus:ring-[#2E4D51] focus:border-[#C8AB83]"
                     />
                   </div>
                   <div>
-                    <label className="block font-bold text-[#0A192F] mb-1.5">
+                    <label className="block font-bold text-[#2E4D51] mb-1.5">
                       {tx('NIF / Codi EORI (Opcional)', 'NIF / Código EORI (Opcional)', 'Tax ID / EORI Number (Optional)')}
                     </label>
                     <input
@@ -213,14 +213,14 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
                       value={eoriOrNif}
                       onChange={(e) => setEoriOrNif(e.target.value)}
                       placeholder={tx('Ex: ESB64910291', 'Ej: ESB64910291', 'e.g. ESB64910291')}
-                      className="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 font-mono text-[#0A192F] focus:outline-none focus:ring-2 focus:ring-[#0A192F] focus:border-[#C5A059]"
+                      className="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 font-mono text-[#2E4D51] focus:outline-none focus:ring-2 focus:ring-[#2E4D51] focus:border-[#C8AB83]"
                     />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block font-bold text-[#0A192F] mb-1.5">
+                    <label className="block font-bold text-[#2E4D51] mb-1.5">
                       {tx('Correu Electrònic Corporatiu *', 'Correo Electrónico Corporativo *', 'Corporate Email *')}
                     </label>
                     <input
@@ -229,11 +229,11 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder={tx('operacions@empresa.cat', 'operaciones@empresa.es', 'trade@company.com')}
-                      className="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-[#0A192F] focus:outline-none focus:ring-2 focus:ring-[#0A192F] focus:border-[#C5A059]"
+                      className="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-[#2E4D51] focus:outline-none focus:ring-2 focus:ring-[#2E4D51] focus:border-[#C8AB83]"
                     />
                   </div>
                   <div>
-                    <label className="block font-bold text-[#0A192F] mb-1.5">
+                    <label className="block font-bold text-[#2E4D51] mb-1.5">
                       {tx('Telèfon de Contacte', 'Teléfono de Contacto', 'Phone Number')}
                     </label>
                     <input
@@ -241,19 +241,19 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+34 600 000 000"
-                      className="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-[#0A192F] focus:outline-none focus:ring-2 focus:ring-[#0A192F] focus:border-[#C5A059]"
+                      className="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-[#2E4D51] focus:outline-none focus:ring-2 focus:ring-[#2E4D51] focus:border-[#C8AB83]"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label className="block font-bold text-[#0A192F] mb-1.5">
+                  <label className="block font-bold text-[#2E4D51] mb-1.5">
                     {tx('Àrea de Consulta Duanera', 'Área de Consulta Aduanera', 'Customs Inquiry Area')}
                   </label>
                   <select
                     value={topicKey}
                     onChange={(e) => setTopicKey(e.target.value)}
-                    className="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-[#0A192F] focus:outline-none focus:ring-2 focus:ring-[#0A192F] focus:border-[#C5A059]"
+                    className="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-[#2E4D51] focus:outline-none focus:ring-2 focus:ring-[#2E4D51] focus:border-[#C8AB83]"
                   >
                     {topics.map((tp) => (
                       <option key={tp.key} value={tp.key}>
@@ -264,7 +264,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
                 </div>
 
                 <div>
-                  <label className="block font-bold text-[#0A192F] mb-1.5">
+                  <label className="block font-bold text-[#2E4D51] mb-1.5">
                     {tx('Detalls de l\'Operació o Consulta *', 'Detalles de la Operación o Consulta *', 'Shipment or Inquiry Details *')}
                   </label>
                   <textarea
@@ -277,18 +277,18 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
                       'Indícanos origen/destino, tipo de mercancía, Incoterm o número de contenedor/DUA si ya dispones de él...',
                       'Tell us origin/destination, cargo description, Incoterm, or container/SAD reference if available...'
                     )}
-                    className="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-[#0A192F] focus:outline-none focus:ring-2 focus:ring-[#0A192F] focus:border-[#C5A059]"
+                    className="w-full bg-slate-50 border border-slate-300 rounded-lg px-3.5 py-2.5 text-[#2E4D51] focus:outline-none focus:ring-2 focus:ring-[#2E4D51] focus:border-[#C8AB83]"
                   />
                 </div>
 
                 <div className="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div className="flex items-center gap-2 text-[11px] text-slate-500">
-                    <ShieldCheck className="w-4 h-4 text-[#C5A059] shrink-0" />
+                    <ShieldCheck className="w-4 h-4 text-[#C8AB83] shrink-0" />
                     <span>{tx('Confidencialitat garantida sota secret professional OEA.', 'Confidencialidad garantizada bajo secreto profesional OEA.', 'Confidentiality guaranteed under AEO professional privilege.')}</span>
                   </div>
                   <button
                     type="submit"
-                    className="px-6 py-3 bg-[#C5A059] hover:bg-[#D4AF37] text-[#0A192F] font-bold rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-xs"
+                    className="px-6 py-3 bg-[#C8AB83] hover:bg-[#EEC584] text-[#2E4D51] font-bold rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-xs"
                   >
                     <Send className="w-4 h-4" />
                     {tx('Enviar Sol·licitud', 'Enviar Solicitud', 'Send Request')}
@@ -301,9 +301,9 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
           {/* Right: Direct Guard Line + Offices */}
           <div className="lg:col-span-5 space-y-5">
             
-            <div className="bg-[#0A192F] text-white rounded-2xl p-6 border border-[#C5A059]/40 space-y-4">
+            <div className="bg-[#2E4D51] text-white rounded-2xl p-6 border border-[#C8AB83]/40 space-y-4">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-mono uppercase tracking-wider text-[#D4AF37] font-bold">
+                <span className="text-xs font-mono uppercase tracking-wider text-[#EEC584] font-bold">
                   {tx('Guàrdia Duanera 24/7', 'Guardia Aduanera 24/7', '24/7 Customs On-Call Desk')}
                 </span>
                 <span className="flex items-center gap-1.5 text-[11px] text-emerald-400 font-mono">
@@ -316,11 +316,11 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
               </h3>
               <div className="space-y-2.5 text-xs text-slate-300 pt-1">
                 <div className="flex items-center gap-2.5">
-                  <Phone className="w-4 h-4 text-[#D4AF37] shrink-0" />
+                  <Phone className="w-4 h-4 text-[#EEC584] shrink-0" />
                   <span className="font-mono font-bold text-white text-sm">+34 93 223 98 00</span>
                 </div>
                 <div className="flex items-center gap-2.5">
-                  <Mail className="w-4 h-4 text-[#D4AF37] shrink-0" />
+                  <Mail className="w-4 h-4 text-[#EEC584] shrink-0" />
                   <span className="font-mono text-white">duanes@despatxem.cat</span>
                 </div>
               </div>
@@ -330,25 +330,25 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onShowNotification }) 
               {offices.map((office, idx) => (
                 <div
                   key={idx}
-                  className="bg-white rounded-xl border border-slate-200 p-5 space-y-2 hover:border-[#C5A059]/50 transition-colors"
+                  className="bg-white rounded-xl border border-slate-200 p-5 space-y-2 hover:border-[#C8AB83]/50 transition-colors"
                 >
                   <div className="flex items-center gap-2.5">
-                    <div className="w-8 h-8 rounded-lg bg-[#0A192F] flex items-center justify-center shrink-0">
+                    <div className="w-8 h-8 rounded-lg bg-[#2E4D51] flex items-center justify-center shrink-0">
                       {office.icon}
                     </div>
-                    <h4 className="font-bold text-sm text-[#0A192F]">
+                    <h4 className="font-bold text-sm text-[#2E4D51]">
                       {office.city}
                     </h4>
                   </div>
-                  <div className="text-xs text-[#333844] flex items-start gap-2 pt-1">
-                    <MapPin className="w-3.5 h-3.5 text-[#C5A059] shrink-0 mt-0.5" />
+                  <div className="text-xs text-[#354C4F] flex items-start gap-2 pt-1">
+                    <MapPin className="w-3.5 h-3.5 text-[#C8AB83] shrink-0 mt-0.5" />
                     <span>{office.address}</span>
                   </div>
-                  <div className="text-xs text-[#5A6372] flex items-center gap-2">
-                    <Clock className="w-3.5 h-3.5 text-[#C5A059] shrink-0" />
+                  <div className="text-xs text-[#526A6D] flex items-center gap-2">
+                    <Clock className="w-3.5 h-3.5 text-[#C8AB83] shrink-0" />
                     <span>{office.hours}</span>
                   </div>
-                  <div className="text-[11px] font-mono text-[#0A192F] bg-slate-50 p-2 rounded border border-slate-100 mt-1">
+                  <div className="text-[11px] font-mono text-[#2E4D51] bg-slate-50 p-2 rounded border border-slate-100 mt-1">
                     {office.specialty}
                   </div>
                 </div>

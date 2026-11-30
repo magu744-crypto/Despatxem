@@ -276,13 +276,13 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate }) => {
   }, [articles, selectedCategory, searchQuery]);
 
   return (
-    <div className="bg-[#E8F3FC]">
+    <div className="bg-[#EFF4F4]">
       {/* Blog Header Banner */}
-      <section className="bg-[#0A192F] text-white py-12 sm:py-16 border-b border-[#C5A059]/30">
+      <section className="bg-[#2E4D51] text-white py-12 sm:py-16 border-b border-[#C8AB83]/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#D4AF37]">
-              <BookOpen className="w-4 h-4 text-[#D4AF37]" />
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#EEC584]">
+              <BookOpen className="w-4 h-4 text-[#EEC584]" />
               <span>{tx('Actualitat Duanera i Guies Tècniques', 'Actualidad Aduanera y Guías Técnicas', 'Customs Insights & Technical Briefs')}</span>
             </div>
             <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
@@ -315,8 +315,8 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate }) => {
                   onClick={() => setSelectedCategory(cat.key)}
                   className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer ${
                     selectedCategory === cat.key
-                      ? 'bg-[#0A192F] text-[#D4AF37] border border-[#C5A059]'
-                      : 'bg-white text-[#333844] border border-slate-200 hover:border-[#C5A059]/50'
+                      ? 'bg-[#2E4D51] text-[#EEC584] border border-[#C8AB83]'
+                      : 'bg-white text-[#354C4F] border border-slate-200 hover:border-[#C8AB83]/50'
                   }`}
                 >
                   {cat.label}
@@ -331,7 +331,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate }) => {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder={tx('Cercar articles (TARIC, VUA, PIF...)', 'Buscar artículos (TARIC, VUA, PIF...)', 'Search articles (TARIC, VUA, BCP...)')}
-                className="w-full pl-9 pr-3 py-2 text-xs bg-white border border-slate-200 rounded-lg text-[#0A192F] placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#0A192F] focus:border-[#C5A059]"
+                className="w-full pl-9 pr-3 py-2 text-xs bg-white border border-slate-200 rounded-lg text-[#2E4D51] placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#2E4D51] focus:border-[#C8AB83]"
               />
             </div>
           </div>
@@ -342,18 +342,18 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate }) => {
               <article
                 key={article.id}
                 onClick={() => setActiveArticleId(article.id)}
-                className="bg-white rounded-2xl border border-slate-200 hover:border-[#C5A059]/60 overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col justify-between cursor-pointer group"
+                className="bg-white rounded-2xl border border-slate-200 hover:border-[#C8AB83]/60 overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col justify-between cursor-pointer group"
               >
                 <div>
-                  <div className="relative h-52 overflow-hidden bg-[#0A192F]">
+                  <div className="relative h-52 overflow-hidden bg-[#2E4D51]">
                     <img
                       src={article.image}
                       alt={article.title}
                       className="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500"
                       referrerPolicy="no-referrer"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0A192F]/80 via-transparent to-transparent" />
-                    <span className="absolute bottom-3 left-4 text-[11px] font-bold uppercase tracking-wider text-[#D4AF37] bg-[#0A192F]/90 px-2.5 py-1 rounded border border-[#C5A059]/40">
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#2E4D51]/80 via-transparent to-transparent" />
+                    <span className="absolute bottom-3 left-4 text-[11px] font-bold uppercase tracking-wider text-[#EEC584] bg-[#2E4D51]/90 px-2.5 py-1 rounded border border-[#C8AB83]/40">
                       {article.categoryLabel}
                     </span>
                   </div>
@@ -363,27 +363,27 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate }) => {
                       <span>{article.date}</span>
                       <span>·</span>
                       <span className="flex items-center gap-1">
-                        <Clock className="w-3 h-3 text-[#C5A059]" />
+                        <Clock className="w-3 h-3 text-[#C8AB83]" />
                         {article.readTime}
                       </span>
                     </div>
 
-                    <h2 className="text-lg sm:text-xl font-extrabold text-[#0A192F] group-hover:text-[#B38F46] transition-colors leading-snug">
+                    <h2 className="text-lg sm:text-xl font-extrabold text-[#2E4D51] group-hover:text-[#8A6C44] transition-colors leading-snug">
                       {article.title}
                     </h2>
 
-                    <p className="text-xs sm:text-sm text-[#333844] leading-relaxed">
+                    <p className="text-xs sm:text-sm text-[#354C4F] leading-relaxed">
                       {article.excerpt}
                     </p>
                   </div>
                 </div>
 
                 <div className="px-6 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs">
-                  <div className="flex items-center gap-2 text-[#0A192F] font-semibold">
-                    <User className="w-3.5 h-3.5 text-[#C5A059]" />
+                  <div className="flex items-center gap-2 text-[#2E4D51] font-semibold">
+                    <User className="w-3.5 h-3.5 text-[#C8AB83]" />
                     <span>{article.author}</span>
                   </div>
-                  <span className="font-bold text-[#0A192F] group-hover:text-[#C5A059] flex items-center gap-1 transition-colors">
+                  <span className="font-bold text-[#2E4D51] group-hover:text-[#C8AB83] flex items-center gap-1 transition-colors">
                     {tx('Llegir article', 'Leer artículo', 'Read article')}
                     <ArrowRight className="w-3.5 h-3.5" />
                   </span>
@@ -415,9 +415,9 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate }) => {
             className="bg-white rounded-2xl shadow-2xl border border-slate-200 w-full max-w-3xl max-h-[90vh] flex flex-col overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="p-5 sm:p-6 bg-[#0A192F] text-white flex items-start justify-between gap-4 border-b border-[#C5A059]/30">
+            <div className="p-5 sm:p-6 bg-[#2E4D51] text-white flex items-start justify-between gap-4 border-b border-[#C8AB83]/30">
               <div>
-                <span className="text-[11px] font-mono uppercase tracking-wider text-[#D4AF37] block mb-1">
+                <span className="text-[11px] font-mono uppercase tracking-wider text-[#EEC584] block mb-1">
                   {activeArticle.categoryLabel} · {activeArticle.date} · {activeArticle.readTime}
                 </span>
                 <h3 className="text-lg sm:text-2xl font-extrabold text-white leading-snug">
@@ -430,22 +430,22 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate }) => {
               </div>
               <button
                 onClick={() => setActiveArticleId(null)}
-                className="p-1.5 rounded-lg bg-[#152E52] hover:bg-[#1e3d6b] text-slate-300 hover:text-white cursor-pointer shrink-0"
+                className="p-1.5 rounded-lg bg-[#55868C] hover:bg-[#477379] text-slate-300 hover:text-white cursor-pointer shrink-0"
               >
                 <X className="w-5 h-5" />
               </button>
             </div>
 
-            <div className="p-6 sm:p-8 overflow-y-auto space-y-6 text-sm text-[#333844] leading-relaxed">
-              <div className="p-4 sm:p-5 rounded-xl bg-slate-50 border border-[#C5A059]/40 space-y-2.5">
-                <div className="text-xs font-bold uppercase tracking-wider text-[#0A192F] flex items-center gap-1.5">
-                  <Sparkles className="w-4 h-4 text-[#C5A059]" />
+            <div className="p-6 sm:p-8 overflow-y-auto space-y-6 text-sm text-[#354C4F] leading-relaxed">
+              <div className="p-4 sm:p-5 rounded-xl bg-slate-50 border border-[#C8AB83]/40 space-y-2.5">
+                <div className="text-xs font-bold uppercase tracking-wider text-[#2E4D51] flex items-center gap-1.5">
+                  <Sparkles className="w-4 h-4 text-[#C8AB83]" />
                   <span>{tx('Punts Clau de l\'Anàlisi', 'Puntos Clave del Análisis', 'Key Takeaways')}</span>
                 </div>
                 <ul className="space-y-1.5 text-xs">
                   {activeArticle.keyTakeaways.map((point, idx) => (
                     <li key={idx} className="flex items-start gap-2">
-                      <CheckCircle2 className="w-4 h-4 text-[#C5A059] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-4 h-4 text-[#C8AB83] shrink-0 mt-0.5" />
                       <span>{point}</span>
                     </li>
                   ))}
@@ -464,14 +464,14 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onNavigate }) => {
                   onNavigate('calculator');
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                className="px-4 py-2 bg-[#C5A059] hover:bg-[#D4AF37] text-[#0A192F] text-xs font-bold rounded-lg transition-colors cursor-pointer flex items-center gap-1.5"
+                className="px-4 py-2 bg-[#C8AB83] hover:bg-[#EEC584] text-[#2E4D51] text-xs font-bold rounded-lg transition-colors cursor-pointer flex items-center gap-1.5"
               >
                 {tx('Simular Aranzels TARIC', 'Simular Aranceles TARIC', 'Simulate TARIC Duties')}
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
               <button
                 onClick={() => setActiveArticleId(null)}
-                className="px-4 py-2 bg-[#0A192F] hover:bg-[#152E52] text-white text-xs font-semibold rounded-lg transition-colors cursor-pointer"
+                className="px-4 py-2 bg-[#2E4D51] hover:bg-[#55868C] text-white text-xs font-semibold rounded-lg transition-colors cursor-pointer"
               >
                 {tx('Tancar Article', 'Cerrar Artículo', 'Close Article')}
               </button>

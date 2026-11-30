@@ -255,33 +255,33 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
   };
 
   const renderTaricIcon = (code: string) => {
-    if (code.startsWith('8471')) return <Laptop className="w-4 h-4 text-[#D4AF37]" />;
-    if (code.startsWith('8517')) return <Smartphone className="w-4 h-4 text-[#D4AF37]" />;
-    if (code.startsWith('8428')) return <Cog className="w-4 h-4 text-[#D4AF37]" />;
-    if (code.startsWith('6109')) return <Shirt className="w-4 h-4 text-[#D4AF37]" />;
-    if (code.startsWith('6403')) return <Package className="w-4 h-4 text-[#D4AF37]" />;
-    if (code.startsWith('0802')) return <Apple className="w-4 h-4 text-[#D4AF37]" />;
-    if (code.startsWith('3004')) return <Pill className="w-4 h-4 text-[#D4AF37]" />;
-    if (code.startsWith('8708')) return <Car className="w-4 h-4 text-[#D4AF37]" />;
-    return <Package className="w-4 h-4 text-[#D4AF37]" />;
+    if (code.startsWith('8471')) return <Laptop className="w-4 h-4 text-[#EEC584]" />;
+    if (code.startsWith('8517')) return <Smartphone className="w-4 h-4 text-[#EEC584]" />;
+    if (code.startsWith('8428')) return <Cog className="w-4 h-4 text-[#EEC584]" />;
+    if (code.startsWith('6109')) return <Shirt className="w-4 h-4 text-[#EEC584]" />;
+    if (code.startsWith('6403')) return <Package className="w-4 h-4 text-[#EEC584]" />;
+    if (code.startsWith('0802')) return <Apple className="w-4 h-4 text-[#EEC584]" />;
+    if (code.startsWith('3004')) return <Pill className="w-4 h-4 text-[#EEC584]" />;
+    if (code.startsWith('8708')) return <Car className="w-4 h-4 text-[#EEC584]" />;
+    return <Package className="w-4 h-4 text-[#EEC584]" />;
   };
 
   const getRiskPillClass = (riskKey: CountryMeta['riskKey']) => {
     if (riskKey === 'very_low') return 'bg-emerald-950/60 text-emerald-400 border-emerald-800';
-    if (riskKey === 'low') return 'bg-[#152E52] text-[#D4AF37] border-[#C5A059]/40';
+    if (riskKey === 'low') return 'bg-[#2E4D51] text-[#EEC584] border-[#C8AB83]/40';
     return 'bg-amber-950/60 text-amber-300 border-amber-800';
   };
 
   return (
-    <section id="predictiu" className="py-16 sm:py-20 bg-[#0A192F] text-white border-b border-[#222630]">
+    <section id="predictiu" className="py-16 sm:py-20 bg-[#2E4D51] text-white border-b border-[#36575C]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="max-w-3xl mb-10">
-          <div className="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#D4AF37] mb-3">
-            <Sparkles className="w-4 h-4 text-[#D4AF37]" />
+          <div className="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#EEC584] mb-3">
+            <Sparkles className="w-4 h-4 text-[#EEC584]" />
             <span>{tx('Motor Duaner Predictiu de Conformitat', 'Motor Aduanero Predictivo de Conformidad', 'Predictive Customs Compliance Engine')}</span>
-            <span aria-hidden="true" className="text-[#C5A059]">·</span>
+            <span aria-hidden="true" className="text-[#C8AB83]">·</span>
             <span>{tx('Algoritme de Prevenció de Riscos AEAT', 'Algoritmo de Prevención de Riesgos AEAT', 'AEAT Risk Prevention Algorithm')}</span>
           </div>
 
@@ -303,9 +303,9 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
         </div>
 
         {/* Quick Scenario Presets */}
-        <div className="mb-8 p-3.5 bg-[#152E52]/40 rounded-xl border border-[#C5A059]/20 flex flex-col md:flex-row md:items-center justify-between gap-3">
-          <div className="flex items-center gap-2 text-xs font-semibold text-[#D4AF37] shrink-0">
-            <Zap className="w-3.5 h-3.5 text-[#D4AF37]" />
+        <div className="mb-8 p-3.5 bg-[#55868C]/40 rounded-xl border border-[#C8AB83]/20 flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div className="flex items-center gap-2 text-xs font-semibold text-[#EEC584] shrink-0">
+            <Zap className="w-3.5 h-3.5 text-[#EEC584]" />
             <span>{tx('Casos ràpids d\'auditoria:', 'Casos rápidos de auditoría:', 'Quick audit presets:')}</span>
           </div>
           <div className="flex flex-wrap items-center gap-2">
@@ -318,13 +318,13 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                   onClick={() => applyScenario(sc.country, sc.taric)}
                   className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-all flex items-center gap-2 cursor-pointer ${
                     isCurrent
-                      ? 'bg-[#C5A059] text-[#0A192F] font-bold shadow-xs scale-102 border border-[#D4AF37]'
-                      : 'bg-[#0A192F]/80 text-slate-300 hover:text-white border border-[#222630] hover:border-[#C5A059]/50'
+                      ? 'bg-[#C8AB83] text-[#2E4D51] font-bold shadow-xs scale-102 border border-[#EEC584]'
+                      : 'bg-[#2E4D51]/80 text-slate-300 hover:text-white border border-[#36575C] hover:border-[#C8AB83]/50'
                   }`}
                 >
                   <span>{sc.label}</span>
                   <span className={`text-[10px] px-1.5 py-0.5 rounded ${
-                    isCurrent ? 'bg-[#0A192F]/20 text-[#0A192F]' : 'bg-[#152E52] text-[#D4AF37]'
+                    isCurrent ? 'bg-[#2E4D51]/20 text-[#2E4D51]' : 'bg-[#2E4D51] text-[#EEC584]'
                   }`}>
                     {sc.badge}
                   </span>
@@ -337,12 +337,12 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
         {/* 2-Column Interactive Simulator */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           
-          <div className="lg:col-span-7 bg-[#152E52]/60 rounded-2xl p-6 sm:p-8 border border-[#C5A059]/20 shadow-md space-y-6">
-            <div className="flex items-center justify-between pb-4 border-b border-[#C5A059]/15">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#D4AF37]">
+          <div className="lg:col-span-7 bg-[#55868C]/60 rounded-2xl p-6 sm:p-8 border border-[#C8AB83]/20 shadow-md space-y-6">
+            <div className="flex items-center justify-between pb-4 border-b border-[#C8AB83]/15">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#EEC584]">
                 {tx('Paràmetres de l\'Expedició', 'Parámetros de la Expedición', 'Shipment Parameters')}
               </span>
-              <span className="text-xs text-[#E5C07B] font-mono">
+              <span className="text-xs text-[#EEC584] font-mono">
                 {tx('Model OEA-F V26.4', 'Modelo OEA-F V26.4', 'AEO-F Model V26.4')}
               </span>
             </div>
@@ -353,10 +353,10 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
               <div className="relative" ref={countryRef}>
                 <div className="flex items-center justify-between mb-1.5">
                   <label className="text-xs font-bold uppercase tracking-wider text-slate-200 flex items-center gap-1.5">
-                    <Globe className="w-3.5 h-3.5 text-[#C5A059]" />
+                    <Globe className="w-3.5 h-3.5 text-[#C8AB83]" />
                     <span>{tx('País d\'Origen', 'País de Origen', 'Country of Origin')}</span>
                   </label>
-                  <span className="text-[10px] font-mono text-[#D4AF37]">
+                  <span className="text-[10px] font-mono text-[#EEC584]">
                     {tx('Codi ISO:', 'Código ISO:', 'ISO Code:')} {currentCountry.code}
                   </span>
                 </div>
@@ -367,10 +367,10 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                     setIsCountryOpen(!isCountryOpen);
                     setIsTaricOpen(false);
                   }}
-                  className={`w-full p-3 bg-[#0A192F] rounded-xl border text-left transition-all cursor-pointer flex items-center justify-between gap-3 shadow-xs group ${
+                  className={`w-full p-3 bg-[#2E4D51] rounded-xl border text-left transition-all cursor-pointer flex items-center justify-between gap-3 shadow-xs group ${
                     isCountryOpen 
-                      ? 'border-[#D4AF37] ring-2 ring-[#D4AF37]/30 bg-[#0E2038]' 
-                      : 'border-[#C5A059]/40 hover:border-[#D4AF37] hover:bg-[#0D1D35]'
+                      ? 'border-[#EEC584] ring-2 ring-[#EEC584]/30 bg-[#253F43]' 
+                      : 'border-[#C8AB83]/40 hover:border-[#EEC584] hover:bg-[#253F43]'
                   }`}
                 >
                   <div className="flex items-center gap-3 overflow-hidden">
@@ -379,10 +379,10 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                     </span>
                     <div className="min-w-0">
                       <div className="flex items-center gap-2">
-                        <span className="font-bold text-sm text-white group-hover:text-[#D4AF37] transition-colors">
+                        <span className="font-bold text-sm text-white group-hover:text-[#EEC584] transition-colors">
                           {currentCountry.name}
                         </span>
-                        <span className="text-[10px] font-mono font-bold px-1.5 py-0.2 bg-[#152E52] text-[#D4AF37] border border-[#C5A059]/30 rounded">
+                        <span className="text-[10px] font-mono font-bold px-1.5 py-0.2 bg-[#2E4D51] text-[#EEC584] border border-[#C8AB83]/30 rounded">
                           {currentCountry.code}
                         </span>
                       </div>
@@ -396,15 +396,15 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                     <span className={`hidden sm:inline-block text-[10px] font-semibold px-2 py-0.5 rounded border ${getRiskPillClass(currentCountry.riskKey)}`}>
                       {currentCountry.riskLevelLabel}
                     </span>
-                    <ChevronDown className={`w-4 h-4 text-[#D4AF37] transition-transform duration-200 ${
+                    <ChevronDown className={`w-4 h-4 text-[#EEC584] transition-transform duration-200 ${
                       isCountryOpen ? 'rotate-180' : ''
                     }`} />
                   </div>
                 </button>
 
                 {isCountryOpen && (
-                  <div className="absolute z-50 left-0 right-0 mt-2 bg-[#0A192F] border-2 border-[#C5A059]/60 rounded-xl shadow-2xl backdrop-blur-xl overflow-hidden animate-in fade-in zoom-in-95 duration-150">
-                    <div className="p-2.5 border-b border-[#222630] bg-[#152E52]/70">
+                  <div className="absolute z-50 left-0 right-0 mt-2 bg-[#2E4D51] border-2 border-[#C8AB83]/60 rounded-xl shadow-2xl backdrop-blur-xl overflow-hidden animate-in fade-in zoom-in-95 duration-150">
+                    <div className="p-2.5 border-b border-[#36575C] bg-[#55868C]/70">
                       <div className="relative">
                         <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
                         <input
@@ -412,13 +412,13 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                           value={countrySearch}
                           onChange={(e) => setCountrySearch(e.target.value)}
                           placeholder={tx('Cercar país o port d\'origen...', 'Buscar país o puerto de origen...', 'Search country or origin port...')}
-                          className="w-full pl-8 pr-3 py-1.5 text-xs bg-[#0A192F] border border-[#C5A059]/30 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:border-[#D4AF37]"
+                          className="w-full pl-8 pr-3 py-1.5 text-xs bg-[#2E4D51] border border-[#C8AB83]/30 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:border-[#EEC584]"
                           autoFocus
                         />
                       </div>
                     </div>
 
-                    <div className="max-h-60 overflow-y-auto divide-y divide-[#222630]/60 p-1">
+                    <div className="max-h-60 overflow-y-auto divide-y divide-[#36575C]/60 p-1">
                       {filteredCountries.map((c) => {
                         const isSelected = c.id === originCountry;
                         return (
@@ -431,15 +431,15 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                             }}
                             className={`p-2.5 rounded-lg transition-colors cursor-pointer flex items-center justify-between gap-3 ${
                               isSelected
-                                ? 'bg-[#152E52] border-l-4 border-[#D4AF37]'
-                                : 'hover:bg-[#152E52]/60 hover:border-l-4 hover:border-[#C5A059]/50'
+                                ? 'bg-[#55868C] border-l-4 border-[#EEC584]'
+                                : 'hover:bg-[#55868C]/60 hover:border-l-4 hover:border-[#C8AB83]/50'
                             }`}
                           >
                             <div className="flex items-center gap-3 min-w-0">
                               <span className="text-xl shrink-0">{c.flag}</span>
                               <div className="min-w-0">
                                 <div className="flex items-center gap-1.5">
-                                  <span className={`text-xs font-bold ${isSelected ? 'text-[#D4AF37]' : 'text-white'}`}>
+                                  <span className={`text-xs font-bold ${isSelected ? 'text-[#EEC584]' : 'text-white'}`}>
                                     {c.name}
                                   </span>
                                   <span className="text-[10px] font-mono text-slate-400">
@@ -452,7 +452,7 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                                 <div className="text-[11px] text-slate-300 truncate mt-0.5">
                                   {c.tradeAgreement}
                                 </div>
-                                <div className="text-[10px] text-[#C5A059] font-mono mt-0.5">
+                                <div className="text-[10px] text-[#C8AB83] font-mono mt-0.5">
                                   {c.ports} ({c.transitDays})
                                 </div>
                               </div>
@@ -462,7 +462,7 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                               <span className={`text-[10px] font-medium px-1.5 py-0.5 rounded border ${getRiskPillClass(c.riskKey)}`}>
                                 {c.riskLevelLabel}
                               </span>
-                              {isSelected && <Check className="w-4 h-4 text-[#D4AF37]" />}
+                              {isSelected && <Check className="w-4 h-4 text-[#EEC584]" />}
                             </div>
                           </div>
                         );
@@ -482,10 +482,10 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
               <div className="relative" ref={taricRef}>
                 <div className="flex items-center justify-between mb-1.5">
                   <label className="text-xs font-bold uppercase tracking-wider text-slate-200 flex items-center gap-1.5">
-                    <Laptop className="w-3.5 h-3.5 text-[#C5A059]" />
+                    <Laptop className="w-3.5 h-3.5 text-[#C8AB83]" />
                     <span>{tx('Partida Aranzelària (TARIC)', 'Partida Arancelaria (TARIC)', 'Tariff Code (TARIC)')}</span>
                   </label>
-                  <span className="text-[10px] font-mono text-[#D4AF37]">
+                  <span className="text-[10px] font-mono text-[#EEC584]">
                     {tx('Aranzel:', 'Arancel:', 'Duty:')} {currentTaric.dutyRate}%
                   </span>
                 </div>
@@ -496,19 +496,19 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                     setIsTaricOpen(!isTaricOpen);
                     setIsCountryOpen(false);
                   }}
-                  className={`w-full p-3 bg-[#0A192F] rounded-xl border text-left transition-all cursor-pointer flex items-center justify-between gap-3 shadow-xs group ${
+                  className={`w-full p-3 bg-[#2E4D51] rounded-xl border text-left transition-all cursor-pointer flex items-center justify-between gap-3 shadow-xs group ${
                     isTaricOpen 
-                      ? 'border-[#D4AF37] ring-2 ring-[#D4AF37]/30 bg-[#0E2038]' 
-                      : 'border-[#C5A059]/40 hover:border-[#D4AF37] hover:bg-[#0D1D35]'
+                      ? 'border-[#EEC584] ring-2 ring-[#EEC584]/30 bg-[#253F43]' 
+                      : 'border-[#C8AB83]/40 hover:border-[#EEC584] hover:bg-[#253F43]'
                   }`}
                 >
                   <div className="flex items-center gap-3 overflow-hidden">
-                    <div className="w-9 h-9 rounded-lg bg-[#152E52] border border-[#C5A059]/40 flex items-center justify-center shrink-0">
+                    <div className="w-9 h-9 rounded-lg bg-[#55868C] border border-[#C8AB83]/40 flex items-center justify-center shrink-0">
                       {renderTaricIcon(currentTaric.code)}
                     </div>
                     <div className="min-w-0">
                       <div className="flex items-center gap-2">
-                        <span className="font-mono font-bold text-xs text-[#D4AF37]">
+                        <span className="font-mono font-bold text-xs text-[#EEC584]">
                           {currentTaric.code}
                         </span>
                         {currentTaric.requiresInspection && (
@@ -517,7 +517,7 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                           </span>
                         )}
                       </div>
-                      <div className="text-[11px] text-white font-medium truncate mt-0.5 group-hover:text-[#D4AF37] transition-colors">
+                      <div className="text-[11px] text-white font-medium truncate mt-0.5 group-hover:text-[#EEC584] transition-colors">
                         {currentTaric.name}
                       </div>
                       <div className="text-[10px] text-slate-400 font-mono mt-0.5">
@@ -527,15 +527,15 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                   </div>
 
                   <div className="shrink-0">
-                    <ChevronDown className={`w-4 h-4 text-[#D4AF37] transition-transform duration-200 ${
+                    <ChevronDown className={`w-4 h-4 text-[#EEC584] transition-transform duration-200 ${
                       isTaricOpen ? 'rotate-180' : ''
                     }`} />
                   </div>
                 </button>
 
                 {isTaricOpen && (
-                  <div className="absolute z-50 left-0 right-0 mt-2 bg-[#0A192F] border-2 border-[#C5A059]/60 rounded-xl shadow-2xl backdrop-blur-xl overflow-hidden animate-in fade-in zoom-in-95 duration-150 sm:-left-24 sm:w-[130%]">
-                    <div className="p-2.5 border-b border-[#222630] bg-[#152E52]/70">
+                  <div className="absolute z-50 left-0 right-0 mt-2 bg-[#2E4D51] border-2 border-[#C8AB83]/60 rounded-xl shadow-2xl backdrop-blur-xl overflow-hidden animate-in fade-in zoom-in-95 duration-150 sm:-left-24 sm:w-[130%]">
+                    <div className="p-2.5 border-b border-[#36575C] bg-[#55868C]/70">
                       <div className="relative">
                         <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
                         <input
@@ -543,13 +543,13 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                           value={taricSearch}
                           onChange={(e) => setTaricSearch(e.target.value)}
                           placeholder={tx('Cercar codi TARIC (ex: 8471) o descripció...', 'Buscar código TARIC (ej: 8471) o descripción...', 'Search TARIC code (e.g. 8471) or keyword...')}
-                          className="w-full pl-8 pr-3 py-1.5 text-xs bg-[#0A192F] border border-[#C5A059]/30 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:border-[#D4AF37]"
+                          className="w-full pl-8 pr-3 py-1.5 text-xs bg-[#2E4D51] border border-[#C8AB83]/30 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:border-[#EEC584]"
                           autoFocus
                         />
                       </div>
                     </div>
 
-                    <div className="max-h-64 overflow-y-auto divide-y divide-[#222630]/60 p-1">
+                    <div className="max-h-64 overflow-y-auto divide-y divide-[#36575C]/60 p-1">
                       {filteredTarics.map((t) => {
                         const isSelected = t.code === selectedTaric;
                         return (
@@ -562,17 +562,17 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                             }}
                             className={`p-2.5 rounded-lg transition-colors cursor-pointer flex items-center justify-between gap-3 ${
                               isSelected
-                                ? 'bg-[#152E52] border-l-4 border-[#D4AF37]'
-                                : 'hover:bg-[#152E52]/60 hover:border-l-4 hover:border-[#C5A059]/50'
+                                ? 'bg-[#55868C] border-l-4 border-[#EEC584]'
+                                : 'hover:bg-[#55868C]/60 hover:border-l-4 hover:border-[#C8AB83]/50'
                             }`}
                           >
                             <div className="flex items-center gap-3 min-w-0">
-                              <div className="w-8 h-8 rounded-lg bg-[#0A192F] border border-[#C5A059]/30 flex items-center justify-center shrink-0">
+                              <div className="w-8 h-8 rounded-lg bg-[#2E4D51] border border-[#C8AB83]/30 flex items-center justify-center shrink-0">
                                 {renderTaricIcon(t.code)}
                               </div>
                               <div className="min-w-0">
                                 <div className="flex items-center gap-2">
-                                  <span className="font-mono text-xs font-bold text-[#D4AF37]">
+                                  <span className="font-mono text-xs font-bold text-[#EEC584]">
                                     {t.code}
                                   </span>
                                   <span className="text-[10px] text-slate-400">
@@ -604,7 +604,7 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
 
                             <div className="shrink-0 pl-2">
                               {isSelected ? (
-                                <Check className="w-4 h-4 text-[#D4AF37]" />
+                                <Check className="w-4 h-4 text-[#EEC584]" />
                               ) : (
                                 <span className="text-[10px] text-slate-500 font-mono">
                                   {tx('Seleccionar', 'Seleccionar', 'Select')}
@@ -644,12 +644,12 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                   onClick={() => setHasCommercialInvoice(!hasCommercialInvoice)}
                   className={`p-2.5 rounded-lg border text-left flex items-center justify-between transition-colors cursor-pointer ${
                     hasCommercialInvoice
-                      ? 'bg-[#0A192F] border-[#C5A059]/60 text-white'
-                      : 'bg-[#181A20]/80 border-[#333844] text-slate-400'
+                      ? 'bg-[#2E4D51] border-[#C8AB83]/60 text-white'
+                      : 'bg-[#243D40]/80 border-[#354C4F] text-slate-400'
                   }`}
                 >
                   <span>{tx('Factura Comercial amb Incoterm i NIF', 'Factura Comercial con Incoterm y NIF', 'Commercial Invoice with Incoterm & Tax ID')}</span>
-                  <CheckCircle2 className={`w-4 h-4 shrink-0 ${hasCommercialInvoice ? 'text-[#D4AF37]' : 'text-slate-600'}`} />
+                  <CheckCircle2 className={`w-4 h-4 shrink-0 ${hasCommercialInvoice ? 'text-[#EEC584]' : 'text-slate-600'}`} />
                 </button>
 
                 <button
@@ -657,12 +657,12 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                   onClick={() => setHasPackingList(!hasPackingList)}
                   className={`p-2.5 rounded-lg border text-left flex items-center justify-between transition-colors cursor-pointer ${
                     hasPackingList
-                      ? 'bg-[#0A192F] border-[#C5A059]/60 text-white'
-                      : 'bg-[#181A20]/80 border-[#333844] text-slate-400'
+                      ? 'bg-[#2E4D51] border-[#C8AB83]/60 text-white'
+                      : 'bg-[#243D40]/80 border-[#354C4F] text-slate-400'
                   }`}
                 >
                   <span>{tx('Packing List amb Pes Brut/Net Coincident', 'Packing List con Peso Bruto/Neto Coincidente', 'Packing List with Matching Gross/Net Weight')}</span>
-                  <CheckCircle2 className={`w-4 h-4 shrink-0 ${hasPackingList ? 'text-[#D4AF37]' : 'text-slate-600'}`} />
+                  <CheckCircle2 className={`w-4 h-4 shrink-0 ${hasPackingList ? 'text-[#EEC584]' : 'text-slate-600'}`} />
                 </button>
 
                 <button
@@ -670,12 +670,12 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                   onClick={() => setHasBillOfLading(!hasBillOfLading)}
                   className={`p-2.5 rounded-lg border text-left flex items-center justify-between transition-colors cursor-pointer ${
                     hasBillOfLading
-                      ? 'bg-[#0A192F] border-[#C5A059]/60 text-white'
-                      : 'bg-[#181A20]/80 border-[#333844] text-slate-400'
+                      ? 'bg-[#2E4D51] border-[#C8AB83]/60 text-white'
+                      : 'bg-[#243D40]/80 border-[#354C4F] text-slate-400'
                   }`}
                 >
                   <span>{tx('Títol de Transport Original (B/L o AWB)', 'Título de Transporte Original (B/L o AWB)', 'Original Transport Document (B/L or AWB)')}</span>
-                  <CheckCircle2 className={`w-4 h-4 shrink-0 ${hasBillOfLading ? 'text-[#D4AF37]' : 'text-slate-600'}`} />
+                  <CheckCircle2 className={`w-4 h-4 shrink-0 ${hasBillOfLading ? 'text-[#EEC584]' : 'text-slate-600'}`} />
                 </button>
 
                 <button
@@ -683,12 +683,12 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                   onClick={() => setHasOriginCertificate(!hasOriginCertificate)}
                   className={`p-2.5 rounded-lg border text-left flex items-center justify-between transition-colors cursor-pointer ${
                     hasOriginCertificate
-                      ? 'bg-[#0A192F] border-[#C5A059]/60 text-white'
-                      : 'bg-[#181A20]/80 border-[#333844] text-slate-400'
+                      ? 'bg-[#2E4D51] border-[#C8AB83]/60 text-white'
+                      : 'bg-[#243D40]/80 border-[#354C4F] text-slate-400'
                   }`}
                 >
                   <span>{tx('Certificat d\'Origen Preferencial (EUR.1 / ATR)', 'Certificado de Origen Preferencial (EUR.1 / ATR)', 'Preferential Origin Certificate (EUR.1 / ATR)')}</span>
-                  <CheckCircle2 className={`w-4 h-4 shrink-0 ${hasOriginCertificate ? 'text-[#D4AF37]' : 'text-slate-600'}`} />
+                  <CheckCircle2 className={`w-4 h-4 shrink-0 ${hasOriginCertificate ? 'text-[#EEC584]' : 'text-slate-600'}`} />
                 </button>
 
                 <button
@@ -696,12 +696,12 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                   onClick={() => setHasCeDeclaration(!hasCeDeclaration)}
                   className={`p-2.5 rounded-lg border text-left flex items-center justify-between transition-colors cursor-pointer ${
                     hasCeDeclaration
-                      ? 'bg-[#0A192F] border-[#C5A059]/60 text-white'
-                      : 'bg-[#181A20]/80 border-[#333844] text-slate-400'
+                      ? 'bg-[#2E4D51] border-[#C8AB83]/60 text-white'
+                      : 'bg-[#243D40]/80 border-[#354C4F] text-slate-400'
                   }`}
                 >
                   <span>{tx('Declaració CE de Conformitat Tècnica', 'Declaración CE de Conformidad Técnica', 'EU Declaration of Technical Conformity (CE)')}</span>
-                  <CheckCircle2 className={`w-4 h-4 shrink-0 ${hasCeDeclaration ? 'text-[#D4AF37]' : 'text-slate-600'}`} />
+                  <CheckCircle2 className={`w-4 h-4 shrink-0 ${hasCeDeclaration ? 'text-[#EEC584]' : 'text-slate-600'}`} />
                 </button>
 
                 <button
@@ -709,22 +709,22 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                   onClick={() => setHasLaboratoryAnalysis(!hasLaboratoryAnalysis)}
                   className={`p-2.5 rounded-lg border text-left flex items-center justify-between transition-colors cursor-pointer ${
                     hasLaboratoryAnalysis
-                      ? 'bg-[#0A192F] border-[#C5A059]/60 text-white'
-                      : 'bg-[#181A20]/80 border-[#333844] text-slate-400'
+                      ? 'bg-[#2E4D51] border-[#C8AB83]/60 text-white'
+                      : 'bg-[#243D40]/80 border-[#354C4F] text-slate-400'
                   }`}
                 >
                   <span>{tx('Anàlisi de Laboratori / Fitosanitari Previ', 'Análisis de Laboratorio / Fitosanitario Previo', 'Prior Lab Analysis / Phytosanitary Cert.')}</span>
-                  <CheckCircle2 className={`w-4 h-4 shrink-0 ${hasLaboratoryAnalysis ? 'text-[#D4AF37]' : 'text-slate-600'}`} />
+                  <CheckCircle2 className={`w-4 h-4 shrink-0 ${hasLaboratoryAnalysis ? 'text-[#EEC584]' : 'text-slate-600'}`} />
                 </button>
 
               </div>
             </div>
 
             {currentTaric.requiresInspection && (
-              <div className="p-3 bg-[#181A20] border border-[#C5A059]/40 rounded-xl flex items-start gap-3 text-xs text-[#E5C07B]">
-                <AlertTriangle className="w-4 h-4 text-[#D4AF37] shrink-0 mt-0.5" />
+              <div className="p-3 bg-[#243D40] border border-[#C8AB83]/40 rounded-xl flex items-start gap-3 text-xs text-[#EEC584]">
+                <AlertTriangle className="w-4 h-4 text-[#EEC584] shrink-0 mt-0.5" />
                 <div>
-                  <strong className="block text-[#D4AF37] font-semibold mb-0.5">
+                  <strong className="block text-[#EEC584] font-semibold mb-0.5">
                     {tx('Alerta Predictiva de Tràmit Para-aduaner:', 'Alerta Predictiva de Trámite Para-aduanero:', 'Predictive Border Inspection Alert:')} {currentTaric.inspectionType}
                   </strong>
                   {tx(
@@ -739,9 +739,9 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
           </div>
 
           {/* Predictive Results */}
-          <div className="lg:col-span-5 bg-[#181A20] rounded-2xl p-6 sm:p-8 border border-[#333844] flex flex-col justify-between shadow-lg">
+          <div className="lg:col-span-5 bg-[#243D40] rounded-2xl p-6 sm:p-8 border border-[#354C4F] flex flex-col justify-between shadow-lg">
             <div>
-              <div className="flex items-center justify-between border-b border-[#333844] pb-4 mb-6">
+              <div className="flex items-center justify-between border-b border-[#354C4F] pb-4 mb-6">
                 <div>
                   <span className="text-xs uppercase tracking-wider text-[#A0A8B4] font-mono block">
                     {tx('Índex de Predicció', 'Índice de Predicción', 'Prediction Index')}
@@ -751,7 +751,7 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                   </span>
                 </div>
                 <div className="text-right">
-                  <span className="text-3xl font-extrabold font-mono text-[#D4AF37] tabular-nums">
+                  <span className="text-3xl font-extrabold font-mono text-[#EEC584] tabular-nums">
                     {complianceScore}%
                   </span>
                   <span className="text-[10px] text-slate-400 block font-mono">
@@ -768,7 +768,7 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                     </span>
                     <span className="font-mono text-white font-bold">{greenProbability}%</span>
                   </div>
-                  <div className="h-2 w-full bg-[#0A192F] rounded-full overflow-hidden">
+                  <div className="h-2 w-full bg-[#2E4D51] rounded-full overflow-hidden">
                     <div 
                       className="h-full bg-emerald-500 rounded-full transition-all duration-500"
                       style={{ width: `${greenProbability}%` }}
@@ -778,14 +778,14 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
 
                 <div>
                   <div className="flex justify-between text-xs mb-1">
-                    <span className="text-[#D4AF37] font-medium">
+                    <span className="text-[#EEC584] font-medium">
                       {tx('Risc Canal Taronja (Revisió documental)', 'Riesgo Canal Naranja (Revisión documental)', 'Orange Channel Risk (Doc audit)')}
                     </span>
                     <span className="font-mono text-white font-bold">{orangeProbability}%</span>
                   </div>
-                  <div className="h-2 w-full bg-[#0A192F] rounded-full overflow-hidden">
+                  <div className="h-2 w-full bg-[#2E4D51] rounded-full overflow-hidden">
                     <div 
-                      className="h-full bg-[#D4AF37] rounded-full transition-all duration-500"
+                      className="h-full bg-[#EEC584] rounded-full transition-all duration-500"
                       style={{ width: `${orangeProbability}%` }}
                     />
                   </div>
@@ -798,7 +798,7 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                     </span>
                     <span className="font-mono text-white font-bold">{redProbability}%</span>
                   </div>
-                  <div className="h-2 w-full bg-[#0A192F] rounded-full overflow-hidden">
+                  <div className="h-2 w-full bg-[#2E4D51] rounded-full overflow-hidden">
                     <div 
                       className="h-full bg-rose-500 rounded-full transition-all duration-500"
                       style={{ width: `${redProbability}%` }}
@@ -807,9 +807,9 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                 </div>
               </div>
 
-              <div className="p-4 bg-[#0A192F] border border-[#C5A059]/30 rounded-xl space-y-2 text-xs">
-                <div className="flex items-center gap-2 text-[#D4AF37] font-bold">
-                  <ShieldCheck className="w-4 h-4 text-[#D4AF37] shrink-0" />
+              <div className="p-4 bg-[#2E4D51] border border-[#C8AB83]/30 rounded-xl space-y-2 text-xs">
+                <div className="flex items-center gap-2 text-[#EEC584] font-bold">
+                  <ShieldCheck className="w-4 h-4 text-[#EEC584] shrink-0" />
                   <span>{tx('Pronòstic Predictiu:', 'Pronóstico Predictivo:', 'Predictive Outlook:')} {predictedChannel}</span>
                 </div>
                 <p className="text-slate-300 leading-relaxed text-[11px]">
@@ -833,7 +833,7 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                 </p>
                 <div className="text-[10px] text-slate-400 font-mono pt-1">
                   {tx('Temps estimat d\'autorització:', 'Tiempo estimado de autorización:', 'Estimated clearance SLA:')}{' '}
-                  <strong className="text-[#D4AF37]">
+                  <strong className="text-[#EEC584]">
                     {complianceScore >= 90
                       ? tx('< 45 minuts', '< 45 minutos', '< 45 mins')
                       : tx('< 3 hores', '< 3 horas', '< 3 hours')}
@@ -842,7 +842,7 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
               </div>
             </div>
 
-            <div className="mt-6 pt-4 border-t border-[#333844]">
+            <div className="mt-6 pt-4 border-t border-[#354C4F]">
               <button
                 type="button"
                 onClick={() => {
@@ -855,7 +855,7 @@ export const PredictiveComplianceChecker: React.FC<PredictiveComplianceCheckerPr
                     });
                   }
                 }}
-                className="w-full py-3 px-4 rounded-xl bg-[#C5A059] hover:bg-[#D4AF37] text-[#0A192F] font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 cursor-pointer shadow-md border border-[#B38F46]"
+                className="w-full py-3 px-4 rounded-xl bg-[#C8AB83] hover:bg-[#EEC584] text-[#2E4D51] font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 cursor-pointer shadow-md border border-[#8A6C44]"
               >
                 {tx('Tramitar DUA amb Pre-auditoria OEA', 'Tramitar DUA con Pre-auditoría OEA', 'File SAD with AEO Pre-Audit')}
                 <ArrowRight className="w-4 h-4" />

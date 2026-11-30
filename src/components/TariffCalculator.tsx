@@ -79,15 +79,15 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
   }, [countrySearch, calculatorCountries]);
 
   const renderTaricIcon = (code: string) => {
-    if (code.startsWith('8471')) return <Laptop className="w-4 h-4 text-[#C5A059]" />;
-    if (code.startsWith('8517')) return <Smartphone className="w-4 h-4 text-[#C5A059]" />;
-    if (code.startsWith('8428')) return <Cog className="w-4 h-4 text-[#C5A059]" />;
-    if (code.startsWith('6109')) return <Shirt className="w-4 h-4 text-[#C5A059]" />;
-    if (code.startsWith('6403')) return <Package className="w-4 h-4 text-[#C5A059]" />;
-    if (code.startsWith('0802')) return <Apple className="w-4 h-4 text-[#C5A059]" />;
-    if (code.startsWith('3004')) return <Pill className="w-4 h-4 text-[#C5A059]" />;
-    if (code.startsWith('8708')) return <Car className="w-4 h-4 text-[#C5A059]" />;
-    return <Package className="w-4 h-4 text-[#C5A059]" />;
+    if (code.startsWith('8471')) return <Laptop className="w-4 h-4 text-[#C8AB83]" />;
+    if (code.startsWith('8517')) return <Smartphone className="w-4 h-4 text-[#C8AB83]" />;
+    if (code.startsWith('8428')) return <Cog className="w-4 h-4 text-[#C8AB83]" />;
+    if (code.startsWith('6109')) return <Shirt className="w-4 h-4 text-[#C8AB83]" />;
+    if (code.startsWith('6403')) return <Package className="w-4 h-4 text-[#C8AB83]" />;
+    if (code.startsWith('0802')) return <Apple className="w-4 h-4 text-[#C8AB83]" />;
+    if (code.startsWith('3004')) return <Pill className="w-4 h-4 text-[#C8AB83]" />;
+    if (code.startsWith('8708')) return <Car className="w-4 h-4 text-[#C8AB83]" />;
+    return <Package className="w-4 h-4 text-[#C8AB83]" />;
   };
 
   const currentTaric = useMemo(() => {
@@ -126,23 +126,23 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
   };
 
   return (
-    <section id="cotitzador" className="py-16 sm:py-20 bg-[#DFEEFB] border-b border-[#0A192F]/10">
+    <section id="cotitzador" className="py-16 sm:py-20 bg-[#E4ECEC] border-b border-[#2E4D51]/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="max-w-3xl mb-12">
-          <div className="text-xs font-bold uppercase tracking-wider text-[#B38F46] mb-2 flex items-center gap-1.5">
-            <span className="w-2 h-2 rounded-full bg-[#C5A059]"></span>
+          <div className="text-xs font-bold uppercase tracking-wider text-[#8A6C44] mb-2 flex items-center gap-1.5">
+            <span className="w-2 h-2 rounded-full bg-[#C8AB83]"></span>
             <span>{tx('Simulador Aranzelari Oficial UE i Despatx', 'Simulador Arancelario Oficial UE y Despacho', 'Official EU Customs & Tariff Simulator')}</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0A192F] text-balance mb-3">
+          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#2E4D51] text-balance mb-3">
             {tx(
               'Calculadora de Drets d\'Aranzel, IVA d\'Importació i Despeses Duaneres',
               'Calculadora de Derechos de Arancel, IVA de Importación y Gastos Aduaneros',
               'Import Duty, VAT & Customs Clearance Cost Calculator'
             )}
           </h2>
-          <p className="text-sm text-[#333844] leading-relaxed">
+          <p className="text-sm text-[#354C4F] leading-relaxed">
             {tx(
               'Coneix amb precisió matemàtica la liquidació tributària oficial del Model 031 abans que la mercaderia arribi a port o aeroport.',
               'Conoce con precisión matemática la liquidación tributaria oficial del Modelo 031 antes de que la mercancía llegue a puerto o aeropuerto.',
@@ -155,11 +155,11 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           
           {/* Form Inputs */}
-          <div className="lg:col-span-7 bg-[#F8F9FA] p-6 sm:p-8 rounded-xl border border-[#222630]/15 shadow-xs space-y-6">
+          <div className="lg:col-span-7 bg-[#F8F9FA] p-6 sm:p-8 rounded-xl border border-[#36575C]/15 shadow-xs space-y-6">
             
             {/* Mode Selector */}
             <div>
-              <label className="block text-xs font-bold text-[#0A192F] uppercase tracking-wider mb-2">
+              <label className="block text-xs font-bold text-[#2E4D51] uppercase tracking-wider mb-2">
                 {tx('Modalitat de Transport', 'Modalidad de Transporte', 'Transport Mode')}
               </label>
               <div className="grid grid-cols-3 gap-2">
@@ -171,8 +171,8 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                   }}
                   className={`py-2.5 px-3 rounded-lg text-xs font-bold border transition-all cursor-pointer text-center ${
                     transportMode === 'maritime'
-                      ? 'bg-[#0A192F] text-[#D4AF37] border-[#C5A059] shadow-xs'
-                      : 'bg-white text-[#333844] border-[#222630]/20 hover:bg-[#EAECEF]'
+                      ? 'bg-[#2E4D51] text-[#EEC584] border-[#C8AB83] shadow-xs'
+                      : 'bg-white text-[#354C4F] border-[#36575C]/20 hover:bg-[#EAECEF]'
                   }`}
                 >
                   {tx('Marítim (FCL/LCL)', 'Marítimo (FCL/LCL)', 'Ocean (FCL/LCL)')}
@@ -185,8 +185,8 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                   }}
                   className={`py-2.5 px-3 rounded-lg text-xs font-bold border transition-all cursor-pointer text-center ${
                     transportMode === 'air'
-                      ? 'bg-[#0A192F] text-[#D4AF37] border-[#C5A059] shadow-xs'
-                      : 'bg-white text-[#333844] border-[#222630]/20 hover:bg-[#EAECEF]'
+                      ? 'bg-[#2E4D51] text-[#EEC584] border-[#C8AB83] shadow-xs'
+                      : 'bg-white text-[#354C4F] border-[#36575C]/20 hover:bg-[#EAECEF]'
                   }`}
                 >
                   {tx('Aeri Exprés', 'Aéreo Exprés', 'Air Express')}
@@ -199,8 +199,8 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                   }}
                   className={`py-2.5 px-3 rounded-lg text-xs font-bold border transition-all cursor-pointer text-center ${
                     transportMode === 'road'
-                      ? 'bg-[#0A192F] text-[#D4AF37] border-[#C5A059] shadow-xs'
-                      : 'bg-white text-[#333844] border-[#222630]/20 hover:bg-[#EAECEF]'
+                      ? 'bg-[#2E4D51] text-[#EEC584] border-[#C8AB83] shadow-xs'
+                      : 'bg-white text-[#354C4F] border-[#36575C]/20 hover:bg-[#EAECEF]'
                   }`}
                 >
                   {tx('Terrestre CMR', 'Terrestre CMR', 'Road CMR')}
@@ -211,11 +211,11 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
             {/* Goods Category / TARIC Code Select */}
             <div className="relative" ref={taricRef}>
               <div className="flex items-center justify-between mb-1.5">
-                <label className="text-xs font-bold text-[#0A192F] uppercase tracking-wider flex items-center gap-1.5">
-                  <Laptop className="w-3.5 h-3.5 text-[#C5A059]" />
+                <label className="text-xs font-bold text-[#2E4D51] uppercase tracking-wider flex items-center gap-1.5">
+                  <Laptop className="w-3.5 h-3.5 text-[#C8AB83]" />
                   <span>{tx('Codi TARIC / Classificació Mercaderia', 'Código TARIC / Clasificación Mercancía', 'TARIC Code / Goods Classification')}</span>
                 </label>
-                <span className="text-xs text-[#B38F46] font-semibold">
+                <span className="text-xs text-[#8A6C44] font-semibold">
                   {tx('Aranzel UE:', 'Arancel UE:', 'EU Duty:')} {currentTaric.dutyRate}%
                 </span>
               </div>
@@ -228,17 +228,17 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                 }}
                 className={`w-full p-3 bg-white rounded-xl border text-left transition-all cursor-pointer flex items-center justify-between gap-3 shadow-xs group ${
                   isTaricOpen 
-                    ? 'border-[#0A192F] ring-2 ring-[#C5A059]/40 bg-slate-50' 
-                    : 'border-[#222630]/20 hover:border-[#C5A059] hover:bg-slate-50/60'
+                    ? 'border-[#2E4D51] ring-2 ring-[#C8AB83]/40 bg-slate-50' 
+                    : 'border-[#36575C]/20 hover:border-[#C8AB83] hover:bg-slate-50/60'
                 }`}
               >
                 <div className="flex items-center gap-3 overflow-hidden">
-                  <div className="w-8 h-8 rounded-lg bg-[#0A192F] text-[#D4AF37] flex items-center justify-center shrink-0">
+                  <div className="w-8 h-8 rounded-lg bg-[#2E4D51] text-[#EEC584] flex items-center justify-center shrink-0">
                     {renderTaricIcon(currentTaric.code)}
                   </div>
                   <div className="min-w-0">
                     <div className="flex items-center gap-2">
-                      <span className="font-mono font-bold text-xs text-[#0A192F]">
+                      <span className="font-mono font-bold text-xs text-[#2E4D51]">
                         {currentTaric.code}
                       </span>
                       <span className="text-[10px] text-slate-500 font-medium">
@@ -252,18 +252,18 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                 </div>
 
                 <div className="flex items-center gap-2 shrink-0">
-                  <span className="text-[10px] font-mono font-semibold px-2 py-0.5 bg-[#0A192F] text-[#D4AF37] rounded">
+                  <span className="text-[10px] font-mono font-semibold px-2 py-0.5 bg-[#2E4D51] text-[#EEC584] rounded">
                     {tx('Aranzel', 'Arancel', 'Duty')} {currentTaric.dutyRate}% · {tx('IVA', 'IVA', 'VAT')} {currentTaric.vatRate}%
                   </span>
-                  <ChevronDown className={`w-4 h-4 text-[#C5A059] transition-transform duration-200 ${
+                  <ChevronDown className={`w-4 h-4 text-[#C8AB83] transition-transform duration-200 ${
                     isTaricOpen ? 'rotate-180' : ''
                   }`} />
                 </div>
               </button>
 
               {isTaricOpen && (
-                <div className="absolute z-40 left-0 right-0 mt-1.5 bg-[#0A192F] border-2 border-[#C5A059]/60 rounded-xl shadow-2xl p-1 text-xs text-white divide-y divide-[#222630] animate-in fade-in zoom-in-95 duration-150">
-                  <div className="p-2 bg-[#152E52]/80 rounded-t-lg">
+                <div className="absolute z-40 left-0 right-0 mt-1.5 bg-[#2E4D51] border-2 border-[#C8AB83]/60 rounded-xl shadow-2xl p-1 text-xs text-white divide-y divide-[#36575C] animate-in fade-in zoom-in-95 duration-150">
+                  <div className="p-2 bg-[#55868C]/80 rounded-t-lg">
                     <div className="relative">
                       <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
                       <input
@@ -271,13 +271,13 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                         value={taricSearch}
                         onChange={(e) => setTaricSearch(e.target.value)}
                         placeholder={tx('Cercar codi TARIC o paraula clau...', 'Buscar código TARIC o palabra clave...', 'Search TARIC code or keyword...')}
-                        className="w-full pl-8 pr-3 py-1.5 text-xs bg-[#0A192F] border border-[#C5A059]/30 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:border-[#D4AF37]"
+                        className="w-full pl-8 pr-3 py-1.5 text-xs bg-[#2E4D51] border border-[#C8AB83]/30 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:border-[#EEC584]"
                         autoFocus
                       />
                     </div>
                   </div>
 
-                  <div className="max-h-56 overflow-y-auto divide-y divide-[#222630]/60 p-1">
+                  <div className="max-h-56 overflow-y-auto divide-y divide-[#36575C]/60 p-1">
                     {filteredCalcTarics.map((t) => {
                       const isSelected = t.code === selectedTaricCode;
                       return (
@@ -290,17 +290,17 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                           }}
                           className={`p-2.5 rounded-lg flex items-center justify-between gap-3 transition-colors cursor-pointer ${
                             isSelected
-                              ? 'bg-[#152E52] text-[#D4AF37] border-l-4 border-[#D4AF37]'
-                              : 'hover:bg-[#152E52]/60 text-slate-200'
+                              ? 'bg-[#3B6267] text-[#EEC584] border-l-4 border-[#EEC584]'
+                              : 'hover:bg-[#55868C]/60 text-slate-200'
                           }`}
                         >
                           <div className="flex items-center gap-2.5 min-w-0">
-                            <div className="w-7 h-7 rounded bg-[#0A192F] flex items-center justify-center shrink-0 border border-[#C5A059]/30">
+                            <div className="w-7 h-7 rounded bg-[#2E4D51] flex items-center justify-center shrink-0 border border-[#C8AB83]/30">
                               {renderTaricIcon(t.code)}
                             </div>
                             <div className="min-w-0">
                               <div className="flex items-center gap-1.5">
-                                <span className="font-mono font-bold text-xs text-[#D4AF37]">{t.code}</span>
+                                <span className="font-mono font-bold text-xs text-[#EEC584]">{t.code}</span>
                                 <span className="text-[10px] text-slate-400">· {t.category}</span>
                               </div>
                               <div className="text-xs text-white truncate font-medium">{t.name}</div>
@@ -311,7 +311,7 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                             <span className="font-mono text-[10px] text-emerald-400 font-semibold">
                               {t.dutyRate}%
                             </span>
-                            {isSelected && <Check className="w-4 h-4 text-[#D4AF37]" />}
+                            {isSelected && <Check className="w-4 h-4 text-[#EEC584]" />}
                           </div>
                         </div>
                       );
@@ -336,10 +336,10 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
               <div className="relative" ref={countryRef}>
                 <div className="flex items-center justify-between mb-1.5">
                   <label className="text-xs font-bold text-slate-700 uppercase tracking-wider flex items-center gap-1.5">
-                    <Globe className="w-3.5 h-3.5 text-[#C5A059]" />
+                    <Globe className="w-3.5 h-3.5 text-[#C8AB83]" />
                     <span>{tx('País d\'Origen', 'País de Origen', 'Origin Country')}</span>
                   </label>
-                  <span className="text-[10px] font-mono text-[#0A192F] font-bold">
+                  <span className="text-[10px] font-mono text-[#2E4D51] font-bold">
                     [{currentCountryObj.code}]
                   </span>
                 </div>
@@ -352,14 +352,14 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                   }}
                   className={`w-full p-2.5 bg-white rounded-xl border text-left transition-all cursor-pointer flex items-center justify-between gap-2 shadow-xs group ${
                     isCountryOpen 
-                      ? 'border-[#0A192F] ring-2 ring-[#C5A059]/40 bg-slate-50' 
-                      : 'border-[#222630]/20 hover:border-[#C5A059]'
+                      ? 'border-[#2E4D51] ring-2 ring-[#C8AB83]/40 bg-slate-50' 
+                      : 'border-[#36575C]/20 hover:border-[#C8AB83]'
                   }`}
                 >
                   <div className="flex items-center gap-2.5 min-w-0">
                     <span className="text-xl shrink-0">{currentCountryObj.flag}</span>
                     <div className="min-w-0">
-                      <div className="font-bold text-xs text-[#0A192F]">
+                      <div className="font-bold text-xs text-[#2E4D51]">
                         {currentCountryObj.name} ({currentCountryObj.code})
                       </div>
                       <div className="text-[10px] text-slate-500 truncate">
@@ -368,14 +368,14 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                     </div>
                   </div>
 
-                  <ChevronDown className={`w-3.5 h-3.5 text-[#C5A059] transition-transform duration-200 shrink-0 ${
+                  <ChevronDown className={`w-3.5 h-3.5 text-[#C8AB83] transition-transform duration-200 shrink-0 ${
                     isCountryOpen ? 'rotate-180' : ''
                   }`} />
                 </button>
 
                 {isCountryOpen && (
-                  <div className="absolute z-40 left-0 right-0 mt-1.5 bg-[#0A192F] border-2 border-[#C5A059]/60 rounded-xl shadow-2xl p-1 text-xs text-white divide-y divide-[#222630] animate-in fade-in zoom-in-95 duration-150">
-                    <div className="p-2 bg-[#152E52]/80 rounded-t-lg">
+                  <div className="absolute z-40 left-0 right-0 mt-1.5 bg-[#2E4D51] border-2 border-[#C8AB83]/60 rounded-xl shadow-2xl p-1 text-xs text-white divide-y divide-[#36575C] animate-in fade-in zoom-in-95 duration-150">
+                    <div className="p-2 bg-[#55868C]/80 rounded-t-lg">
                       <div className="relative">
                         <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
                         <input
@@ -383,13 +383,13 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                           value={countrySearch}
                           onChange={(e) => setCountrySearch(e.target.value)}
                           placeholder={tx('Cercar país...', 'Buscar país...', 'Search country...')}
-                          className="w-full pl-8 pr-3 py-1 text-xs bg-[#0A192F] border border-[#C5A059]/30 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:border-[#D4AF37]"
+                          className="w-full pl-8 pr-3 py-1 text-xs bg-[#2E4D51] border border-[#C8AB83]/30 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:border-[#EEC584]"
                           autoFocus
                         />
                       </div>
                     </div>
 
-                    <div className="max-h-48 overflow-y-auto divide-y divide-[#222630]/60 p-1">
+                    <div className="max-h-48 overflow-y-auto divide-y divide-[#36575C]/60 p-1">
                       {filteredCalcCountries.map((c) => {
                         const isSelected = c.id === originCountry;
                         return (
@@ -402,8 +402,8 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                             }}
                             className={`p-2 rounded-lg flex items-center justify-between gap-2 transition-colors cursor-pointer ${
                               isSelected
-                                ? 'bg-[#152E52] text-[#D4AF37] border-l-4 border-[#D4AF37]'
-                                : 'hover:bg-[#152E52]/60 text-slate-200'
+                                ? 'bg-[#3B6267] text-[#EEC584] border-l-4 border-[#EEC584]'
+                                : 'hover:bg-[#55868C]/60 text-slate-200'
                             }`}
                           >
                             <div className="flex items-center gap-2 min-w-0">
@@ -413,7 +413,7 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                                 <div className="text-[10px] text-slate-400 truncate">{c.agreement}</div>
                               </div>
                             </div>
-                            {isSelected && <Check className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" />}
+                            {isSelected && <Check className="w-3.5 h-3.5 text-[#EEC584] shrink-0" />}
                           </div>
                         );
                       })}
@@ -496,18 +496,18 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
           </div>
 
           {/* Breakdown & Results Card */}
-          <div className="lg:col-span-5 bg-[#0A192F] text-white rounded-2xl p-6 sm:p-8 shadow-xl border border-[#C5A059]/30">
+          <div className="lg:col-span-5 bg-[#2E4D51] text-white rounded-2xl p-6 sm:p-8 shadow-xl border border-[#C8AB83]/30">
             
-            <div className="flex items-center justify-between border-b border-[#C5A059]/20 pb-4 mb-5">
+            <div className="flex items-center justify-between border-b border-[#C8AB83]/20 pb-4 mb-5">
               <div>
-                <span className="text-xs uppercase font-mono text-[#D4AF37] block tracking-wider font-bold">
+                <span className="text-xs uppercase font-mono text-[#EEC584] block tracking-wider font-bold">
                   {tx('Liquidació Estimada DUA', 'Liquidación Estimada DUA', 'Estimated SAD Assessment')}
                 </span>
                 <span className="text-lg font-bold text-white">
                   {tx('Model 031 i Honoraris', 'Modelo 031 y Honorarios', 'Form 031 & Brokerage')}
                 </span>
               </div>
-              <span className="text-xs px-2.5 py-1 rounded bg-[#152E52] border border-[#C5A059]/30 text-[#E5C07B] font-mono font-bold">
+              <span className="text-xs px-2.5 py-1 rounded bg-[#3B6267] border border-[#C8AB83]/40 text-[#EEC584] font-mono font-bold">
                 {currentCountryObj.name} → ESBCN
               </span>
             </div>
@@ -523,7 +523,7 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
               <div className="flex justify-between items-center text-slate-300">
                 <span className="flex items-center gap-1.5">
                   {tx(`Drets d'Aranzel (${dutyRate}%)`, `Derechos de Arancel (${dutyRate}%)`, `Customs Duty (${dutyRate}%)`)}
-                  <span className="text-xs text-[#C5A059] font-mono">TARIC</span>
+                  <span className="text-xs text-[#C8AB83] font-mono">TARIC</span>
                 </span>
                 <span className="font-mono tabular-nums text-white font-medium">
                   {dutyAmount.toLocaleString(localeCode, { minimumFractionDigits: 2, maximumFractionDigits: 2 })} €
@@ -540,7 +540,7 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
                 </span>
               </div>
 
-              <div className="flex justify-between items-center text-slate-300 pt-2 border-t border-[#C5A059]/15">
+              <div className="flex justify-between items-center text-slate-300 pt-2 border-t border-[#C8AB83]/15">
                 <span>{tx('Despeses de Terminal Portuària (THC)', 'Gastos de Terminal Portuaria (THC)', 'Terminal Handling Charges (THC)')}</span>
                 <span className="font-mono tabular-nums text-slate-200">
                   {thcFee.toFixed(2)} €
@@ -550,19 +550,19 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
               <div className="flex justify-between items-center text-slate-300">
                 <span>
                   {tx('Honoraris Agent de Duanes ', 'Honorarios Agente de Aduanas ', 'Customs Broker Fee ')}
-                  <strong className="text-white">DESPATX</strong><strong className="text-[#D4AF37]">EM</strong>
+                  <strong className="text-white">DESPATX</strong><strong className="text-[#EEC584]">EM</strong>
                 </span>
-                <span className="font-mono tabular-nums text-[#D4AF37] font-semibold">
+                <span className="font-mono tabular-nums text-[#EEC584] font-semibold">
                   {duaClearanceFee.toFixed(2)} €
                 </span>
               </div>
 
-              <div className="pt-4 mt-2 border-t border-[#C5A059]/30 flex justify-between items-baseline">
+              <div className="pt-4 mt-2 border-t border-[#C8AB83]/30 flex justify-between items-baseline">
                 <div>
-                  <span className="text-xs text-[#C5A059] uppercase tracking-wider block font-bold">
+                  <span className="text-xs text-[#C8AB83] uppercase tracking-wider block font-bold">
                     {tx('Total Previsió de Fons', 'Total Provisión de Fondos', 'Total Estimated Disbursement')}
                   </span>
-                  <span className="text-2xl sm:text-3xl font-extrabold font-mono text-[#D4AF37] tabular-nums">
+                  <span className="text-2xl sm:text-3xl font-extrabold font-mono text-[#EEC584] tabular-nums">
                     {totalOperationCost.toLocaleString(localeCode, { minimumFractionDigits: 2, maximumFractionDigits: 2 })} €
                   </span>
                 </div>
@@ -572,11 +572,11 @@ export const TariffCalculator: React.FC<TariffCalculatorProps> = ({
               </div>
             </div>
 
-            <div className="mt-8 pt-5 border-t border-[#C5A059]/20 space-y-3">
+            <div className="mt-8 pt-5 border-t border-[#C8AB83]/20 space-y-3">
               <button
                 type="button"
                 onClick={handleBook}
-                className="w-full py-3 px-4 rounded-xl bg-[#C5A059] hover:bg-[#D4AF37] text-[#0A192F] font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 cursor-pointer shadow-md border border-[#B38F46]"
+                className="w-full py-3 px-4 rounded-xl bg-[#C8AB83] hover:bg-[#EEC584] text-[#2E4D51] font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 cursor-pointer shadow-md border border-[#8A6C44]"
               >
                 {tx('Contractar Despatx amb Aquesta Cotització', 'Contratar Despacho con Esta Cotización', 'Book Customs Clearance with This Quote')}
                 <ArrowRight className="w-4 h-4" />

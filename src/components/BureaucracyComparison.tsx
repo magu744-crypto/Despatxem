@@ -144,29 +144,29 @@ export const BureaucracyComparison: React.FC = () => {
   const current = comparisons[selectedDimension];
 
   return (
-    <section className="py-16 sm:py-20 bg-[#DFEEFB] border-b border-[#0A192F]/10">
+    <section className="py-16 sm:py-20 bg-[#E4ECEC] border-b border-[#2E4D51]/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="max-w-3xl mb-12">
-          <div className="text-xs font-bold uppercase tracking-wider text-[#B38F46] mb-2 flex items-center gap-1.5">
-            <span className="w-2 h-2 rounded-full bg-[#C5A059]"></span>
+          <div className="text-xs font-bold uppercase tracking-wider text-[#8A6C44] mb-2 flex items-center gap-1.5">
+            <span className="w-2 h-2 rounded-full bg-[#C8AB83]"></span>
             <span>{tx('Paradigma Digital vs. Gestió Tradicional', 'Paradigma Digital vs. Gestión Tradicional', 'Digital Paradigm vs. Legacy Brokerage')}</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0A192F] text-balance mb-4">
+          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#2E4D51] text-balance mb-4">
             {tx(
               'Com transformem la burocràcia opaca en agilitat predictiva',
               'Cómo transformamos la burocracia opaca en agilidad predictiva',
               'How we turn opaque bureaucracy into predictive speed'
             )}
           </h2>
-          <p className="text-sm text-[#333844] leading-relaxed">
+          <p className="text-sm text-[#354C4F] leading-relaxed">
             {tx(
               'El comerç exterior tradicional està ple de friccions, terminis imprecisos i costos imprevistos. A ',
               'El comercio exterior tradicional está lleno de fricciones, plazos imprecisos y costes imprevistos. En ',
               'Traditional foreign trade is full of friction, unpredictable timelines, and hidden fees. At '
             )}
-            <strong className="font-extrabold text-[#0A192F]">DESPATX</strong><strong className="font-extrabold text-[#C5A059]">EM</strong>
+            <strong className="font-extrabold text-[#2E4D51]">DESPATX</strong><strong className="font-extrabold text-[#C8AB83]">EM</strong>
             {tx(
               ' substituïm la incertesa per dades en temps real i tecnologia duanera transparent.',
               ' sustituimos la incertidumbre por datos en tiempo real y tecnología aduanera transparente.',
@@ -183,11 +183,11 @@ export const BureaucracyComparison: React.FC = () => {
               onClick={() => setSelectedDimension(idx)}
               className={`p-3 rounded-xl text-left border transition-all cursor-pointer text-xs font-bold ${
                 selectedDimension === idx
-                  ? 'bg-[#0A192F] text-[#D4AF37] border-[#C5A059] shadow-sm'
-                  : 'bg-white text-[#333844] border-[#222630]/15 hover:bg-[#EAECEF]'
+                  ? 'bg-[#2E4D51] text-[#EEC584] border-[#C8AB83] shadow-sm'
+                  : 'bg-white text-[#354C4F] border-[#36575C]/15 hover:bg-[#EAECEF]'
               }`}
             >
-              <div className="text-[10px] text-[#C5A059] mb-0.5 font-mono">
+              <div className="text-[10px] text-[#C8AB83] mb-0.5 font-mono">
                 {tx(`Pilar 0${idx + 1}`, `Pilar 0${idx + 1}`, `Pillar 0${idx + 1}`)}
               </div>
               <div className="truncate">
@@ -201,29 +201,29 @@ export const BureaucracyComparison: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
           
           {/* Traditional */}
-          <div className="bg-white rounded-2xl border border-[#222630]/20 p-6 sm:p-8 flex flex-col justify-between shadow-2xs">
+          <div className="bg-white rounded-2xl border border-[#36575C]/20 p-6 sm:p-8 flex flex-col justify-between shadow-2xs">
             <div>
-              <div className="flex items-center justify-between pb-3 border-b border-[#222630]/10 mb-4">
+              <div className="flex items-center justify-between pb-3 border-b border-[#36575C]/10 mb-4">
                 <span className="text-xs font-bold text-[#8B2635] uppercase tracking-wider flex items-center gap-1.5">
                   <XCircle className="w-4 h-4 text-[#8B2635]" />
                   {tx('Model Burocràtic Tradicional', 'Modelo Burocrático Tradicional', 'Legacy Paper Brokerage')}
                 </span>
-                <span className="text-[11px] text-[#5A6372] font-mono">
+                <span className="text-[11px] text-[#526A6D] font-mono">
                   {tx('Sense digitalització', 'Sin digitalización', 'Manual workflow')}
                 </span>
               </div>
 
-              <h3 className="text-base sm:text-lg font-bold text-[#0A192F] mb-2">
+              <h3 className="text-base sm:text-lg font-bold text-[#2E4D51] mb-2">
                 {current.title}
               </h3>
-              <p className="text-xs sm:text-sm text-[#333844] leading-relaxed mb-6">
+              <p className="text-xs sm:text-sm text-[#354C4F] leading-relaxed mb-6">
                 {current.traditional.problem}
               </p>
             </div>
 
-            <div className="space-y-3 pt-4 border-t border-[#222630]/10 text-xs">
-              <div className="flex items-center justify-between text-[#333844]">
-                <span className="text-[#5A6372] font-medium">
+            <div className="space-y-3 pt-4 border-t border-[#36575C]/10 text-xs">
+              <div className="flex items-center justify-between text-[#354C4F]">
+                <span className="text-[#526A6D] font-medium">
                   {tx('Temps habitual:', 'Tiempo habitual:', 'Typical turnaround:')}
                 </span>
                 <span className="font-mono text-[#8B2635] font-bold">{current.traditional.time}</span>
@@ -235,18 +235,18 @@ export const BureaucracyComparison: React.FC = () => {
           </div>
 
           {/* DESPATXEM */}
-          <div className="bg-[#0A192F] text-white rounded-2xl border border-[#C5A059]/40 p-6 sm:p-8 flex flex-col justify-between shadow-lg relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-32 h-32 bg-[#C5A059]/10 rounded-full blur-2xl pointer-events-none" />
+          <div className="bg-[#2E4D51] text-white rounded-2xl border border-[#C8AB83]/40 p-6 sm:p-8 flex flex-col justify-between shadow-lg relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-32 h-32 bg-[#C8AB83]/10 rounded-full blur-2xl pointer-events-none" />
 
             <div>
-              <div className="flex items-center justify-between pb-3 border-b border-[#C5A059]/20 mb-4">
-                <span className="text-xs font-bold text-[#D4AF37] uppercase tracking-wider flex items-center gap-1.5">
-                  <Zap className="w-4 h-4 text-[#D4AF37]" />
+              <div className="flex items-center justify-between pb-3 border-b border-[#C8AB83]/20 mb-4">
+                <span className="text-xs font-bold text-[#EEC584] uppercase tracking-wider flex items-center gap-1.5">
+                  <Zap className="w-4 h-4 text-[#EEC584]" />
                   {tx('Model ', 'Modelo ', 'Predictive ')}
-                  <span className="text-white">DESPATX</span><span className="text-[#D4AF37]">EM</span>
+                  <span className="text-white">DESPATX</span><span className="text-[#EEC584]">EM</span>
                   {tx(' Predictiu', ' Predictivo', ' Model')}
                 </span>
-                <span className="text-[11px] text-[#C5A059] font-mono font-bold">
+                <span className="text-[11px] text-[#C8AB83] font-mono font-bold">
                   {tx('Certificat OEA-F', 'Certificado OEA-F', 'AEO-F Certified')}
                 </span>
               </div>
@@ -259,14 +259,14 @@ export const BureaucracyComparison: React.FC = () => {
               </p>
             </div>
 
-            <div className="space-y-3 pt-4 border-t border-[#C5A059]/20 text-xs">
+            <div className="space-y-3 pt-4 border-t border-[#C8AB83]/20 text-xs">
               <div className="flex items-center justify-between text-slate-300">
                 <span className="text-slate-400 font-medium">
                   {tx('Temps garantit:', 'Tiempo garantizado:', 'Guaranteed SLA:')}
                 </span>
-                <span className="font-mono text-[#D4AF37] font-bold">{current.despatxem.time}</span>
+                <span className="font-mono text-[#EEC584] font-bold">{current.despatxem.time}</span>
               </div>
-              <div className="p-3 rounded-lg bg-[#152E52] border border-[#C5A059]/30 text-[#E5C07B] text-xs leading-normal">
+              <div className="p-3 rounded-lg bg-[#3B6267] border border-[#C8AB83]/40 text-[#EEC584] text-xs leading-normal">
                 <strong className="text-white">{tx('Avantatge competitiu:', 'Ventaja competitiva:', 'Competitive edge:')}</strong> {current.despatxem.benefit}
               </div>
             </div>

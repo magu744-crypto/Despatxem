@@ -273,12 +273,12 @@ export default function TrackingPage() {
   ];
 
   return (
-    <div className="bg-[#E8F3FC] min-h-[75vh]">
+    <div className="bg-[#EFF4F4] min-h-[75vh]">
       {/* Top Corporate Hero / Search Header */}
-      <section className="bg-[#0A192F] text-white py-12 sm:py-16 border-b border-[#C5A059]/30">
+      <section className="bg-[#2E4D51] text-white py-12 sm:py-16 border-b border-[#C8AB83]/30">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#D4AF37] mb-3">
-            <ShieldCheck className="w-4 h-4 text-[#D4AF37]" />
+          <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#EEC584] mb-3">
+            <ShieldCheck className="w-4 h-4 text-[#EEC584]" />
             <span>
               {tx(
                 'Connexió Directa · Base de Dades de Seguiment',
@@ -303,10 +303,10 @@ export default function TrackingPage() {
           {/* Search Form */}
           <form
             onSubmit={handleSubmit}
-            className="max-w-2xl mx-auto bg-white p-2 rounded-2xl shadow-xl border border-[#C5A059]/40 flex flex-col sm:flex-row items-stretch sm:items-center gap-2"
+            className="max-w-2xl mx-auto bg-white p-2 rounded-2xl shadow-xl border border-[#C8AB83]/40 flex flex-col sm:flex-row items-stretch sm:items-center gap-2"
           >
             <div className="relative flex-1 flex items-center">
-              <Search className="w-5 h-5 text-[#5A6372] ml-3.5 shrink-0" />
+              <Search className="w-5 h-5 text-[#526A6D] ml-3.5 shrink-0" />
               <input
                 type="text"
                 value={trackingInput}
@@ -317,14 +317,14 @@ export default function TrackingPage() {
                   'Enter tracking code (e.g. TRK-001)...'
                 )}
                 aria-label={tx('Codi de seguiment', 'Código de seguimiento', 'Tracking code')}
-                className="w-full px-3 py-3 text-sm sm:text-base text-[#0A192F] font-medium placeholder:text-slate-400 bg-transparent focus:outline-none font-mono"
+                className="w-full px-3 py-3 text-sm sm:text-base text-[#2E4D51] font-medium placeholder:text-slate-400 bg-transparent focus:outline-none font-mono"
               />
             </div>
 
             <button
               type="submit"
               disabled={isLoading}
-              className="px-7 py-3 bg-[#0A192F] hover:bg-[#152E52] disabled:opacity-70 text-[#D4AF37] font-bold text-sm rounded-xl transition-colors flex items-center justify-center gap-2 cursor-pointer shrink-0 shadow-xs border border-[#C5A059]/40"
+              className="px-7 py-3 bg-[#2E4D51] hover:bg-[#3B6267] disabled:opacity-70 text-[#EEC584] font-bold text-sm rounded-xl transition-colors flex items-center justify-center gap-2 cursor-pointer shrink-0 shadow-xs border border-[#C8AB83]/40"
             >
               {isLoading ? (
                 <>
@@ -350,7 +350,7 @@ export default function TrackingPage() {
                 key={code}
                 type="button"
                 onClick={() => handleQuickExample(code)}
-                className="px-2.5 py-1 rounded-md bg-[#152E52] hover:bg-[#1e3d6b] text-[#D4AF37] font-mono text-[11px] font-semibold border border-[#C5A059]/30 transition-colors cursor-pointer"
+                className="px-2.5 py-1 rounded-md bg-[#3B6267] hover:bg-[#55868C] text-[#EEC584] hover:text-white font-mono text-[11px] font-semibold border border-[#C8AB83]/30 transition-colors cursor-pointer"
               >
                 {code}
               </button>
@@ -388,11 +388,11 @@ export default function TrackingPage() {
 
           {/* Clean Results Card */}
           {shipmentResult && (
-            <div className="bg-white rounded-2xl border border-[#0A192F]/15 shadow-lg overflow-hidden">
+            <div className="bg-white rounded-2xl border border-[#2E4D51]/15 shadow-lg overflow-hidden">
               {/* Top Card Bar */}
-              <div className="bg-[#0A192F] px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#C5A059]/30">
+              <div className="bg-[#2E4D51] px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#C8AB83]/30">
                 <div className="space-y-1">
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-[#D4AF37]">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-[#EEC584]">
                     {tx('Expedient Localitzat', 'Expediente Localizado', 'Shipment Found')}
                   </div>
                   <div className="flex flex-wrap items-center gap-3">
@@ -400,8 +400,8 @@ export default function TrackingPage() {
                       {trackingCode}
                     </span>
                     {clientCode && (
-                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#152E52] text-slate-200 text-xs font-mono border border-[#C5A059]/30">
-                        <UserCheck className="w-3.5 h-3.5 text-[#D4AF37]" />
+                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#55868C] text-slate-200 text-xs font-mono border border-[#C8AB83]/30">
+                        <UserCheck className="w-3.5 h-3.5 text-[#EEC584]" />
                         {tx('Client', 'Cliente', 'Client')}: {clientCode}
                       </span>
                     )}
@@ -420,10 +420,10 @@ export default function TrackingPage() {
               <div className="p-6 sm:p-8 bg-slate-50/70 border-b border-slate-200">
                 <div className="flex items-center justify-between gap-4 mb-4">
                   <div>
-                    <h2 className="text-sm font-extrabold uppercase tracking-wider text-[#0A192F]">
+                    <h2 className="text-sm font-extrabold uppercase tracking-wider text-[#2E4D51]">
                       {tx('Progrés Visual de l’Enviament', 'Progreso Visual del Envío', 'Visual Shipment Timeline')}
                     </h2>
-                    <p className="text-xs text-[#5A6372] mt-0.5">
+                    <p className="text-xs text-[#526A6D] mt-0.5">
                       {timeline.isDelivered
                         ? tx(
                             'Operació completada i lliurada satisfactòriament.',
@@ -445,7 +445,7 @@ export default function TrackingPage() {
                   </div>
 
                   <div className="text-right shrink-0">
-                    <span className="text-2xl font-extrabold font-mono text-[#0A192F]">
+                    <span className="text-2xl font-extrabold font-mono text-[#2E4D51]">
                       {timeline.percent}%
                     </span>
                   </div>
@@ -478,7 +478,7 @@ export default function TrackingPage() {
                           isCompletedOrCurrent
                             ? timeline.isDelivered
                               ? 'bg-emerald-50/70 border-emerald-200 text-emerald-900'
-                              : 'bg-white border-blue-200 text-[#0A192F] shadow-2xs'
+                              : 'bg-white border-blue-200 text-[#2E4D51] shadow-2xs'
                             : 'bg-white/60 border-slate-200 text-slate-400'
                         }`}
                       >
@@ -507,57 +507,57 @@ export default function TrackingPage() {
 
               {/* 4 Key Details Grid */}
               <div className="p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
-                <div className="p-4 rounded-xl bg-[#E8F3FC]/55 border border-[#0A192F]/10 flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-[#0A192F] text-[#D4AF37] flex items-center justify-center shrink-0">
+                <div className="p-4 rounded-xl bg-[#EFF4F4]/55 border border-[#2E4D51]/10 flex items-start gap-3.5">
+                  <div className="w-10 h-10 rounded-xl bg-[#2E4D51] text-[#EEC584] flex items-center justify-center shrink-0">
                     <Flag className="w-5 h-5" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#5A6372]">
+                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#526A6D]">
                       {tx('Origen', 'Origen', 'Origin')}
                     </div>
-                    <div className="text-sm sm:text-base font-bold text-[#0A192F] mt-0.5">
+                    <div className="text-sm sm:text-base font-bold text-[#2E4D51] mt-0.5">
                       {originValue}
                     </div>
                   </div>
                 </div>
 
-                <div className="p-4 rounded-xl bg-[#E8F3FC]/55 border border-[#0A192F]/10 flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-[#0A192F] text-[#D4AF37] flex items-center justify-center shrink-0">
+                <div className="p-4 rounded-xl bg-[#EFF4F4]/55 border border-[#2E4D51]/10 flex items-start gap-3.5">
+                  <div className="w-10 h-10 rounded-xl bg-[#2E4D51] text-[#EEC584] flex items-center justify-center shrink-0">
                     <Navigation className="w-5 h-5" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#5A6372]">
+                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#526A6D]">
                       {tx('Destí', 'Destino', 'Destination')}
                     </div>
-                    <div className="text-sm sm:text-base font-bold text-[#0A192F] mt-0.5">
+                    <div className="text-sm sm:text-base font-bold text-[#2E4D51] mt-0.5">
                       {destinationValue}
                     </div>
                   </div>
                 </div>
 
-                <div className="p-4 rounded-xl bg-[#E8F3FC]/55 border border-[#0A192F]/10 flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-[#0A192F] text-[#D4AF37] flex items-center justify-center shrink-0">
+                <div className="p-4 rounded-xl bg-[#EFF4F4]/55 border border-[#2E4D51]/10 flex items-start gap-3.5">
+                  <div className="w-10 h-10 rounded-xl bg-[#2E4D51] text-[#EEC584] flex items-center justify-center shrink-0">
                     <CalendarClock className="w-5 h-5" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#5A6372]">
+                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#526A6D]">
                       {tx('Data prevista (ETA)', 'Fecha prevista (ETA)', 'Estimated Arrival (ETA)')}
                     </div>
-                    <div className="text-sm sm:text-base font-bold text-[#0A192F] mt-0.5 font-mono">
+                    <div className="text-sm sm:text-base font-bold text-[#2E4D51] mt-0.5 font-mono">
                       {etaValue}
                     </div>
                   </div>
                 </div>
 
-                <div className="p-4 rounded-xl bg-[#E8F3FC]/55 border border-[#0A192F]/10 flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-[#0A192F] text-[#D4AF37] flex items-center justify-center shrink-0">
+                <div className="p-4 rounded-xl bg-[#EFF4F4]/55 border border-[#2E4D51]/10 flex items-start gap-3.5">
+                  <div className="w-10 h-10 rounded-xl bg-[#2E4D51] text-[#EEC584] flex items-center justify-center shrink-0">
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#5A6372]">
+                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#526A6D]">
                       {tx('Ubicació actual', 'Ubicación actual', 'Current Location')}
                     </div>
-                    <div className="text-sm sm:text-base font-bold text-[#0A192F] mt-0.5">
+                    <div className="text-sm sm:text-base font-bold text-[#2E4D51] mt-0.5">
                       {locationValue}
                     </div>
                   </div>
@@ -568,18 +568,18 @@ export default function TrackingPage() {
 
           {/* Initial Empty State Guidance */}
           {!shipmentResult && !errorMessage && !isLoading && (
-            <div className="bg-white rounded-2xl border border-[#0A192F]/10 p-8 text-center space-y-3 shadow-2xs">
-              <div className="w-12 h-12 rounded-2xl bg-[#E8F3FC] text-[#0A192F] flex items-center justify-center mx-auto">
-                <Clock className="w-6 h-6 text-[#C5A059]" />
+            <div className="bg-white rounded-2xl border border-[#2E4D51]/10 p-8 text-center space-y-3 shadow-2xs">
+              <div className="w-12 h-12 rounded-2xl bg-[#EFF4F4] text-[#2E4D51] flex items-center justify-center mx-auto">
+                <Clock className="w-6 h-6 text-[#C8AB83]" />
               </div>
-              <h2 className="text-base font-bold text-[#0A192F]">
+              <h2 className="text-base font-bold text-[#2E4D51]">
                 {tx(
                   'Introdueix un codi de seguiment per consultar l’estat',
                   'Introduce un código de seguimiento para consultar el estado',
                   'Enter a tracking code to view live shipment status'
                 )}
               </h2>
-              <p className="text-xs sm:text-sm text-[#5A6372] max-w-lg mx-auto">
+              <p className="text-xs sm:text-sm text-[#526A6D] max-w-lg mx-auto">
                 {tx(
                   'Connectat en temps real amb la base de dades SheetDB per mostrar la fase exacta de tramitació, ubicació i previsió d’arribada.',
                   'Conectado en tiempo real con la base de datos SheetDB para mostrar la fase exacta de tramitación, ubicación y previsión de llegada.',

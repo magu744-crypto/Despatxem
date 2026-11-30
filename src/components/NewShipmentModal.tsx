@@ -207,9 +207,9 @@ export const NewShipmentModal: React.FC<NewShipmentModalProps> = ({
       >
         
         {/* Header */}
-        <div className="p-5 sm:p-6 bg-[#0A192F] text-white flex items-center justify-between border-b border-[#C5A059]/30">
+        <div className="p-5 sm:p-6 bg-[#2E4D51] text-white flex items-center justify-between border-b border-[#C8AB83]/30">
           <div>
-            <span className="text-xs font-mono text-[#D4AF37] block mb-0.5">
+            <span className="text-xs font-mono text-[#EEC584] block mb-0.5">
               {tx('NOU DESPATX TELEMÀTIC DE DUANES', 'NUEVO DESPACHO TELEMÁTICO DE ADUANAS', 'NEW ELECTRONIC CUSTOMS CLEARANCE')}
             </span>
             <h3 className="text-lg sm:text-xl font-bold text-white">
@@ -218,7 +218,7 @@ export const NewShipmentModal: React.FC<NewShipmentModalProps> = ({
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 rounded-lg bg-[#152E52] hover:bg-[#1f3d6b] text-slate-300 hover:text-white transition-colors cursor-pointer"
+            className="p-1.5 rounded-lg bg-[#55868C] hover:bg-[#477379] text-slate-300 hover:text-white transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
@@ -227,17 +227,17 @@ export const NewShipmentModal: React.FC<NewShipmentModalProps> = ({
         {/* Step Indicator */}
         <div className="flex border-b border-slate-200 bg-slate-50 text-xs">
           <div className={`flex-1 py-3 px-4 text-center border-b-2 font-semibold ${
-            step === 1 ? 'border-[#C5A059] text-[#0A192F] font-bold' : 'border-transparent text-slate-500'
+            step === 1 ? 'border-[#C8AB83] text-[#2E4D51] font-bold' : 'border-transparent text-slate-500'
           }`}>
             {tx('1. Ruta i Tipus', '1. Ruta y Tipo', '1. Route & Type')}
           </div>
           <div className={`flex-1 py-3 px-4 text-center border-b-2 font-semibold ${
-            step === 2 ? 'border-[#C5A059] text-[#0A192F] font-bold' : 'border-transparent text-slate-500'
+            step === 2 ? 'border-[#C8AB83] text-[#2E4D51] font-bold' : 'border-transparent text-slate-500'
           }`}>
             {tx('2. Mercaderia i TARIC', '2. Mercancía y TARIC', '2. Cargo & TARIC')}
           </div>
           <div className={`flex-1 py-3 px-4 text-center border-b-2 font-semibold ${
-            step === 3 ? 'border-[#C5A059] text-[#0A192F] font-bold' : 'border-transparent text-slate-500'
+            step === 3 ? 'border-[#C8AB83] text-[#2E4D51] font-bold' : 'border-transparent text-slate-500'
           }`}>
             {tx('3. Documents i Confirmació', '3. Documentos y Confirmación', '3. Docs & Confirm')}
           </div>
@@ -450,13 +450,13 @@ export const NewShipmentModal: React.FC<NewShipmentModalProps> = ({
           {step === 3 && (
             <div className="space-y-4">
               <div className="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
-                <span className="font-bold text-[#0A192F] block">
+                <span className="font-bold text-[#2E4D51] block">
                   {tx('Documentació Comercial Adjunta Requerida', 'Documentación Comercial Adjunta Requerida', 'Required Supporting Trade Documents')}
                 </span>
                 
                 <div className="flex items-center justify-between p-2.5 bg-white border border-slate-200 rounded-lg">
                   <div className="flex items-center gap-2">
-                    <FileText className="w-4 h-4 text-[#C5A059]" />
+                    <FileText className="w-4 h-4 text-[#C8AB83]" />
                     <span>{tx('Factura Comercial Internacional (Invoice)', 'Factura Comercial Internacional (Invoice)', 'International Commercial Invoice')}</span>
                   </div>
                   <span className="text-emerald-700 font-semibold flex items-center gap-1">
@@ -466,7 +466,7 @@ export const NewShipmentModal: React.FC<NewShipmentModalProps> = ({
 
                 <div className="flex items-center justify-between p-2.5 bg-white border border-slate-200 rounded-lg">
                   <div className="flex items-center gap-2">
-                    <FileText className="w-4 h-4 text-[#C5A059]" />
+                    <FileText className="w-4 h-4 text-[#C8AB83]" />
                     <span>{tx('Packing List Detallat de Pesos i Mesures', 'Packing List Detallado de Pesos y Medidas', 'Detailed Packing List (Weights & Dimensions)')}</span>
                   </div>
                   <span className="text-emerald-700 font-semibold flex items-center gap-1">
@@ -476,7 +476,7 @@ export const NewShipmentModal: React.FC<NewShipmentModalProps> = ({
 
                 <div className="flex items-center justify-between p-2.5 bg-white border border-slate-200 rounded-lg">
                   <div className="flex items-center gap-2">
-                    <FileText className="w-4 h-4 text-[#C5A059]" />
+                    <FileText className="w-4 h-4 text-[#C8AB83]" />
                     <span>{tx('Títol de Transport (Bill of Lading / Air Waybill)', 'Título de Transporte (Bill of Lading / Air Waybill)', 'Transport Document (Bill of Lading / AWB)')}</span>
                   </div>
                   <span className="text-emerald-700 font-semibold flex items-center gap-1">
@@ -485,7 +485,7 @@ export const NewShipmentModal: React.FC<NewShipmentModalProps> = ({
                 </div>
               </div>
 
-              <div className="p-4 bg-[#0A192F] text-white rounded-xl space-y-2 font-mono text-xs border border-[#C5A059]/30">
+              <div className="p-4 bg-[#2E4D51] text-white rounded-xl space-y-2 font-mono text-xs border border-[#C8AB83]/30">
                 <div className="flex justify-between text-slate-300">
                   <span>{tx('Previsió Aranzel', 'Previsión Arancel', 'Estimated Duty')} ({dutyRate}%):</span>
                   <span>{dutyAmount.toFixed(2)} €</span>
@@ -497,18 +497,18 @@ export const NewShipmentModal: React.FC<NewShipmentModalProps> = ({
                 <div className="flex justify-between text-slate-300">
                   <span>
                     {tx('Honoraris Despatx DUA ', 'Honorarios Despacho DUA ', 'SAD Clearance Fee ')}
-                    <strong className="text-white">DESPATX</strong><strong className="text-[#D4AF37]">EM</strong>:
+                    <strong className="text-white">DESPATX</strong><strong className="text-[#EEC584]">EM</strong>:
                   </span>
-                  <span className="text-[#D4AF37]">79.00 €</span>
+                  <span className="text-[#EEC584]">79.00 €</span>
                 </div>
-                <div className="pt-2 border-t border-[#152E52] flex justify-between font-bold text-white text-sm">
+                <div className="pt-2 border-t border-[#55868C] flex justify-between font-bold text-white text-sm">
                   <span>{tx('Total Previsió Operativa:', 'Total Previsión Operativa:', 'Total Operational Estimate:')}</span>
-                  <span className="text-[#D4AF37]">{totalTaxes.toFixed(2)} €</span>
+                  <span className="text-[#EEC584]">{totalTaxes.toFixed(2)} €</span>
                 </div>
               </div>
 
               <div className="flex items-center gap-2 text-[11px] text-slate-600">
-                <ShieldCheck className="w-4 h-4 text-[#C5A059] shrink-0" />
+                <ShieldCheck className="w-4 h-4 text-[#C8AB83] shrink-0" />
                 <span>
                   {tx(
                     'En confirmar, l\'agent de duanes col·legiat assignat trametrà el DUA telemàtic a l\'AEAT en menys de 120 minuts.',
@@ -536,7 +536,7 @@ export const NewShipmentModal: React.FC<NewShipmentModalProps> = ({
 
           <button
             onClick={handleNext}
-            className="px-5 py-2.5 bg-[#C5A059] hover:bg-[#B38F46] text-[#0A192F] font-bold rounded-lg text-xs transition-colors cursor-pointer flex items-center gap-2 shadow-xs"
+            className="px-5 py-2.5 bg-[#C8AB83] hover:bg-[#8A6C44] text-[#2E4D51] font-bold rounded-lg text-xs transition-colors cursor-pointer flex items-center gap-2 shadow-xs"
           >
             {step === 3
               ? tx('Confirmar i Transmetre DUA', 'Confirmar y Transmitir DUA', 'Confirm & Transmit SAD')

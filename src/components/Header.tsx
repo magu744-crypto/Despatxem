@@ -53,7 +53,7 @@ export const Header: React.FC<HeaderProps> = ({
     currentView === 'services' || currentView === 'calculator' || currentView === 'rates';
 
   return (
-    <header className="sticky top-0 z-40 bg-white border-b border-[#0A192F]/10 shadow-2xs">
+    <header className="sticky top-0 z-40 bg-white border-b border-[#2E4D51]/10 shadow-2xs">
       <div className="max-w-7xl mx-auto flex items-center justify-between gap-4 px-4 sm:px-6 lg:px-8 h-18">
         {/* Zone 1: Brand logo, symbol + wordmark lockup */}
         <button
@@ -80,7 +80,7 @@ export const Header: React.FC<HeaderProps> = ({
         {/* Zone 2: Desktop nav links */}
         <nav
           aria-label={tx('Navegació principal', 'Navegación principal', 'Main navigation')}
-          className="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-medium text-[#333844]"
+          className="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-medium text-[#354C4F]"
         >
           {navItems.map((item) => {
             const isActive =
@@ -89,9 +89,9 @@ export const Header: React.FC<HeaderProps> = ({
               <button
                 key={item.id}
                 onClick={() => handleNavClick(item.id)}
-                className={`whitespace-nowrap shrink-0 transition-colors hover:text-[#0A192F] cursor-pointer py-1 ${
+                className={`whitespace-nowrap shrink-0 transition-colors hover:text-[#2E4D51] cursor-pointer py-1 ${
                   isActive
-                    ? 'text-[#0A192F] font-bold border-b-2 border-[#C5A059]'
+                    ? 'text-[#2E4D51] font-bold border-b-2 border-[#C8AB83]'
                     : 'border-b-2 border-transparent'
                 }`}
               >
@@ -107,9 +107,9 @@ export const Header: React.FC<HeaderProps> = ({
           <div
             role="group"
             aria-label={tx('Selector d’idioma', 'Selector de idioma', 'Language selector')}
-            className="hidden sm:flex items-center gap-0.5 p-0.5 rounded-lg bg-[#F4F5F7] border border-[#0A192F]/15"
+            className="hidden sm:flex items-center gap-0.5 p-0.5 rounded-lg bg-[#F4F5F7] border border-[#2E4D51]/15"
           >
-            <Globe className="w-3.5 h-3.5 text-[#0A192F]/70 ml-1.5 mr-1 shrink-0" />
+            <Globe className="w-3.5 h-3.5 text-[#2E4D51]/70 ml-1.5 mr-1 shrink-0" />
             {LANG_OPTIONS.map((opt) => (
               <button
                 key={opt.code}
@@ -119,8 +119,8 @@ export const Header: React.FC<HeaderProps> = ({
                 aria-pressed={lang === opt.code}
                 className={`px-2 py-1 text-[11px] font-bold rounded-md transition-all cursor-pointer ${
                   lang === opt.code
-                    ? 'bg-[#0A192F] text-[#D4AF37] shadow-2xs'
-                    : 'text-[#333844] hover:text-[#0A192F] hover:bg-white/70'
+                    ? 'bg-[#2E4D51] text-[#EEC584] shadow-2xs'
+                    : 'text-[#354C4F] hover:text-[#2E4D51] hover:bg-white/70'
                 }`}
               >
                 {opt.short}
@@ -134,7 +134,7 @@ export const Header: React.FC<HeaderProps> = ({
                 setIsMobileMenuOpen(false);
                 onOpenNewShipment();
               }}
-              className="hidden sm:flex items-center gap-1.5 px-4 py-2 text-xs font-bold text-[#0A192F] bg-[#C5A059] hover:bg-[#D4AF37] rounded-lg transition-all whitespace-nowrap cursor-pointer shadow-xs border border-[#B38F46]"
+              className="hidden sm:flex items-center gap-1.5 px-4 py-2 text-xs font-bold text-[#2E4D51] bg-[#C8AB83] hover:bg-[#EEC584] rounded-lg transition-all whitespace-nowrap cursor-pointer shadow-xs border border-[#8A6C44]"
             >
               <Plus className="w-3.5 h-3.5" />
               {tx('Nou Despatx DUA', 'Nuevo Despacho DUA', 'New SAD Clearance')}
@@ -142,11 +142,11 @@ export const Header: React.FC<HeaderProps> = ({
           ) : (
             <button
               onClick={() => handleNavClick('dashboard')}
-              className="hidden sm:flex items-center gap-2 px-4 py-2 text-xs font-bold text-[#0A192F] bg-[#C5A059] hover:bg-[#D4AF37] rounded-lg transition-all whitespace-nowrap cursor-pointer shadow-xs border border-[#B38F46]"
+              className="hidden sm:flex items-center gap-2 px-4 py-2 text-xs font-bold text-[#2E4D51] bg-[#C8AB83] hover:bg-[#EEC584] rounded-lg transition-all whitespace-nowrap cursor-pointer shadow-xs border border-[#8A6C44]"
             >
               <LayoutDashboard className="w-3.5 h-3.5" />
               <span>{tx('Panell Client OEA', 'Panel Cliente OEA', 'AEO Client Portal')}</span>
-              <span className="px-1.5 py-0.5 rounded bg-[#0A192F] text-[#D4AF37] font-mono text-[10px]">
+              <span className="px-1.5 py-0.5 rounded bg-[#2E4D51] text-[#EEC584] font-mono text-[10px]">
                 {activeShipmentsCount}
               </span>
             </button>
@@ -162,7 +162,7 @@ export const Header: React.FC<HeaderProps> = ({
                 : tx('Obrir menú de navegació', 'Abrir menú de navegación', 'Open navigation menu')
             }
             aria-expanded={isMobileMenuOpen}
-            className="lg:hidden p-2 rounded-lg bg-[#0A192F] text-[#D4AF37] border border-[#C5A059]/40 hover:bg-[#152E52] transition-colors cursor-pointer"
+            className="lg:hidden p-2 rounded-lg bg-[#2E4D51] text-[#EEC584] border border-[#C8AB83]/40 hover:bg-[#55868C] transition-colors cursor-pointer"
           >
             {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -171,15 +171,15 @@ export const Header: React.FC<HeaderProps> = ({
 
       {/* Responsive Mobile Navigation Drawer */}
       {isMobileMenuOpen && (
-        <div className="lg:hidden bg-[#0A192F] text-white border-t border-[#C5A059]/30 shadow-xl animate-in fade-in slide-in-from-top-2 duration-150">
+        <div className="lg:hidden bg-[#2E4D51] text-white border-t border-[#C8AB83]/30 shadow-xl animate-in fade-in slide-in-from-top-2 duration-150">
           <nav
             aria-label={tx('Navegació mòbil', 'Navegación móvil', 'Mobile navigation')}
             className="max-w-7xl mx-auto px-4 py-4 space-y-1.5"
           >
             {/* Mobile Language Switcher */}
-            <div className="flex items-center justify-between px-3 py-2 mb-2 rounded-lg bg-[#0F233F] border border-[#152E52]">
+            <div className="flex items-center justify-between px-3 py-2 mb-2 rounded-lg bg-[#3B6267] border border-[#55868C]">
               <span className="text-xs font-semibold text-slate-300 flex items-center gap-1.5">
-                <Globe className="w-3.5 h-3.5 text-[#D4AF37]" />
+                <Globe className="w-3.5 h-3.5 text-[#EEC584]" />
                 {tx('Idioma', 'Idioma', 'Language')}
               </span>
               <div className="flex items-center gap-1">
@@ -190,8 +190,8 @@ export const Header: React.FC<HeaderProps> = ({
                     onClick={() => setLang(opt.code)}
                     className={`px-2.5 py-1 text-[11px] font-bold rounded-md transition-colors cursor-pointer ${
                       lang === opt.code
-                        ? 'bg-[#C5A059] text-[#0A192F]'
-                        : 'text-slate-300 hover:text-white bg-[#152E52]/60'
+                        ? 'bg-[#C8AB83] text-[#2E4D51]'
+                        : 'text-slate-300 hover:text-white bg-[#55868C]/60'
                     }`}
                   >
                     {opt.full}
@@ -209,24 +209,24 @@ export const Header: React.FC<HeaderProps> = ({
                   onClick={() => handleNavClick(item.id)}
                   className={`w-full px-3.5 py-2.5 rounded-lg text-sm font-semibold flex items-center justify-between transition-colors cursor-pointer ${
                     isActive
-                      ? 'bg-[#152E52] text-[#D4AF37] border-l-4 border-[#D4AF37]'
-                      : 'text-slate-200 hover:bg-[#152E52]/60 hover:text-white'
+                      ? 'bg-[#3B6267] text-[#EEC584] border-l-4 border-[#EEC584]'
+                      : 'text-slate-200 hover:bg-[#55868C]/60 hover:text-white'
                   }`}
                 >
                   <span>{item.label}</span>
-                  <ChevronRight className="w-4 h-4 text-[#C5A059]" />
+                  <ChevronRight className="w-4 h-4 text-[#C8AB83]" />
                 </button>
               );
             })}
 
             {/* Secondary quick tools on mobile */}
-            <div className="pt-2 mt-2 border-t border-[#152E52] grid grid-cols-2 gap-2">
+            <div className="pt-2 mt-2 border-t border-[#55868C] grid grid-cols-2 gap-2">
               <button
                 onClick={() => handleNavClick('calculator')}
                 className={`px-3 py-2 rounded-lg text-xs font-medium text-left transition-colors cursor-pointer ${
                   currentView === 'calculator'
-                    ? 'bg-[#152E52] text-[#D4AF37]'
-                    : 'bg-[#0F233F] text-slate-300 hover:text-white'
+                    ? 'bg-[#3B6267] text-[#EEC584]'
+                    : 'bg-[#3B6267]/60 text-slate-200 hover:text-white'
                 }`}
               >
                 {tx('Calculadora TARIC', 'Calculadora TARIC', 'TARIC Calculator')}
@@ -235,8 +235,8 @@ export const Header: React.FC<HeaderProps> = ({
                 onClick={() => handleNavClick('rates')}
                 className={`px-3 py-2 rounded-lg text-xs font-medium text-left transition-colors cursor-pointer ${
                   currentView === 'rates'
-                    ? 'bg-[#152E52] text-[#D4AF37]'
-                    : 'bg-[#0F233F] text-slate-300 hover:text-white'
+                    ? 'bg-[#3B6267] text-[#EEC584]'
+                    : 'bg-[#3B6267]/60 text-slate-200 hover:text-white'
                 }`}
               >
                 {tx('Tarifes en Temps Real', 'Tarifas en Tiempo Real', 'Live Freight Rates')}
@@ -251,7 +251,7 @@ export const Header: React.FC<HeaderProps> = ({
                     setIsMobileMenuOpen(false);
                     onOpenNewShipment();
                   }}
-                  className="w-full py-2.5 px-4 text-xs font-bold text-[#0A192F] bg-[#C5A059] hover:bg-[#D4AF37] rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                  className="w-full py-2.5 px-4 text-xs font-bold text-[#2E4D51] bg-[#C8AB83] hover:bg-[#EEC584] rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <Plus className="w-4 h-4" />
                   {tx('Sol·licitar Nou Despatx DUA', 'Solicitar Nuevo Despacho DUA', 'Request New SAD Clearance')}
@@ -259,7 +259,7 @@ export const Header: React.FC<HeaderProps> = ({
               ) : (
                 <button
                   onClick={() => handleNavClick('dashboard')}
-                  className="w-full py-2.5 px-4 text-xs font-bold text-[#0A192F] bg-[#C5A059] hover:bg-[#D4AF37] rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                  className="w-full py-2.5 px-4 text-xs font-bold text-[#2E4D51] bg-[#C8AB83] hover:bg-[#EEC584] rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <LayoutDashboard className="w-4 h-4" />
                   <span>

@@ -100,7 +100,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
   };
 
   return (
-    <footer className="bg-[#0A192F] text-slate-400 text-xs border-t border-[#C5A059]/30">
+    <footer className="bg-[#2E4D51] text-slate-400 text-xs border-t border-[#C8AB83]/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
         
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 mb-10">
@@ -109,7 +109,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           <div className="sm:col-span-2 space-y-4">
             <button
               onClick={() => handleNav('home')}
-              className="inline-flex items-center gap-3 bg-[#FAF9F6] px-4 py-2.5 rounded-xl border border-[#C5A059]/40 shadow-xs cursor-pointer group hover:border-[#D4AF37] transition-colors text-left"
+              className="inline-flex items-center gap-3 bg-[#FAF9F6] px-4 py-2.5 rounded-xl border border-[#C8AB83]/40 shadow-xs cursor-pointer group hover:border-[#EEC584] transition-colors text-left"
               aria-label={tx('DESPATXEM - Inici', 'DESPATXEM - Inicio', 'DESPATXEM - Home')}
             >
               <img
@@ -137,7 +137,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             </p>
 
             <div className="flex items-center gap-2 text-slate-300 text-xs">
-              <ShieldCheck className="w-4 h-4 text-[#D4AF37] shrink-0" />
+              <ShieldCheck className="w-4 h-4 text-[#EEC584] shrink-0" />
               <span>
                 {tx(
                   'OEA-F Certificat UE: ES/AEOF/00004901',
@@ -150,14 +150,14 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
 
           {/* Nav Links */}
           <div className="space-y-3">
-            <div className="font-semibold text-[#D4AF37] uppercase tracking-wider text-[11px]">
+            <div className="font-semibold text-[#EEC584] uppercase tracking-wider text-[11px]">
               {tx('Navegació', 'Navegación', 'Navigation')}
             </div>
             <ul className="space-y-2">
               <li>
                 <button
                   onClick={() => handleNav('home')}
-                  className="hover:text-[#D4AF37] transition-colors cursor-pointer"
+                  className="hover:text-[#EEC584] transition-colors cursor-pointer"
                 >
                   {tx('Inici', 'Inicio', 'Home')}
                 </button>
@@ -165,7 +165,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <li>
                 <button
                   onClick={() => handleNav('services')}
-                  className="hover:text-[#D4AF37] transition-colors cursor-pointer"
+                  className="hover:text-[#EEC584] transition-colors cursor-pointer"
                 >
                   {tx('Serveis Duaners', 'Servicios Aduaneros', 'Customs Services')}
                 </button>
@@ -173,7 +173,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <li>
                 <button
                   onClick={() => handleNav('tracking')}
-                  className="hover:text-[#D4AF37] transition-colors cursor-pointer"
+                  className="hover:text-[#EEC584] transition-colors cursor-pointer"
                 >
                   {tx('Seguiment d\'Enviaments', 'Seguimiento de Envíos', 'Shipment Tracking')}
                 </button>
@@ -181,7 +181,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <li>
                 <button
                   onClick={() => handleNav('about')}
-                  className="hover:text-[#D4AF37] transition-colors cursor-pointer"
+                  className="hover:text-[#EEC584] transition-colors cursor-pointer"
                 >
                   {tx('Qui Som', 'Quiénes Somos', 'About Us')}
                 </button>
@@ -189,7 +189,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <li>
                 <button
                   onClick={() => handleNav('blog')}
-                  className="hover:text-[#D4AF37] transition-colors cursor-pointer"
+                  className="hover:text-[#EEC584] transition-colors cursor-pointer"
                 >
                   {tx('Blog de Comerç Exterior', 'Blog de Comercio Exterior', 'Foreign Trade Blog')}
                 </button>
@@ -197,7 +197,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <li>
                 <button
                   onClick={() => handleNav('contact')}
-                  className="hover:text-[#D4AF37] transition-colors cursor-pointer"
+                  className="hover:text-[#EEC584] transition-colors cursor-pointer"
                 >
                   {tx('Contacte', 'Contacto', 'Contact')}
                 </button>
@@ -207,14 +207,14 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
 
           {/* Tools & Ports */}
           <div className="space-y-3">
-            <div className="font-semibold text-[#D4AF37] uppercase tracking-wider text-[11px]">
+            <div className="font-semibold text-[#EEC584] uppercase tracking-wider text-[11px]">
               {tx('Eines i Delegacions', 'Herramientas y Delegaciones', 'Tools & Offices')}
             </div>
             <ul className="space-y-2 text-slate-400">
               <li>
                 <button
                   onClick={() => handleNav('calculator')}
-                  className="hover:text-[#D4AF37] transition-colors cursor-pointer"
+                  className="hover:text-[#EEC584] transition-colors cursor-pointer"
                 >
                   {tx('Calculadora TARIC i IVA', 'Calculadora TARIC e IVA', 'TARIC & VAT Calculator')}
                 </button>
@@ -222,7 +222,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <li>
                 <button
                   onClick={() => handleNav('rates')}
-                  className="hover:text-[#D4AF37] transition-colors cursor-pointer"
+                  className="hover:text-[#EEC584] transition-colors cursor-pointer"
                 >
                   {tx('Tarifes en Temps Real', 'Tarifas en Tiempo Real', 'Live Freight Rates')}
                 </button>
@@ -230,7 +230,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <li>
                 <button
                   onClick={() => handleNav('dashboard')}
-                  className="hover:text-[#D4AF37] transition-colors cursor-pointer"
+                  className="hover:text-[#EEC584] transition-colors cursor-pointer"
                 >
                   {tx('Panell B2B d\'Empreses', 'Panel B2B de Empresas', 'B2B Client Dashboard')}
                 </button>
@@ -246,16 +246,16 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
 
           {/* Contact */}
           <div className="space-y-3">
-            <div className="font-semibold text-[#D4AF37] uppercase tracking-wider text-[11px]">
+            <div className="font-semibold text-[#EEC584] uppercase tracking-wider text-[11px]">
               {tx('Atenció Professional OEA', 'Atención Profesional OEA', 'AEO Professional Desk')}
             </div>
             <ul className="space-y-2 text-slate-400">
               <li className="flex items-center gap-2">
-                <Phone className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" />
+                <Phone className="w-3.5 h-3.5 text-[#EEC584] shrink-0" />
                 <span>+34 93 223 98 00</span>
               </li>
               <li className="flex items-center gap-2">
-                <Mail className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" />
+                <Mail className="w-3.5 h-3.5 text-[#EEC584] shrink-0" />
                 <span>duanes@despatxem.cat</span>
               </li>
               <li className="text-[11px] text-slate-500 pt-1">
@@ -268,7 +268,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <li className="pt-1">
                 <button
                   onClick={() => handleNav('contact')}
-                  className="text-[#D4AF37] hover:underline font-semibold cursor-pointer"
+                  className="text-[#EEC584] hover:underline font-semibold cursor-pointer"
                 >
                   {tx('Obrir formulari de contacte →', 'Abrir formulario de contacto →', 'Open contact form →')}
                 </button>
@@ -279,9 +279,9 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         </div>
 
         {/* Official Spanish Legal & Customs Directories Strip */}
-        <div className="py-6 mb-6 border-y border-[#152E52]">
-          <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-[#D4AF37] mb-3.5">
-            <Scale className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" />
+        <div className="py-6 mb-6 border-y border-[#55868C]">
+          <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-[#EEC584] mb-3.5">
+            <Scale className="w-3.5 h-3.5 text-[#EEC584] shrink-0" />
             <span>
               {tx(
                 'Enllaços Legals i Organismes de Despatxos a Espanya',
@@ -297,17 +297,17 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 href={link.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-start justify-between gap-2 p-2.5 rounded-lg bg-[#0F233F]/70 hover:bg-[#152E52] border border-[#152E52] hover:border-[#C5A059]/40 transition-colors group"
+                className="flex items-start justify-between gap-2 p-2.5 rounded-lg bg-[#3B6267]/70 hover:bg-[#55868C] border border-[#55868C] hover:border-[#C8AB83]/40 transition-colors group"
               >
                 <div>
-                  <div className="font-semibold text-slate-200 group-hover:text-[#D4AF37] transition-colors">
+                  <div className="font-semibold text-slate-200 group-hover:text-[#EEC584] transition-colors">
                     {link.label}
                   </div>
                   <div className="text-[11px] text-slate-400 mt-0.5">
                     {link.desc}
                   </div>
                 </div>
-                <ExternalLink className="w-3.5 h-3.5 text-[#C5A059] shrink-0 mt-0.5 group-hover:translate-x-0.5 transition-transform" />
+                <ExternalLink className="w-3.5 h-3.5 text-[#C8AB83] shrink-0 mt-0.5 group-hover:translate-x-0.5 transition-transform" />
               </a>
             ))}
           </div>
@@ -316,7 +316,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         {/* Bottom copyright and interactive legal triggers */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
           <div>
-            © {new Date().getFullYear()} <span className="font-bold text-slate-300">DESPATX</span><span className="font-bold text-[#D4AF37]">EM</span>{' '}
+            © {new Date().getFullYear()} <span className="font-bold text-slate-300">DESPATX</span><span className="font-bold text-[#EEC584]">EM</span>{' '}
             {tx(
               'Logística i Comerç Exterior S.L. Tots els drets reservats.',
               'Logística y Comercio Exterior S.L. Todos los derechos reservados.',
@@ -327,7 +327,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <button
               type="button"
               onClick={() => setLegalModal('avis')}
-              className="hover:text-[#D4AF37] transition-colors cursor-pointer"
+              className="hover:text-[#EEC584] transition-colors cursor-pointer"
             >
               {tx('Avís Legal (LSSI-CE)', 'Aviso Legal (LSSI-CE)', 'Legal Notice (LSSI-CE)')}
             </button>
@@ -335,7 +335,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <button
               type="button"
               onClick={() => setLegalModal('privacitat')}
-              className="hover:text-[#D4AF37] transition-colors cursor-pointer"
+              className="hover:text-[#EEC584] transition-colors cursor-pointer"
             >
               {tx('Política de Privacitat (RGPD)', 'Política de Privacidad (RGPD)', 'Privacy Policy (GDPR)')}
             </button>
@@ -343,7 +343,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <button
               type="button"
               onClick={() => setLegalModal('condicions')}
-              className="hover:text-[#D4AF37] transition-colors cursor-pointer"
+              className="hover:text-[#EEC584] transition-colors cursor-pointer"
             >
               {tx('Condicions de Contractació Duanera', 'Condiciones de Contratación Aduanera', 'Customs Terms & Conditions')}
             </button>
@@ -359,12 +359,12 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           onClick={() => setLegalModal(null)}
         >
           <div
-            className="bg-white text-slate-900 rounded-2xl shadow-2xl border border-[#C5A059]/40 w-full max-w-2xl overflow-hidden"
+            className="bg-white text-slate-900 rounded-2xl shadow-2xl border border-[#C8AB83]/40 w-full max-w-2xl overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="p-5 bg-[#0A192F] text-white flex items-center justify-between gap-4 border-b border-[#C5A059]/30">
+            <div className="p-5 bg-[#2E4D51] text-white flex items-center justify-between gap-4 border-b border-[#C8AB83]/30">
               <div className="flex items-center gap-2.5">
-                <Scale className="w-5 h-5 text-[#D4AF37]" />
+                <Scale className="w-5 h-5 text-[#EEC584]" />
                 <h3 className="text-base font-bold">
                   {legalModal === 'avis' && tx(
                     'Avís Legal i Marc Normatiu a Espanya (Llei 34/2002 LSSI-CE)',
@@ -386,14 +386,14 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <button
                 type="button"
                 onClick={() => setLegalModal(null)}
-                className="p-1.5 rounded-lg bg-[#152E52] hover:bg-[#1e3d6b] text-slate-300 hover:text-white cursor-pointer"
+                className="p-1.5 rounded-lg bg-[#55868C] hover:bg-[#477379] text-slate-300 hover:text-white cursor-pointer"
                 aria-label={tx('Tancar modal legal', 'Cerrar ventana legal', 'Close legal modal')}
               >
                 <X className="w-4 h-4" />
               </button>
             </div>
 
-            <div className="p-6 space-y-4 text-xs text-[#333844] leading-relaxed max-h-[75vh] overflow-y-auto">
+            <div className="p-6 space-y-4 text-xs text-[#354C4F] leading-relaxed max-h-[75vh] overflow-y-auto">
               {legalModal === 'avis' && (
                 <>
                   <p>
@@ -450,7 +450,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               )}
 
               <div className="pt-3 border-t border-slate-200 space-y-2">
-                <div className="font-bold text-[#0A192F] uppercase tracking-wider text-[11px]">
+                <div className="font-bold text-[#2E4D51] uppercase tracking-wider text-[11px]">
                   {tx(
                     'Fonts Oficials de Consulta Legal a Espanya',
                     'Fuentes Oficiales de Consulta Legal en España',
@@ -464,10 +464,10 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                       href={item.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#E8F3FC] hover:bg-[#DFEEFB] text-[#0A192F] font-semibold border border-[#0A192F]/15 transition-colors"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#EFF4F4] hover:bg-[#E4ECEC] text-[#2E4D51] font-semibold border border-[#2E4D51]/15 transition-colors"
                     >
                       <span>{item.label}</span>
-                      <ExternalLink className="w-3 h-3 text-[#B38F46]" />
+                      <ExternalLink className="w-3 h-3 text-[#8A6C44]" />
                     </a>
                   ))}
                 </div>
